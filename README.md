@@ -2,13 +2,13 @@
 
 # Free software for small business
 
-230 free programs a small business can use instead of paid ones. 142 of them start without a server: in the browser, as a download, as a plugin or on a phone. Every entry says what it can replace, how you start, and what the catch is.
+240 free programs a small business can use instead of paid ones. 146 of them start without a server: in the browser, as a download, as a plugin or on a phone. Every entry says what it can replace, how you start, and what the catch is.
 
 Checked December 16, 2026.
 
 **[Search the list on igdigi.com](https://igdigi.com/free-software?utm_source=github&utm_medium=readme)**: pick the product you pay for, the job or your kind of business.
 
-[![The catalog with DocuSign picked](https://github.com/igdigitallab/free-software-for-small-business/raw/main/assets/catalog.png)](https://igdigi.com/free-software?utm_source=github&utm_medium=readme)
+[![The catalog: pick your business, and it shows what to look at first](https://github.com/igdigitallab/free-software-for-small-business/raw/main/assets/catalog.png)](https://igdigi.com/free-software?utm_source=github&utm_medium=readme)
 
 - **AI:** [AI assistants](#ai-assistants) · [Dictation & meeting notes](#dictation-meeting-notes) · [AI pictures, voice & video](#ai-pictures-voice-video) · [Automation & agents](#automation-agents)
 - **Sales & money:** [Invoices & books](#invoices-books) · [Stock & checkout](#stock-checkout) · [Customers](#customers) · [Booking & events](#booking-events)
@@ -19,16 +19,21 @@ Checked December 16, 2026.
 
 ## New here
 
+- December 16, 2026: [MiroTalk SFU](#mirotalk-sfu), start a video call in your browser, share your screen, and chat with clients.
 - December 16, 2026: [Voicebox](#voicebox), turn text into spoken audio in a cloned voice, or dictate into any app by speaking.
 - December 16, 2026: [MindsHub](#mindshub), give an AI assistant a task like research, reports or documents, and get finished work back.
 - December 16, 2026: [AutoClip](#autoclip), cut long videos into short clips with captions and covers, ready to post on social media.
+- December 16, 2026: [SimpleX Chat](#simplex-chat), chat with staff and customers in groups and one-to-one, with no phone number needed.
 - December 16, 2026: [SurfSense](#surfsense), ask questions about your private files, get cited answers, and redline contracts on your own computer.
 - December 16, 2026: [OpenCreator](#opencreator), translate and dub videos into other languages, add subtitles, and make images or short videos.
+- December 16, 2026: [Blinko](#blinko), jot down quick notes, ask AI to polish them, and publish some as a personal blog.
 - December 16, 2026: [OpenToonz](#opentoonz), draw 2D cartoons, color them, and put them together into finished animated scenes.
 - December 16, 2026: [eSearch](#esearch), capture any part of your screen, pull the text out of it, and translate it.
+- December 16, 2026: [CNCjs](#cncjs), run a CNC milling machine from your computer, jog it, and watch the toolpath.
 - December 16, 2026: [FileCodeBox](#filecodebox), share files or text with a pickup code, so customers fetch them without an account.
+- December 16, 2026: [BTCPay Server](#btcpay-server), accept Bitcoin payments from customers with a payment link, checkout page, or point-of-sale screen.
+- December 16, 2026: [HedgeDoc](#hedgedoc), write notes and meeting pages together with your staff, all editing the same page at once.
 - December 16, 2026: [NoteDiscovery](#notediscovery), write notes, build a staff wiki, and keep every file on your own server.
-- December 16, 2026: [Anchor](#anchor), keep shared notes with tags, reminders and photos on your own server, and edit them offline on phones.
 
 ## What do you pay for now?
 
@@ -48,7 +53,7 @@ Checked December 16, 2026.
 | Evernote | [AppFlowy](#appflowy), [SiYuan](#siyuan), [Notesnook](#notesnook), [Joplin](#joplin), [Standard Notes](#standard-notes), [NoteDiscovery](#notediscovery) |
 | Figma | [Penpot](#penpot), [Inkscape](#inkscape) |
 | FreshBooks | [Akaunting](#akaunting), [Invoice Ninja](#invoice-ninja) |
-| Google Analytics | [Umami](#umami), [GoatCounter](#goatcounter), [Plausible Analytics](#plausible-analytics), [Matomo](#matomo), [Rybbit](#rybbit) |
+| Google Analytics | [Umami](#umami), [GoatCounter](#goatcounter), [Plausible Analytics](#plausible-analytics), [Matomo](#matomo), [Rybbit](#rybbit), [Open Web Analytics](#open-web-analytics) |
 | Google Drive | [Puter](#puter), [Ente](#ente), [Papra](#papra), [Nextcloud](#nextcloud), [Seafile](#seafile), [ownCloud](#owncloud) |
 | Google Photos | [Ente](#ente), [Immich](#immich), [Lychee](#lychee), [Piwigo](#piwigo) |
 | Google Workspace | [LibreOffice](#libreoffice), [CryptPad](#cryptpad), [ONLYOFFICE Docs](#onlyoffice-docs), [ONLYOFFICE Desktop Editors](#onlyoffice-desktop-editors) |
@@ -84,7 +89,7 @@ Checked December 16, 2026.
 | Xero | [Akaunting](#akaunting), [Invoice Ninja](#invoice-ninja), [Bigcapital](#bigcapital) |
 | Zapier | [Activepieces](#activepieces), [n8n](#n8n) |
 | Zendesk | [Chatwoot](#chatwoot), [UVdesk](#uvdesk), [Zammad](#zammad), [Libredesk](#libredesk), [FreeScout](#freescout), [Frappe Helpdesk](#frappe-helpdesk) |
-| Zoom | [Jitsi Meet](#jitsi-meet) |
+| Zoom | [Jitsi Meet](#jitsi-meet), [MiroTalk SFU](#mirotalk-sfu) |
 
 ## The list
 
@@ -150,6 +155,7 @@ Checked December 16, 2026.
 ### Stock & checkout
 
 - <a id="inventree"></a>**[InvenTree](https://docs.inventree.org)** · ★ 8.2k · MIT · [code](https://github.com/inventree/InvenTree)<br>Track parts and stock levels, with bills of materials, purchase orders and sales orders. *Needs a server.* **The catch:** You must install it on a server first, using Docker or Linux packages, then use it in a browser.
+- <a id="btcpay-server"></a>**[BTCPay Server](https://btcpayserver.org/)** · ★ 8.0k · MIT · [code](https://github.com/btcpayserver/btcpayserver)<br>Accept Bitcoin payments from customers with a payment link, checkout page, or point-of-sale screen. *Needs a server.* **The catch:** Someone has to set up and run a server first, in a cloud or on your own hardware.
 - <a id="open-source-point-of-sale"></a>**[Open Source Point of Sale](https://www.opensourcepos.org)** · ★ 4.6k · Read the license · [code](https://github.com/opensourcepos/opensourcepos)<br>Ring up sales, track stock, print receipts and invoices, and keep customer and supplier records. *Needs a server.* **The catch:** You must install it yourself on a PHP web server with a database; the authors support only some setups.
 - <a id="tastyigniter"></a>**[TastyIgniter](https://tastyigniter.com)** instead of Uber Eats, Just Eat · ★ 3.9k · MIT · [code](https://github.com/tastyigniter/TastyIgniter)<br>Take online food orders and table reservations on your own site, with no platform commission. *Needs a server.* **The catch:** You must set it up on your own server; the authors say this takes about 10 minutes.
 - <a id="nexopos"></a>**[NexoPOS](https://my.nexopos.com)** · ★ 1.3k · GPL-3.0 · [code](https://github.com/Blair2004/NexoPOS)<br>Ring up sales, track stock, manage customers and print receipts for a shop, cafe or restaurant. *Needs a server.* **The catch:** The core is free on your own server. The ready-made Windows version is a paid $25 product, and printing modules cost extra.
@@ -229,8 +235,10 @@ Checked December 16, 2026.
 - <a id="notesnook"></a>**[Notesnook](https://notesnook.com/)** instead of Evernote, Notion · ★ 15k · GPL-3.0 · [code](https://github.com/streetwriters/notesnook)<br>Write encrypted notes that sync between your computer and phone, and read them in a browser. *Download and run: Windows, Mac, Linux, iPhone, Android.* **The catch:** Notes are unlimited on the free plan, but paid plans are needed for more storage and features.
 - <a id="joplin"></a>**[Joplin](https://joplinapp.org)** instead of Evernote, OneNote, Roam Research · ★ 58k · Read the license · [code](https://github.com/laurent22/joplin)<br>Keep searchable notes and to-do lists in notebooks on your computer and phone, working offline. *Download and run: Windows, Mac, Linux, iPhone, Android.* **The catch:** Syncing between devices goes through a cloud service you pick, such as Nextcloud, Dropbox, OneDrive or Joplin Cloud.
 - <a id="trilium-notes"></a>**[Trilium Notes](https://triliumnotes.org)** · ★ 40k · AGPL-3.0 · [code](https://github.com/TriliumNext/Trilium)<br>Organize notes in a tree with attachments, tables and Kanban boards, kept on your own computer. *Download and run: Windows, Mac, Linux, Android.* **The catch:** Syncing between devices needs a sync server that you host yourself or rent from a third party.
+- <a id="blinko"></a>**[Blinko](https://blinko.space)** · ★ 11k · GPL-3.0 · [code](https://github.com/blinkospace/blinko)<br>Jot down quick notes, ask AI to polish them, and publish some as a personal blog. *Opens in your browser.* **The catch:** The free cloud plan has only 100 MB of storage, and you must bring your own AI key.
 - <a id="standard-notes"></a>**[Standard Notes](https://standardnotes.com)** instead of Evernote · ★ 6.8k · AGPL-3.0 · [code](https://github.com/standardnotes/app)<br>Write encrypted notes and keep files, synced across all your devices from a browser or app. *Opens in your browser.* **The catch:** Sync runs on the authors' service by default; running your own sync server is possible but technical.
 - <a id="docmost"></a>**[Docmost](https://docmost.com)** instead of Confluence, Notion · ★ 23k · AGPL-3.0 · [code](https://github.com/docmost/docmost)<br>Build a team wiki with nested pages, comments, page history and public sharing links. *Needs a server.* **The catch:** Boards, integrations, single sign-on and AI are in paid editions; the free core has to be hosted by you.
+- <a id="hedgedoc"></a>**[HedgeDoc](https://hedgedoc.org)** · ★ 7.6k · AGPL-3.0 · [code](https://github.com/hedgedoc/hedgedoc)<br>Write notes and meeting pages together with your staff, all editing the same page at once. *Needs a server.* **The catch:** Someone has to install it on your own server first, and nothing is hosted for you.
 - <a id="notediscovery"></a>**[NoteDiscovery](https://www.notediscovery.com)** instead of Notion, Evernote, Obsidian Sync · ★ 2.9k · MIT · [code](https://github.com/gamosoft/NoteDiscovery)<br>Write notes, build a staff wiki, and keep every file on your own server. *Needs a server.* **The catch:** Someone has to set it up on a server with Docker first. The online demo is only for trying it out.
 - <a id="anchor"></a>**[Anchor](https://github.com/ZhFahim/anchor)** · ★ 1.9k · AGPL-3.0 · [code](https://github.com/ZhFahim/anchor)<br>Keep shared notes with tags, reminders and photos on your own server, and edit them offline on phones. *Needs a server.* **The catch:** Someone has to set up a server with Docker first; the Android app is a hand-installed APK file.
 
@@ -325,6 +333,7 @@ Checked December 16, 2026.
 - <a id="joomla"></a>**[Joomla](https://www.joomla.org)** · ★ 5.2k · GPL-2.0 · [code](https://github.com/joomla/joomla-cms)<br>Build a website with pages, user permission levels and extensions on your own web hosting. *Needs a server.* **The catch:** A real site needs web hosting with PHP and a database. The free trial site has 500 MB and must be renewed every 30 days.
 - <a id="microweber"></a>**[Microweber](https://github.com/microweber/microweber)** · ★ 3.4k · MIT · [code](https://github.com/microweber/microweber)<br>Build a website, blog or online shop by dragging and dropping elements, with live text editing. *Needs a server.* **The catch:** It needs your own web server with PHP and a database; the README also lists command line steps.
 - <a id="vvveb"></a>**[Vvveb](https://www.vvveb.com)** · ★ 1.3k · AGPL-3.0 · [code](https://github.com/givanz/Vvveb)<br>Build a website, blog or online store with drag and drop page editing and one page checkout. *Needs a server.* **The catch:** You must host it yourself on a PHP server with a database before you can build anything.
+- <a id="bitcart"></a>**[Bitcart](https://bitcart.ai)** · ★ 1.0k · MIT · [code](https://github.com/bitcart/bitcart)<br>Accept Bitcoin and other crypto payments from customers, with a store and admin panel on your own server. *Needs a server.* **The catch:** You must set up and run it yourself on a server, and it only takes cryptocurrency.
 - <a id="concrete-cms"></a>**[Concrete CMS](https://www.concretecms.org)** · ★ 854 · MIT · [code](https://github.com/concretecms/concretecms)<br>Edit your website pages in place, so staff can update content without technical training. *Needs a server.* **The catch:** You must host it yourself, and the copy on GitHub needs developer tools such as Composer.
 
 <a id="website-numbers"></a>
@@ -337,6 +346,7 @@ Checked December 16, 2026.
 - <a id="plausible-analytics"></a>**[Plausible Analytics](https://plausible.io)** instead of Google Analytics · ★ 30k · AGPL-3.0 · [code](https://github.com/plausible/analytics)<br>Show website visitors, top pages and sources on one simple page, with no cookie banner needed. *Needs a server.* **The catch:** The hosted cloud version is a paid subscription; the free Community Edition has to be run on your own server.
 - <a id="matomo"></a>**[Matomo](https://matomo.org/)** instead of Google Analytics · ★ 22k · GPL-3.0 · [code](https://github.com/matomo-org/matomo)<br>Count visitors to your website, see which pages they read, and keep the data yourself. *Needs a server.* **The catch:** The free version runs on your own server or inside a WordPress site. The hosted cloud is paid after 21 days.
 - <a id="rybbit"></a>**[Rybbit](https://rybbit.com)** instead of Google Analytics · ★ 13k · AGPL-3.0 · [code](https://github.com/rybbit-io/rybbit)<br>See website visitors, page views, bounce rate and a live map, without cookies or a consent banner. *Needs a server.* **The catch:** Web Vitals reports come only on paid tiers, and self-hosting means running it on your own VPS.
+- <a id="open-web-analytics"></a>**[Open Web Analytics](http://www.openwebanalytics.com)** instead of Google Analytics · ★ 2.7k · GPL-2.0 · [code](https://github.com/Open-Web-Analytics/Open-Web-Analytics)<br>See which pages visitors view, where they click, and which goals they finish on your website. *Needs a server.* **The catch:** You need your own server with PHP 8.2 and MySQL, plus a scheduled task, or reports stay empty.
 
 <a id="projects-hours"></a>
 
@@ -362,11 +372,14 @@ Checked December 16, 2026.
 
 - <a id="jitsi-meet"></a>**[Jitsi Meet](https://jitsi.org/meet)** instead of Zoom, Microsoft Teams · ★ 30k · Apache-2.0 · [code](https://github.com/jitsi/jitsi-meet)<br>Hold video meetings with screen sharing and chat from a web browser or phone app. *Opens in your browser.* **The catch:** The authors say you need a Google, Facebook or GitHub account to start a meeting.
 - <a id="rustdesk"></a>**[RustDesk](https://rustdesk.com)** instead of TeamViewer, AnyDesk, Splashtop · ★ 136k · AGPL-3.0 · [code](https://github.com/rustdesk/rustdesk)<br>Connect to another computer and control it remotely to give support or reach your office machine. *Download and run: Windows, Mac, Linux, Android.* **The catch:** Full privacy needs you to run your own relay server, and the project also sells paid Pro licences.
+- <a id="mirotalk-sfu"></a>**[MiroTalk SFU](https://sfu.mirotalk.com)** instead of Zoom · ★ 3.2k · Read the license · [code](https://github.com/miroslavpejic85/mirotalksfu)<br>Start a video call in your browser, share your screen, and chat with clients. *Opens in your browser.* **The catch:** Rebranding, private source code, or commercial distribution needs a paid license. Running your own copy needs a server.
 - <a id="zulip"></a>**[Zulip](https://zulip.com)** instead of Slack, Microsoft Teams · ★ 26k · Apache-2.0 · [code](https://github.com/zulip/zulip)<br>Chat with your team in topic-based threads, so each conversation stays easy to follow later. *Opens in your browser.* **The catch:** The free hosted plan searches only the last 10,000 messages and stores 5 GB of files for the whole team.
+- <a id="simplex-chat"></a>**[SimpleX Chat](https://simplex.chat)** · ★ 20k · AGPL-3.0 · [code](https://github.com/simplex-chat/simplex-chat)<br>Chat with staff and customers in groups and one-to-one, with no phone number needed. *Download and run: Windows, Mac, Linux, Android.* **The catch:** Customers must install the app too, and you connect with each person by sharing a link or QR code.
 - <a id="thunderbird-for-android"></a>**[Thunderbird for Android](https://thunderbird.net/mobile)** · ★ 14k · Apache-2.0 · [code](https://github.com/thunderbird/thunderbird-android)<br>Read and send email from several accounts in one Android app, with a unified inbox. *Phone app: Android.* **The catch:** It runs on Android only; the desktop Thunderbird is a separate product.
 - <a id="mirotalk-p2p"></a>**[MiroTalk P2P](https://p2p.mirotalk.com)** · ★ 4.9k · Read the license · [code](https://github.com/miroslavpejic85/mirotalk)<br>Start a video call in a browser by picking a room name, with screen sharing, chat and a whiteboard. *Opens in your browser.* **The catch:** It is free for open-source use, while rebranding or private source code needs a paid commercial licence.
 - <a id="thunderbird"></a>**[Thunderbird](https://www.thunderbird.net)** · ★ 287 · Read the license · [code](https://github.com/thunderbird/thunderbird-desktop)<br>Read email from all your accounts, with calendar and contacts, in one program on your computer. *Download and run: Windows, Mac, Linux.* **The catch:** It is a mail program, so you still need a mailbox from your provider.
 - <a id="mattermost"></a>**[Mattermost](https://mattermost.com)** instead of Slack, Microsoft Teams · ★ 40k · Read the license · [code](https://github.com/mattermost/mattermost)<br>Chat with your team in channels, send files and make calls on a server you control. *Needs a server.* **The catch:** The free Entry edition runs on your own server and keeps history up to 10,000 messages.
+- <a id="loomio"></a>**[Loomio](https://loomio.com)** · ★ 2.6k · AGPL-3.0 · [code](https://github.com/loomio/loomio)<br>Discuss a proposal with your board, collect votes with reasons, and keep a record of the outcome. *Needs a server.* **The catch:** The free version means running your own server. Hosted plans start at $199 a year after the free trial ends.
 
 <a id="customer-support"></a>
 
@@ -402,8 +415,10 @@ Checked December 16, 2026.
 
 - <a id="shelf"></a>**[Shelf](https://www.shelf.nu)** · ★ 3.1k · Read the license · [code](https://github.com/Shelf-nu/shelf.nu)<br>Track equipment with QR tags, book it out to staff, and see who has what. *Opens in your browser.* **The catch:** The free plan is for one person; a team needs a paid plan after a 7-day trial, or its own server.
 - <a id="lubelogger"></a>**[LubeLogger](https://lubelogger.com)** · ★ 3.0k · MIT · [code](https://github.com/hargata/lubelog)<br>Record vehicle repairs, fuel use, and expenses, attach receipts, and get reminders for the next service. *Download and run: Windows, Linux.* **The catch:** You run it yourself, as a Windows program or Docker image, and it only tracks vehicle upkeep.
+- <a id="cncjs"></a>**[CNCjs](https://cnc.js.org)** · ★ 2.7k · MIT · [code](https://github.com/cncjs/cncjs)<br>Run a CNC milling machine from your computer, jog it, and watch the toolpath. *Download and run: Windows, Mac, Linux.* **The catch:** Works only with CNC machines whose controller runs Grbl, Marlin, Smoothieware, TinyG or g2core.
 - <a id="atlas-cmms"></a>**[Atlas CMMS](https://atlas-cmms.com)** · ★ 897 · AGPL-3.0 · [code](https://github.com/Grashjs/cmms)<br>Create and assign maintenance work orders, track equipment and spare parts, and review cost reports. *Opens in your browser.* **The catch:** The free hosted plan covers equipment and work orders. Spare parts and cost tracking start at $10 per person a month.
 - <a id="traccar"></a>**[Traccar](https://www.traccar.org)** · ★ 8.4k · Apache-2.0 · [code](https://github.com/traccar/traccar)<br>Follow vehicles and equipment live on a map, with trip reports and alerts for leaving an area. *Needs a server.* **The catch:** You must buy compatible GPS trackers and run the server yourself, or pay for managed hosting.
+- <a id="warracker"></a>**[Warracker](https://warracker.com)** · ★ 1.6k · AGPL-3.0 · [code](https://github.com/sassanix/Warracker)<br>Track product warranties, get expiry reminders, and keep receipts and manuals attached for claims. *Needs a server.* **The catch:** Someone has to set it up on a server with Docker first. The hosted version is only a waitlist so far.
 - <a id="farmos"></a>**[farmOS](https://farmOS.org)** · ★ 1.4k · GPL-2.0 · [code](https://github.com/farmOS/farmOS)<br>Keep farm records and plan fieldwork in a web app that you can open from any device. *Needs a server.* **The catch:** You must install it on your own server, or pay a hosting company such as Farmier.
 
 <a id="passwords-safety"></a>
