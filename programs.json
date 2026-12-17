@@ -1,0 +1,4705 @@
+{
+ "source": "https://igdigi.com/free-software",
+ "license": "CC BY 4.0, IG Digital Lab",
+ "checked": "2026-12-16",
+ "plans_and_prices_read": "2026-12-16",
+ "jobs": {
+  "invoicing": "Invoices & books",
+  "crm": "Customers",
+  "scheduling": "Booking",
+  "contracts-pdf": "Contracts & PDF",
+  "office": "Documents",
+  "photo-design": "Photo & design",
+  "video-audio": "Video & audio",
+  "websites-stores": "Website & store",
+  "chat-support": "Chat & support",
+  "projects": "Projects & tasks",
+  "files-backup": "Files & backup",
+  "passwords": "Passwords & safety",
+  "automation": "Automation",
+  "ai": "AI on your computer",
+  "inventory-pos": "Stock & checkout",
+  "team": "Team & hours",
+  "meetings": "Calls & remote help",
+  "analytics": "Numbers"
+ },
+ "programs": [
+  {
+   "name": "4ga Boards",
+   "line": "Manage projects on shared boards with lists, cards and tasks that update live for everyone.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web",
+    "android"
+   ],
+   "catch": "The free copy runs only on your own server with Docker, and the hosted Pro version is paid.",
+   "tasks": [
+    "projects"
+   ],
+   "url": "https://github.com/RARgames/4gaBoards",
+   "site": "https://4gaboards.com",
+   "stars": 747,
+   "licence": "MIT",
+   "pushed": "2026-12-15"
+  },
+  {
+   "name": "7-Zip",
+   "line": "Open and create ZIP, 7z and many other archive files on Windows, at work or at home.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "windows"
+   ],
+   "catch": "The program with windows and buttons is for Windows only. Mac and Linux get a command-line version.",
+   "tasks": [
+    "files-backup"
+   ],
+   "url": "https://github.com/ip7z/7zip",
+   "site": "https://www.7-zip.org",
+   "stars": 4833,
+   "licence": "Read the license",
+   "pushed": "2026-11-07"
+  },
+  {
+   "name": "Activepieces",
+   "line": "Connect your apps so a new invoice, form entry or message triggers the next step automatically.",
+   "replaces": [
+    "Zapier"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web",
+    "linux"
+   ],
+   "catch": "The free plan is limited; you pay by how many times your flows run, or host it yourself.",
+   "tasks": [
+    "automation"
+   ],
+   "url": "https://github.com/activepieces/activepieces",
+   "site": "https://www.activepieces.com",
+   "stars": 26144,
+   "licence": "Read the license",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Admidio",
+   "line": "Keep member lists, events, registrations, messages and shared documents for a club or group in one place.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "You must host it yourself on a web server with PHP and a database; no hosted version is offered.",
+   "tasks": [
+    "crm",
+    "team"
+   ],
+   "url": "https://github.com/Admidio/admidio",
+   "site": "https://www.admidio.org",
+   "stars": 492,
+   "licence": "GPL-2.0",
+   "pushed": "2026-12-13"
+  },
+  {
+   "name": "Aegis Authenticator",
+   "line": "Generate two-step login codes on your Android phone, with an encrypted vault and automatic backups.",
+   "replaces": [],
+   "start": "phone",
+   "platforms": [
+    "android"
+   ],
+   "catch": "It runs on Android only, with no iPhone version, so keep your backups safe.",
+   "tasks": [
+    "passwords"
+   ],
+   "url": "https://github.com/beemdevelopment/Aegis",
+   "site": "https://getaegis.app",
+   "stars": 13832,
+   "licence": "GPL-3.0",
+   "pushed": "2026-11-27"
+  },
+  {
+   "name": "Akaunting",
+   "line": "Keep the books of a small company: invoices, expenses, bank accounts and reports in one place.",
+   "replaces": [
+    "QuickBooks",
+    "Xero",
+    "FreshBooks"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "The free cloud plan stops at 20 invoices and 5 bills; a free copy on your server allows two users and 1,000 invoices.",
+   "tasks": [
+    "invoicing"
+   ],
+   "url": "https://github.com/akaunting/akaunting",
+   "site": "https://akaunting.com",
+   "stars": 10386,
+   "licence": "Own license terms",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "AliasVault",
+   "line": "Store passwords and passkeys and create a separate email address for each website you sign up to.",
+   "replaces": [],
+   "start": "browser",
+   "platforms": [
+    "web",
+    "ios",
+    "android"
+   ],
+   "catch": "Paid Premium and Family plans are planned for the hosted version, and self-hosting needs Docker.",
+   "tasks": [
+    "passwords"
+   ],
+   "url": "https://github.com/aliasvault/aliasvault",
+   "site": "https://www.aliasvault.com",
+   "stars": 3669,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "anarlog",
+   "line": "Take meeting notes from your computer's audio, with no bot joining the call, and keep them local.",
+   "replaces": [
+    "Granola"
+   ],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "Windows and Linux versions are beta, and cloud transcription and sync need the paid Pro plan.",
+   "tasks": [
+    "meetings",
+    "ai"
+   ],
+   "url": "https://github.com/fastrepl/anarlog",
+   "site": "https://anarlog.so",
+   "stars": 10185,
+   "licence": "MIT",
+   "pushed": "2026-12-17"
+  },
+  {
+   "name": "AnythingLLM",
+   "line": "Chat with your own documents and run an AI assistant that works on your computer.",
+   "replaces": [
+    "ChatGPT"
+   ],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux",
+    "android"
+   ],
+   "catch": "The desktop app is for one person; team accounts and the website chat widget need the Docker version.",
+   "tasks": [
+    "ai"
+   ],
+   "url": "https://github.com/Mintplex-Labs/anything-llm",
+   "site": "https://anythingllm.com",
+   "stars": 69319,
+   "licence": "MIT",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Apache Answer",
+   "line": "Run a question and answer site for customers or staff, with voting, tags and search.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "You must install it on your own server with Docker; extra features come from plugins built by developers.",
+   "tasks": [
+    "chat-support"
+   ],
+   "url": "https://github.com/apache/answer",
+   "site": "https://answer.apache.org",
+   "stars": 15732,
+   "licence": "Apache-2.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "AppFlowy",
+   "line": "Keep notes, wikis, projects and task boards in one workspace on your own computer or phone.",
+   "replaces": [
+    "Notion",
+    "Evernote"
+   ],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux",
+    "ios",
+    "android"
+   ],
+   "catch": "The free plan is for one person, with 100 MB of storage. Adding your team costs from $12 per person a month.",
+   "tasks": [
+    "projects",
+    "office"
+   ],
+   "url": "https://github.com/AppFlowy-IO/AppFlowy",
+   "site": "https://appflowy.com",
+   "stars": 80554,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-11"
+  },
+  {
+   "name": "Atlas CMMS",
+   "line": "Create and assign maintenance work orders, track equipment and spare parts, and review cost reports.",
+   "replaces": [],
+   "start": "browser",
+   "platforms": [
+    "web",
+    "ios",
+    "android"
+   ],
+   "catch": "The free hosted plan covers equipment and work orders. Spare parts and cost tracking start at $10 per person a month.",
+   "tasks": [
+    "projects",
+    "inventory-pos"
+   ],
+   "url": "https://github.com/Grashjs/cmms",
+   "site": "https://atlas-cmms.com",
+   "stars": 897,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-15"
+  },
+  {
+   "name": "Audacity",
+   "line": "Record and edit audio on several tracks, apply effects, and export to MP3, WAV or FLAC.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "Audacity 4 has an entirely new interface, so older tutorials for version 3 may not match what you see.",
+   "tasks": [
+    "video-audio"
+   ],
+   "url": "https://github.com/audacity/audacity",
+   "site": "https://www.audacityteam.org/manual/getting-started/",
+   "stars": 19353,
+   "licence": "Read the license",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Backrest",
+   "line": "Schedule backups of your folders and restore files from past snapshots in a simple web page.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "You choose and set up the backup storage yourself, such as S3, B2 or SFTP.",
+   "tasks": [
+    "files-backup"
+   ],
+   "url": "https://github.com/garethgeorge/backrest",
+   "site": "",
+   "stars": 8181,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-14"
+  },
+  {
+   "name": "Bagisto",
+   "line": "Launch an online store or a marketplace of several sellers, installed with one Docker command.",
+   "replaces": [
+    "Shopify",
+    "Ecwid"
+   ],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "You must run it on your own server with Docker, or pay for Bagisto hosting from $25 a month.",
+   "tasks": [
+    "websites-stores"
+   ],
+   "url": "https://github.com/bagisto/bagisto",
+   "site": "https://bagisto.com",
+   "stars": 28558,
+   "licence": "MIT",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Baserow",
+   "line": "Keep customer lists, jobs and inventory in spreadsheet-style tables with forms, kanban boards and dashboards.",
+   "replaces": [
+    "Airtable"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "The free hosted plan allows 3,000 rows per workspace. More rows start at $10 per person a month.",
+   "tasks": [
+    "office",
+    "inventory-pos"
+   ],
+   "url": "https://github.com/baserow/baserow",
+   "site": "https://baserow.io",
+   "stars": 6564,
+   "licence": "Read the license",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "BentoPDF",
+   "line": "Merge, split, compress, edit and sign PDF files in your browser without uploading them.",
+   "replaces": [],
+   "start": "browser",
+   "platforms": [
+    "web",
+    "windows",
+    "mac",
+    "linux",
+    "ios",
+    "android"
+   ],
+   "catch": "Some tool components load from an outside content network unless you set up your own copy.",
+   "tasks": [
+    "office",
+    "contracts-pdf"
+   ],
+   "url": "https://github.com/alam00000/bentopdf",
+   "site": "https://bentopdf.com/",
+   "stars": 16727,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Bigcapital",
+   "line": "Keep your books, send sales invoices, track stock and expenses, and run financial reports.",
+   "replaces": [
+    "QuickBooks",
+    "Xero",
+    "Wave"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "The free hosted plan stops at 15 invoices and bills. After that it is $20 a month, or your own server.",
+   "tasks": [
+    "invoicing",
+    "inventory-pos"
+   ],
+   "url": "https://github.com/bigcapitalhq/bigcapital",
+   "site": "https://bigcapital.app",
+   "stars": 4334,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Bitwarden",
+   "line": "Store and autofill passwords in a browser extension, and share logins safely with your team.",
+   "replaces": [
+    "1Password",
+    "LastPass"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web",
+    "windows",
+    "mac",
+    "linux",
+    "ios",
+    "android"
+   ],
+   "catch": "Plans for teams and families are paid yearly subscriptions priced in US dollars.",
+   "tasks": [
+    "passwords",
+    "team"
+   ],
+   "url": "https://github.com/bitwarden/clients",
+   "site": "https://bitwarden.com",
+   "stars": 14448,
+   "licence": "Read the license",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "BleachBit",
+   "line": "Delete temporary files, browser caches and traces to free disk space, after previewing every file.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "linux"
+   ],
+   "catch": "It runs only on Windows and Linux, and deleted files are gone for good once you confirm.",
+   "tasks": [
+    "files-backup"
+   ],
+   "url": "https://github.com/bleachbit/bleachbit",
+   "site": "https://www.bleachbit.org",
+   "stars": 7812,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Buzz",
+   "line": "Turn audio and video recordings into text transcripts and translations, offline on your own computer.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "The Windows app is unsigned, so you click past a warning. The Mac version needs an Apple chip.",
+   "tasks": [
+    "video-audio",
+    "ai"
+   ],
+   "url": "https://github.com/chidiwilliams/buzz",
+   "site": "https://chidiwilliams.github.io/buzz",
+   "stars": 23513,
+   "licence": "MIT",
+   "pushed": "2026-12-15"
+  },
+  {
+   "name": "Canvix",
+   "line": "Make social posts, flyers, presentations and logos from templates in the browser and export them without watermarks.",
+   "replaces": [
+    "Canva"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "The AI features need your own API keys, and the project is only a few months old.",
+   "tasks": [
+    "photo-design"
+   ],
+   "url": "https://github.com/mir-ashiq/canvix",
+   "site": "https://canvix.app",
+   "stars": 1019,
+   "licence": "MIT",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "changedetection.io",
+   "line": "Watch web pages for changes, such as a competitor's price or a restock, and get an alert.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web",
+    "linux",
+    "windows"
+   ],
+   "catch": "Free only on your own server; the hosted version costs $8.99 a month.",
+   "tasks": [
+    "automation",
+    "analytics"
+   ],
+   "url": "https://github.com/dgtlmoon/changedetection.io",
+   "site": "https://changedetection.io",
+   "stars": 36472,
+   "licence": "Apache-2.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Chatwoot",
+   "line": "Answer customers from one shared inbox covering website chat, email, WhatsApp, Facebook, Instagram and SMS.",
+   "replaces": [
+    "Intercom",
+    "Zendesk"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "The free hosted plan allows 2 people and 500 conversations a month, and keeps them for 30 days. More costs $19 per person a month.",
+   "tasks": [
+    "chat-support"
+   ],
+   "url": "https://github.com/chatwoot/chatwoot",
+   "site": "https://www.chatwoot.com/help-center",
+   "stars": 41557,
+   "licence": "Read the license",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "ChiefOnboarding",
+   "line": "Guide new hires through to-do lists, forms, welcome pages and training before and after day one.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "The free software comes as is; the authors host it or give quick support only for a paid fee.",
+   "tasks": [
+    "team"
+   ],
+   "url": "https://github.com/chiefonboarding/ChiefOnboarding",
+   "site": "https://chiefonboarding.com",
+   "stars": 944,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-15"
+  },
+  {
+   "name": "ChurchCRM",
+   "line": "Keep church members, families, groups, events, attendance, giving, and volunteers in one place.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "You must run it on your own web hosting, or use a third-party one-click hosting service.",
+   "tasks": [
+    "crm"
+   ],
+   "url": "https://github.com/ChurchCRM/CRM",
+   "site": "https://churchcrm.io/",
+   "stars": 1020,
+   "licence": "MIT",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "CiviCRM",
+   "line": "Track donors, members, events, and contributions for a nonprofit or advocacy group.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "It needs your own WordPress, Drupal, Joomla or server setup, and professional help is paid.",
+   "tasks": [
+    "crm"
+   ],
+   "url": "https://github.com/civicrm/civicrm-core",
+   "site": "",
+   "stars": 802,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Concat",
+   "line": "Cut and caption videos on your own computer, with voice cleanup and background removal, and no watermark.",
+   "replaces": [
+    "CapCut"
+   ],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux",
+    "android"
+   ],
+   "catch": "It is still in beta, and the Windows builds are not signed, so you must click past a security warning.",
+   "tasks": [
+    "video-audio"
+   ],
+   "url": "https://github.com/jub0t/Concat",
+   "site": "https://concatapp.com",
+   "stars": 27875,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Concrete CMS",
+   "line": "Edit your website pages in place, so staff can update content without technical training.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "You must host it yourself, and the copy on GitHub needs developer tools such as Composer.",
+   "tasks": [
+    "websites-stores"
+   ],
+   "url": "https://github.com/concretecms/concretecms",
+   "site": "https://www.concretecms.org",
+   "stars": 854,
+   "licence": "MIT",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Cryptomator",
+   "line": "Encrypt files inside your Dropbox or Google Drive folder so only you can open them.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "It only encrypts folders in a cloud service you already use and provides no storage of its own.",
+   "tasks": [
+    "files-backup"
+   ],
+   "url": "https://github.com/cryptomator/cryptomator",
+   "site": "https://cryptomator.org",
+   "stars": 16703,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "CryptPad",
+   "line": "Write documents, sheets and boards together in a browser, with everything encrypted on your device.",
+   "replaces": [
+    "Microsoft Office",
+    "Google Workspace"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "You must trust whoever runs the server, since the encryption code is loaded from that server.",
+   "tasks": [
+    "office",
+    "files-backup"
+   ],
+   "url": "https://github.com/cryptpad/cryptpad",
+   "site": "https://cryptpad.org",
+   "stars": 8142,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Cyberduck",
+   "line": "Browse and transfer files on FTP servers, WebDAV, Dropbox, Google Drive and cloud storage from your desktop.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac"
+   ],
+   "catch": "It runs on Mac and Windows only and connects to storage you already have, with none included.",
+   "tasks": [
+    "files-backup"
+   ],
+   "url": "https://github.com/iterate-ch/cyberduck",
+   "site": "https://cyberduck.io",
+   "stars": 4959,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "darktable",
+   "line": "Organize and develop raw camera photos, adjust light and color, and export finished pictures to a folder.",
+   "replaces": [
+    "Lightroom"
+   ],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "The Mac version needs an Apple chip and macOS 13.5 or newer; there is no official build for Intel Macs.",
+   "tasks": [
+    "photo-design"
+   ],
+   "url": "https://github.com/darktable-org/darktable",
+   "site": "https://www.darktable.org",
+   "stars": 13636,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Discourse",
+   "line": "Run a discussion forum where customers ask questions, help each other, and chat in real time.",
+   "replaces": [
+    "Circle"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web",
+    "ios",
+    "android"
+   ],
+   "catch": "Official hosting has a free plan and paid plans; installing it yourself needs a server and a command.",
+   "tasks": [
+    "chat-support"
+   ],
+   "url": "https://github.com/discourse/discourse",
+   "site": "https://www.discourse.org",
+   "stars": 48199,
+   "licence": "GPL-2.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Docmost",
+   "line": "Build a team wiki with nested pages, comments, page history and public sharing links.",
+   "replaces": [
+    "Confluence",
+    "Notion"
+   ],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "Boards, integrations, single sign-on and AI are in paid editions; the free core has to be hosted by you.",
+   "tasks": [
+    "office",
+    "team"
+   ],
+   "url": "https://github.com/docmost/docmost",
+   "site": "https://docmost.com",
+   "stars": 22675,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Docspell",
+   "line": "Sort scanned papers and emailed files into a searchable archive with tags and suggested categories.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web",
+    "android"
+   ],
+   "catch": "You run it yourself with Docker or a Debian package, and you need a scanner to digitize paper.",
+   "tasks": [
+    "files-backup",
+    "office"
+   ],
+   "url": "https://github.com/eikek/docspell",
+   "site": "https://docspell.org",
+   "stars": 2365,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-12"
+  },
+  {
+   "name": "Documenso",
+   "line": "Send a contract to clients, collect their signatures online, and keep the signed PDF.",
+   "replaces": [
+    "DocuSign",
+    "PandaDoc"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "Bigger companies are pointed to a paid Enterprise plan; running it yourself needs a Postgres database.",
+   "tasks": [
+    "contracts-pdf"
+   ],
+   "url": "https://github.com/documenso/documenso",
+   "site": "https://documenso.com",
+   "stars": 16124,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "DocuSeal",
+   "line": "Build a fillable PDF form, send it to clients, and collect their signatures on any device.",
+   "replaces": [
+    "DocuSign",
+    "PandaDoc"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web",
+    "ios",
+    "android"
+   ],
+   "catch": "The free plan sends 10 signing requests by email a month; reminders, bulk send and your own logo are paid.",
+   "tasks": [
+    "contracts-pdf"
+   ],
+   "url": "https://github.com/docusealco/docuseal",
+   "site": "https://www.docuseal.com",
+   "stars": 19353,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-14"
+  },
+  {
+   "name": "Dolibarr ERP & CRM",
+   "line": "Manage contacts, quotes, invoices, orders, stock, and accounting in one business program.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "web",
+    "windows",
+    "linux"
+   ],
+   "catch": "You install it on your own computer or server, and ready-made cloud hosting from partners costs money.",
+   "tasks": [
+    "invoicing",
+    "inventory-pos"
+   ],
+   "url": "https://github.com/Dolibarr/dolibarr",
+   "site": "https://www.dolibarr.org",
+   "stars": 7980,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Doory",
+   "line": "Design posters, social posts, slides and business cards in the browser and export them as PDF or images.",
+   "replaces": [
+    "Canva"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "It is a young project with only ten starter templates, so expect rough edges.",
+   "tasks": [
+    "photo-design"
+   ],
+   "url": "https://github.com/shaongitbd/doory",
+   "site": "https://doory.art",
+   "stars": 3235,
+   "licence": "Read the license",
+   "pushed": "2026-12-06"
+  },
+  {
+   "name": "draw.io",
+   "line": "Draw flowcharts, floor plans, org charts and process diagrams in your browser, and export them as images or PDF.",
+   "replaces": [],
+   "start": "browser",
+   "platforms": [
+    "web",
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "This repository is only a test version for trying it out; a paid production version exists for deployments.",
+   "tasks": [
+    "office",
+    "photo-design"
+   ],
+   "url": "https://github.com/jgraph/drawio",
+   "site": "https://www.drawio.com",
+   "stars": 9919,
+   "licence": "Apache-2.0",
+   "pushed": "2026-12-14"
+  },
+  {
+   "name": "draw.io Desktop",
+   "line": "Draw flowcharts, floor plans and process diagrams on your own computer and keep the files locally.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "The main Windows installer needs administrator rights; the .msi and .zip versions on the same page do not.",
+   "tasks": [
+    "office",
+    "photo-design"
+   ],
+   "url": "https://github.com/jgraph/drawio-desktop",
+   "site": "https://www.drawio.com",
+   "stars": 64466,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-15"
+  },
+  {
+   "name": "Duplicati",
+   "line": "Back up folders on a schedule, encrypted, to cloud storage or a remote file server.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "It does not include storage, so you must arrange a cloud account or file server to hold the backups.",
+   "tasks": [
+    "files-backup"
+   ],
+   "url": "https://github.com/duplicati/duplicati",
+   "site": "",
+   "stars": 15349,
+   "licence": "Read the license",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Easy!Appointments",
+   "line": "Give customers a booking page and keep one appointment calendar for your whole team.",
+   "replaces": [
+    "Calendly"
+   ],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "It runs only on a server you host and maintain yourself, with PHP and a MySQL database.",
+   "tasks": [
+    "scheduling"
+   ],
+   "url": "https://github.com/alextselegidis/easyappointments",
+   "site": "https://easyappointments.org",
+   "stars": 4548,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-14"
+  },
+  {
+   "name": "Ente",
+   "line": "Back up photos and store documents in an encrypted cloud account, with apps for phone, web and desktop.",
+   "replaces": [
+    "Google Photos",
+    "Apple Photos",
+    "Dropbox",
+    "Google Drive"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web",
+    "ios",
+    "android",
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "Ente Photos is a paid service, with only 10GB of storage free.",
+   "tasks": [
+    "files-backup",
+    "photo-design"
+   ],
+   "url": "https://github.com/ente/ente",
+   "site": "https://ente.com",
+   "stars": 31114,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "ERPNext",
+   "line": "Run accounting, invoices, stock, sales orders, projects, and a point of sale from one system.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "You must host it yourself with Docker, or pay Frappe Cloud for hosting.",
+   "tasks": [
+    "invoicing",
+    "inventory-pos"
+   ],
+   "url": "https://github.com/frappe/erpnext",
+   "site": "https://frappe.io/erpnext",
+   "stars": 42216,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "EspoCRM",
+   "line": "Keep customers, contacts, sales opportunities, and support cases together in one simple browser-based CRM.",
+   "replaces": [
+    "Salesforce",
+    "HubSpot"
+   ],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "You must set up and maintain a server with PHP and a database yourself.",
+   "tasks": [
+    "crm"
+   ],
+   "url": "https://github.com/espocrm/espocrm",
+   "site": "https://www.espocrm.com",
+   "stars": 3730,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Etherpad",
+   "line": "Edit a text document together with colleagues in real time and see who wrote what.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "It runs only on a server you set up yourself, with git and Node.js installed first.",
+   "tasks": [
+    "office",
+    "team"
+   ],
+   "url": "https://github.com/ether/etherpad",
+   "site": "https://etherpad.org",
+   "stars": 18669,
+   "licence": "Apache-2.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Excalidraw",
+   "line": "Sketch diagrams and wireframes on a shared whiteboard with a hand-drawn look, right in the browser.",
+   "replaces": [],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "Saving unlimited scenes to the cloud and team admin controls come only with the paid Excalidraw+ workspace.",
+   "tasks": [
+    "office",
+    "team"
+   ],
+   "url": "https://github.com/excalidraw/excalidraw",
+   "site": "https://excalidraw.com",
+   "stars": 137552,
+   "licence": "MIT",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "farmOS",
+   "line": "Keep farm records and plan fieldwork in a web app that you can open from any device.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "You must install it on your own server, or pay a hosting company such as Farmier.",
+   "tasks": [
+    "projects",
+    "inventory-pos"
+   ],
+   "url": "https://github.com/farmOS/farmOS",
+   "site": "https://farmOS.org",
+   "stars": 1401,
+   "licence": "GPL-2.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Fider",
+   "line": "Let customers post ideas and requests on a public board, vote on them, and see what matters.",
+   "replaces": [],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "The free hosted board allows 250 feedback items; running it yourself makes you responsible for everything.",
+   "tasks": [
+    "chat-support"
+   ],
+   "url": "https://github.com/getfider/fider",
+   "site": "https://fider.io",
+   "stars": 4686,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-14"
+  },
+  {
+   "name": "Flameshot",
+   "line": "Take screenshots, then add arrows, text, blur and highlights on screen before saving or sharing them.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "On a Mac the first launch can be blocked by security settings, and you must choose Open Anyway.",
+   "tasks": [
+    "photo-design"
+   ],
+   "url": "https://github.com/flameshot-org/flameshot",
+   "site": "https://flameshot.org",
+   "stars": 31922,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Formbricks",
+   "line": "Build customer feedback surveys without code and share them as a link or on your website.",
+   "replaces": [
+    "Qualtrics",
+    "Typeform"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "Some features are only in the paid Enterprise Edition, and self-hosting needs Docker on your own server.",
+   "tasks": [
+    "analytics"
+   ],
+   "url": "https://github.com/formbricks/formbricks",
+   "site": "https://formbricks.com",
+   "stars": 13402,
+   "licence": "Read the license",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Frappe CRM",
+   "line": "Track prospects and deals on a drag-and-drop board with notes, tasks, calls, and messages.",
+   "replaces": [
+    "Salesforce",
+    "HubSpot"
+   ],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "You must install it yourself with Docker or bench, or pay Frappe Cloud for hosting.",
+   "tasks": [
+    "crm"
+   ],
+   "url": "https://github.com/frappe/crm",
+   "site": "https://frappe.io/crm",
+   "stars": 4137,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Frappe Helpdesk",
+   "line": "Turn support emails into tickets, assign them to agents, and track response deadlines.",
+   "replaces": [
+    "Zendesk",
+    "Intercom"
+   ],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "Hosting on Frappe Cloud starts at $25 a month after a 7 day trial; self-hosting needs command line setup.",
+   "tasks": [
+    "chat-support"
+   ],
+   "url": "https://github.com/frappe/helpdesk",
+   "site": "https://frappe.io/helpdesk",
+   "stars": 3551,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Frappe HR",
+   "line": "Run employee records, leave, attendance, expense claims and payroll in one HR system.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web",
+    "ios",
+    "android"
+   ],
+   "catch": "It has to be installed on a server or hosted on Frappe Cloud, and the payroll tax rules shown are for India.",
+   "tasks": [
+    "team"
+   ],
+   "url": "https://github.com/frappe/hrms",
+   "site": "https://frappe.io/hr",
+   "stars": 9282,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Frappe Learning",
+   "line": "Build and sell online courses with lessons, quizzes, live classes and certificates for staff or customers.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web",
+    "ios",
+    "android"
+   ],
+   "catch": "Easiest on paid Frappe Cloud hosting; otherwise you set up and run the server yourself.",
+   "tasks": [
+    "team"
+   ],
+   "url": "https://github.com/frappe/lms",
+   "site": "https://frappe.io/learning",
+   "stars": 3490,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "FreeScout",
+   "line": "Handle customer emails and chats in a shared inbox where your team can reply together.",
+   "replaces": [
+    "Zendesk",
+    "Help Scout",
+    "Intercom"
+   ],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "You host it yourself on PHP and MySQL hosting, or use a separate managed hosting service.",
+   "tasks": [
+    "chat-support"
+   ],
+   "url": "https://github.com/freescout-help-desk/freescout",
+   "site": "https://freescout.net",
+   "stars": 4722,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "GanttProject",
+   "line": "Draw project schedules as Gantt charts with task dependencies, resources and costs, and export them to PDF.",
+   "replaces": [
+    "Microsoft Project"
+   ],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "Sharing a plan with a team needs WebDAV or the paid GanttProject Cloud service.",
+   "tasks": [
+    "projects",
+    "scheduling"
+   ],
+   "url": "https://github.com/bardsoftware/ganttproject",
+   "site": "https://ganttproject.biz",
+   "stars": 1135,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Ghost",
+   "line": "Publish a website with a blog, send newsletters, and sell paid memberships to your readers.",
+   "replaces": [
+    "Substack",
+    "Squarespace"
+   ],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "Free only if you run it yourself on a server; the hosted version starts with a 14 day trial.",
+   "tasks": [
+    "websites-stores"
+   ],
+   "url": "https://github.com/TryGhost/Ghost",
+   "site": "https://ghost.org",
+   "stars": 56051,
+   "licence": "MIT",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "GIMP",
+   "line": "Retouch photos, cut out backgrounds and make graphics in a full image editor on your computer.",
+   "replaces": [
+    "Photoshop"
+   ],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "Some extras come as plugins made by other people, which you find and add yourself.",
+   "tasks": [
+    "photo-design"
+   ],
+   "url": "https://github.com/GNOME/gimp",
+   "site": "https://www.gimp.org",
+   "stars": 6666,
+   "licence": "Read the license",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "GnuCash",
+   "line": "Track bank accounts, income and expenses, and print balanced financial reports on your own computer.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "It works on double-entry bookkeeping rules, so expect to learn them, and support comes from volunteers.",
+   "tasks": [
+    "invoicing"
+   ],
+   "url": "https://github.com/Gnucash/gnucash",
+   "site": "https://www.gnucash.org",
+   "stars": 4455,
+   "licence": "Read the license",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "GoatCounter",
+   "line": "Count visits to your website with a single script tag, without tracking individual visitors.",
+   "replaces": [
+    "Google Analytics"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "The free hosted service runs on donations, and it gives simple visit counts, not profiles of visitors.",
+   "tasks": [
+    "analytics"
+   ],
+   "url": "https://github.com/arp242/goatcounter",
+   "site": "https://www.goatcounter.com",
+   "stars": 6264,
+   "licence": "Read the license",
+   "pushed": "2026-09-27"
+  },
+  {
+   "name": "Grist",
+   "line": "Keep customer, job or stock lists in a spreadsheet that works like a database, with formulas.",
+   "replaces": [
+    "Airtable"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web",
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "The free code lacks some features of the paid edition, and the hosted version has paid plans.",
+   "tasks": [
+    "office",
+    "inventory-pos"
+   ],
+   "url": "https://github.com/gristlabs/grist-core",
+   "site": "https://www.getgrist.com",
+   "stars": 12208,
+   "licence": "Apache-2.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "HandBrake",
+   "line": "Convert video files into formats that play on phones, tablets, TVs and web pages.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "It converts finished video files into new formats and is not a video editor.",
+   "tasks": [
+    "video-audio"
+   ],
+   "url": "https://github.com/HandBrake/HandBrake",
+   "site": "https://handbrake.fr",
+   "stars": 25412,
+   "licence": "Read the license",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Handy",
+   "line": "Press a shortcut, speak, and your words appear as typed text in any app, offline.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "It only turns speech into text in a text field; it does not record or summarize meetings.",
+   "tasks": [
+    "ai"
+   ],
+   "url": "https://github.com/cjpais/Handy",
+   "site": "https://handy.computer",
+   "stars": 42864,
+   "licence": "MIT",
+   "pushed": "2026-12-09"
+  },
+  {
+   "name": "Hex",
+   "line": "Hold a key, speak, and your words are typed into whatever app you are using.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux",
+    "ios",
+    "android"
+   ],
+   "catch": "The Mac version needs an Apple chip and macOS 15, the Android app is a preview, and it first downloads a speech model.",
+   "tasks": [
+    "ai"
+   ],
+   "url": "https://github.com/anomalyco/hex",
+   "site": "https://anoma.ly/hex",
+   "stars": 10874,
+   "licence": "MIT",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "HeyForm",
+   "line": "Build contact forms, quotes requests, quizzes and surveys with conditional questions and share them by link.",
+   "replaces": [
+    "Typeform"
+   ],
+   "start": "server",
+   "platforms": [
+    "web",
+    "linux"
+   ],
+   "catch": "Free only if you host it yourself; the official hosted service is the easier route and has its own pricing.",
+   "tasks": [
+    "websites-stores"
+   ],
+   "url": "https://github.com/heyform/heyform",
+   "site": "https://heyform.net",
+   "stars": 9113,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Hi.Events",
+   "line": "Sell tickets for workshops, classes, and events online, check people in, and keep your own customer data.",
+   "replaces": [
+    "Eventbrite",
+    "Ticket Tailor"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "Free events cost nothing. On paid tickets it takes 1.25% plus $0.60 each, which you can pass on to buyers.",
+   "tasks": [
+    "websites-stores",
+    "scheduling"
+   ],
+   "url": "https://github.com/HiEventsDev/Hi.Events",
+   "site": "https://hi.events",
+   "stars": 4231,
+   "licence": "Read the license",
+   "pushed": "2026-12-13"
+  },
+  {
+   "name": "Horilla",
+   "line": "Handle hiring, onboarding, attendance, leave, payroll and performance reviews for your staff in one system.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web",
+    "ios",
+    "android"
+   ],
+   "catch": "Free only if you run it on your own server; the managed cloud costs $7 per user monthly.",
+   "tasks": [
+    "team"
+   ],
+   "url": "https://github.com/horilla/horilla-hr",
+   "site": "https://www.horilla.com/",
+   "stars": 1564,
+   "licence": "LGPL-2.1",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "ImageOptim",
+   "line": "Shrink photo and image files by dragging them in, so web pages load faster and keep their quality.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "mac"
+   ],
+   "catch": "It runs only on Mac computers, and there is no Windows version.",
+   "tasks": [
+    "photo-design",
+    "websites-stores"
+   ],
+   "url": "https://github.com/ImageOptim/ImageOptim",
+   "site": "https://imageoptim.com/mac",
+   "stars": 10062,
+   "licence": "GPL-2.0",
+   "pushed": "2026-07-13"
+  },
+  {
+   "name": "Immich",
+   "line": "Store, search and share your photos and videos from your own server, with phone apps for backup.",
+   "replaces": [
+    "Google Photos"
+   ],
+   "start": "server",
+   "platforms": [
+    "web",
+    "android",
+    "ios"
+   ],
+   "catch": "You must run your own server first, and the authors warn you to keep separate backups of your photos.",
+   "tasks": [
+    "files-backup",
+    "photo-design"
+   ],
+   "url": "https://github.com/immich-app/immich",
+   "site": "https://immich.app",
+   "stars": 121634,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Inkscape",
+   "line": "Draw logos, icons, diagrams and maps as vector graphics that stay sharp at any size.",
+   "replaces": [
+    "Illustrator",
+    "Figma"
+   ],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "It draws shapes and lettering; for photos you need an image editor such as GIMP.",
+   "tasks": [
+    "photo-design"
+   ],
+   "url": "https://gitlab.com/inkscape/inkscape",
+   "site": "https://www.inkscape.org/",
+   "stars": 4035,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "InvenTree",
+   "line": "Track parts and stock levels, with bills of materials, purchase orders and sales orders.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web",
+    "ios",
+    "android"
+   ],
+   "catch": "You must install it on a server first, using Docker or Linux packages, then use it in a browser.",
+   "tasks": [
+    "inventory-pos"
+   ],
+   "url": "https://github.com/inventree/InvenTree",
+   "site": "https://docs.inventree.org",
+   "stars": 8207,
+   "licence": "MIT",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Invoice Ninja",
+   "line": "Send quotes and invoices, take card payments, and track expenses and hours per client.",
+   "replaces": [
+    "QuickBooks",
+    "Xero",
+    "FreshBooks"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web",
+    "windows",
+    "mac",
+    "linux",
+    "ios",
+    "android"
+   ],
+   "catch": "The free plan has four invoice designs; your own colors, fonts and the other designs are on paid plans.",
+   "tasks": [
+    "invoicing"
+   ],
+   "url": "https://github.com/invoiceninja/invoiceninja",
+   "site": "https://invoiceninja.com",
+   "stars": 10728,
+   "licence": "Own license terms",
+   "pushed": "2026-12-15"
+  },
+  {
+   "name": "InvoicePlane",
+   "line": "Write quotes and invoices, keep client records, and track payments from your own website.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "You must host it on your own web server, and support comes only from volunteers.",
+   "tasks": [
+    "invoicing"
+   ],
+   "url": "https://github.com/InvoicePlane/InvoicePlane",
+   "site": "https://www.invoiceplane.com",
+   "stars": 3323,
+   "licence": "Read the license",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "InvoiceShelf",
+   "line": "Create invoices and estimates, record payments and expenses, and give customers a portal to pay.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "You host it on your own server, and only the 2.x release is meant for real data.",
+   "tasks": [
+    "invoicing"
+   ],
+   "url": "https://github.com/InvoiceShelf/InvoiceShelf",
+   "site": "https://invoiceshelf.com",
+   "stars": 2137,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-07"
+  },
+  {
+   "name": "Invoke",
+   "line": "Generate images with AI on your own computer, then touch them up on a layered canvas.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "It needs a computer with a strong graphics card, and some image models are licensed for non-commercial use only.",
+   "tasks": [
+    "ai",
+    "photo-design"
+   ],
+   "url": "https://github.com/invoke-ai/InvokeAI",
+   "site": "https://invoke.ai",
+   "stars": 29365,
+   "licence": "Apache-2.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Jan",
+   "line": "Chat with an AI assistant that runs offline on your computer and keeps your data private.",
+   "replaces": [
+    "ChatGPT"
+   ],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "Local models need a capable computer with plenty of memory, or you connect paid cloud AI accounts.",
+   "tasks": [
+    "ai"
+   ],
+   "url": "https://github.com/janhq/jan",
+   "site": "https://jan.ai/",
+   "stars": 46695,
+   "licence": "Read the license",
+   "pushed": "2026-11-23"
+  },
+  {
+   "name": "Jitsi Meet",
+   "line": "Hold video meetings with screen sharing and chat from a web browser or phone app.",
+   "replaces": [
+    "Zoom",
+    "Microsoft Teams"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web",
+    "android",
+    "ios"
+   ],
+   "catch": "The authors say you need a Google, Facebook or GitHub account to start a meeting.",
+   "tasks": [
+    "meetings"
+   ],
+   "url": "https://github.com/jitsi/jitsi-meet",
+   "site": "https://jitsi.org/meet",
+   "stars": 30437,
+   "licence": "Apache-2.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Joomla",
+   "line": "Build a website with pages, user permission levels and extensions on your own web hosting.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "A real site needs web hosting with PHP and a database. The free trial site has 500 MB and must be renewed every 30 days.",
+   "tasks": [
+    "websites-stores"
+   ],
+   "url": "https://github.com/joomla/joomla-cms",
+   "site": "https://www.joomla.org",
+   "stars": 5180,
+   "licence": "GPL-2.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Joplin",
+   "line": "Keep searchable notes and to-do lists in notebooks on your computer and phone, working offline.",
+   "replaces": [
+    "Evernote",
+    "OneNote",
+    "Roam Research"
+   ],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux",
+    "ios",
+    "android"
+   ],
+   "catch": "Syncing between devices goes through a cloud service you pick, such as Nextcloud, Dropbox, OneDrive or Joplin Cloud.",
+   "tasks": [
+    "office"
+   ],
+   "url": "https://github.com/laurent22/joplin",
+   "site": "https://joplinapp.org",
+   "stars": 57649,
+   "licence": "Read the license",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Kan",
+   "line": "Plan work on shared Kanban boards with cards, labels, comments, and imports of your Trello boards.",
+   "replaces": [
+    "Trello",
+    "Asana",
+    "Jira",
+    "monday.com"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "The free hosted plan is for one person. A team pays $8 per person a month or runs its own copy with Docker.",
+   "tasks": [
+    "projects"
+   ],
+   "url": "https://github.com/kanbn/kan",
+   "site": "https://kan.bn",
+   "stars": 6159,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-09"
+  },
+  {
+   "name": "Kanboard",
+   "line": "Run a simple Kanban board where you drag tasks between columns and cap work in progress.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "The project is in maintenance mode with only small fixes, and you host it yourself.",
+   "tasks": [
+    "projects"
+   ],
+   "url": "https://github.com/kanboard/kanboard",
+   "site": "https://kanboard.org",
+   "stars": 10016,
+   "licence": "MIT",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Kaneo",
+   "line": "Organize tasks on boards, lists, calendars and Gantt charts and share them with your team.",
+   "replaces": [
+    "Trello",
+    "Asana",
+    "Jira",
+    "monday.com"
+   ],
+   "start": "server",
+   "platforms": [
+    "web",
+    "ios"
+   ],
+   "catch": "Hosted, it is $5 per person a month after a 14-day trial. With your own server the iPhone app costs $9.99 once per person.",
+   "tasks": [
+    "projects",
+    "team"
+   ],
+   "url": "https://github.com/usekaneo/kaneo",
+   "site": "https://kaneo.app/",
+   "stars": 10088,
+   "licence": "MIT",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Kdenlive",
+   "line": "Edit videos from simple family clips to larger projects, with titles, effects and audio tools.",
+   "replaces": [
+    "CapCut"
+   ],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "It is a full editor with a timeline and many panels, so give yourself time to learn it.",
+   "tasks": [
+    "video-audio"
+   ],
+   "url": "https://github.com/KDE/kdenlive",
+   "site": "",
+   "stars": 6333,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "KeePassXC",
+   "line": "Keep passwords in an encrypted file on your computer and autofill them into browsers and apps.",
+   "replaces": [
+    "1Password",
+    "LastPass"
+   ],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "Passwords stay in a file on your own computer, so syncing devices and sharing with staff is up to you.",
+   "tasks": [
+    "passwords"
+   ],
+   "url": "https://github.com/keepassxreboot/keepassxc",
+   "site": "https://keepassxc.org/",
+   "stars": 30655,
+   "licence": "Read the license",
+   "pushed": "2026-12-15"
+  },
+  {
+   "name": "Khoj",
+   "line": "Ask an AI assistant questions and get answers from the web and your own documents.",
+   "replaces": [
+    "ChatGPT"
+   ],
+   "start": "server",
+   "platforms": [
+    "web",
+    "windows",
+    "mac",
+    "linux",
+    "android",
+    "ios"
+   ],
+   "catch": "The authors shut down their hosted version in 2026, so you have to run it yourself.",
+   "tasks": [
+    "ai"
+   ],
+   "url": "https://github.com/khoj-ai/khoj",
+   "site": "https://khoj.dev",
+   "stars": 38456,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-08-02"
+  },
+  {
+   "name": "Kimai",
+   "line": "Track hours by customer and project, then turn them into invoices as PDF files.",
+   "replaces": [
+    "Toggl",
+    "Harvest"
+   ],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "The free version runs on your own PHP and MySQL server; the hosted Cloud version is a paid service.",
+   "tasks": [
+    "projects",
+    "invoicing"
+   ],
+   "url": "https://github.com/kimai/kimai",
+   "site": "https://www.kimai.org",
+   "stars": 5217,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Kopia",
+   "line": "Back up chosen folders with encryption to cloud storage, a network drive, or a local disk.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "You must buy and set up the storage for the backups yourself.",
+   "tasks": [
+    "files-backup"
+   ],
+   "url": "https://github.com/kopia/kopia",
+   "site": "https://kopia.io",
+   "stars": 15101,
+   "licence": "Apache-2.0",
+   "pushed": "2026-12-15"
+  },
+  {
+   "name": "Krayin CRM",
+   "line": "Manage customers, sales pipelines, and contacts with custom fields in a self-hosted CRM.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "You install it with command-line tools on your own PHP server, or pay for managed hosting.",
+   "tasks": [
+    "crm"
+   ],
+   "url": "https://github.com/krayin/laravel-crm",
+   "site": "https://krayincrm.com",
+   "stars": 24362,
+   "licence": "MIT",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Krita",
+   "line": "Paint and draw digital artwork, from sketches to finished illustrations, with a full set of brushes.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "It is built for artists who draw, not for editing photos or making flyers.",
+   "tasks": [
+    "photo-design"
+   ],
+   "url": "https://github.com/KDE/krita",
+   "site": "",
+   "stars": 10967,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Kutt",
+   "line": "Shorten long web addresses, use your own domain, and see how many people click.",
+   "replaces": [],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "The free plan makes 10 links a month; more links or your own server are the next steps.",
+   "tasks": [
+    "analytics",
+    "websites-stores"
+   ],
+   "url": "https://github.com/thedevs-network/kutt",
+   "site": "https://kutt.to",
+   "stars": 11247,
+   "licence": "MIT",
+   "pushed": "2026-10-19"
+  },
+  {
+   "name": "La Suite Docs",
+   "line": "Write and organize shared documents with live cursors, comments and access control, then export to Word or PDF.",
+   "replaces": [
+    "Notion",
+    "Google Docs"
+   ],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "The online demo is only a try-out; real use means self-hosting it on Kubernetes or Docker Compose.",
+   "tasks": [
+    "office",
+    "team"
+   ],
+   "url": "https://github.com/suitenumerique/docs",
+   "site": "https://demo.docs.la-suite.eu/docs/6d1b6f7f-db33-4673-9277-4bf47b9881ec/",
+   "stars": 17041,
+   "licence": "MIT",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "LanguageTool",
+   "line": "Check spelling, grammar and style in English, Spanish, French, German and more than 20 other languages.",
+   "replaces": [
+    "Grammarly"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "Running your own server is a technical job, and the hosted service also sells a Premium tier.",
+   "tasks": [
+    "office",
+    "ai"
+   ],
+   "url": "https://github.com/languagetool-org/languagetool",
+   "site": "https://languagetool.org",
+   "stars": 15374,
+   "licence": "LGPL-2.1",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Leantime",
+   "line": "Track tasks, goals and deadlines with simple boards and calendars made for people who are not project managers.",
+   "replaces": [
+    "monday.com",
+    "Asana",
+    "ClickUp",
+    "Trello",
+    "Jira"
+   ],
+   "start": "server",
+   "platforms": [
+    "web",
+    "ios",
+    "android"
+   ],
+   "catch": "You install it yourself on a PHP and MySQL server, and some extras are paid add-ons.",
+   "tasks": [
+    "projects"
+   ],
+   "url": "https://github.com/Leantime/leantime",
+   "site": "https://leantime.io",
+   "stars": 12234,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "LedgerSMB",
+   "line": "Run accounting for a small company: quotes, orders, invoices, inventory, and a general ledger in the browser.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "You must install Perl, PostgreSQL and a web server yourself before anyone can log in.",
+   "tasks": [
+    "invoicing",
+    "inventory-pos"
+   ],
+   "url": "https://github.com/ledgersmb/LedgerSMB",
+   "site": "https://ledgersmb.org",
+   "stars": 585,
+   "licence": "Read the license",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "LibreBooking",
+   "line": "Let staff and customers reserve rooms, equipment, and other shared items on an online calendar.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "You must host it yourself and keep it updated, since security fixes only reach the newest version.",
+   "tasks": [
+    "scheduling"
+   ],
+   "url": "https://github.com/LibreBooking/librebooking",
+   "site": "https://librebooking.readthedocs.io/",
+   "stars": 866,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Libredesk",
+   "line": "Answer customers from one shared inbox for email, website live chat and WhatsApp.",
+   "replaces": [
+    "Intercom",
+    "Zendesk"
+   ],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "You must run it yourself, and it needs a PostgreSQL database and Redis next to it.",
+   "tasks": [
+    "chat-support"
+   ],
+   "url": "https://github.com/abhinavxd/libredesk",
+   "site": "https://libredesk.io",
+   "stars": 5376,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "LibreOffice",
+   "line": "Write letters, build spreadsheets and make presentations with a free office suite on your computer.",
+   "replaces": [
+    "Microsoft Office",
+    "Google Workspace"
+   ],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "It reads most document formats, not all, so check complex Word or Excel files before switching.",
+   "tasks": [
+    "office"
+   ],
+   "url": "https://github.com/LibreOffice/core",
+   "site": "https://www.libreoffice.org/",
+   "stars": 4800,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "LibreSign",
+   "line": "Request signatures on documents, set the signing order, and track each request through to completion.",
+   "replaces": [
+    "DocuSign"
+   ],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "It is a Nextcloud app, so you need a Nextcloud installation that you run yourself first.",
+   "tasks": [
+    "contracts-pdf"
+   ],
+   "url": "https://github.com/LibreSign/libresign",
+   "site": "https://libresign.coop",
+   "stars": 850,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "LibreTranslate",
+   "line": "Translate text between more than 20 languages on a web page, with no big tech provider.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "The authors' hosted service needs a paid key; it is free only on your own server.",
+   "tasks": [
+    "office",
+    "ai"
+   ],
+   "url": "https://github.com/LibreTranslate/LibreTranslate",
+   "site": "https://libretranslate.com",
+   "stars": 17989,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-14"
+  },
+  {
+   "name": "LimeSurvey",
+   "line": "Build online surveys and forms with branching questions, share them by link, and read the results.",
+   "replaces": [
+    "SurveyMonkey",
+    "Typeform",
+    "Qualtrics"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "The site does not say where the free account stops; your own copy needs web hosting with PHP and a database.",
+   "tasks": [
+    "analytics"
+   ],
+   "url": "https://github.com/LimeSurvey/LimeSurvey",
+   "site": "https://www.limesurvey.org",
+   "stars": 3821,
+   "licence": "Read the license",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "LinkStack",
+   "line": "Make one page that lists all your links, to share from social media profiles.",
+   "replaces": [
+    "Linktree"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "Free community instances are run by volunteers; hosting your own needs a PHP 8 web server or Docker.",
+   "tasks": [
+    "websites-stores"
+   ],
+   "url": "https://github.com/LinkStackOrg/LinkStack",
+   "site": "https://linkstack.org",
+   "stars": 3991,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-02"
+  },
+  {
+   "name": "Live Helper Chat",
+   "line": "Add live chat to your website, answer visitors from a shared inbox, and handle email tickets.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web",
+    "windows",
+    "linux",
+    "mac",
+    "ios",
+    "android"
+   ],
+   "catch": "It is free on your own PHP and MySQL hosting. Hosting by the authors is a 14-day trial, then paid.",
+   "tasks": [
+    "chat-support"
+   ],
+   "url": "https://github.com/LiveHelperChat/livehelperchat",
+   "site": "https://livehelperchat.com",
+   "stars": 2261,
+   "licence": "Apache-2.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "LocalSend",
+   "line": "Send files and messages between nearby computers and phones over your Wi-Fi, with no account.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux",
+    "android",
+    "ios"
+   ],
+   "catch": "Installer copies do not update themselves, and it only reaches devices on the same local network.",
+   "tasks": [
+    "files-backup"
+   ],
+   "url": "https://github.com/localsend/localsend",
+   "site": "https://localsend.org",
+   "stars": 104344,
+   "licence": "Apache-2.0",
+   "pushed": "2026-12-14"
+  },
+  {
+   "name": "Logseq",
+   "line": "Keep linked notes, daily journals and task lists on your own computer, working offline.",
+   "replaces": [
+    "Roam Research",
+    "Notion"
+   ],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux",
+    "android",
+    "web"
+   ],
+   "catch": "The newer database version is still in beta, and the authors warn that data loss is possible.",
+   "tasks": [
+    "office"
+   ],
+   "url": "https://github.com/logseq/logseq",
+   "site": "https://logseq.com",
+   "stars": 45915,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "LosslessCut",
+   "line": "Trim and join video and audio files in seconds without re-encoding, so quality stays the same.",
+   "replaces": [
+    "CapCut"
+   ],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "App store versions cost money, while the manual downloads from GitHub stay free.",
+   "tasks": [
+    "video-audio"
+   ],
+   "url": "https://github.com/mifi/lossless-cut",
+   "site": "https://losslesscut.app/",
+   "stars": 47165,
+   "licence": "GPL-2.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "LubeLogger",
+   "line": "Record vehicle repairs, fuel use, and expenses, attach receipts, and get reminders for the next service.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "linux",
+    "web"
+   ],
+   "catch": "You run it yourself, as a Windows program or Docker image, and it only tracks vehicle upkeep.",
+   "tasks": [
+    "analytics"
+   ],
+   "url": "https://github.com/hargata/lubelog",
+   "site": "https://lubelogger.com",
+   "stars": 3020,
+   "licence": "MIT",
+   "pushed": "2026-11-19"
+  },
+  {
+   "name": "LuLu",
+   "line": "Get an alert whenever a program on your Mac tries a new outgoing internet connection.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "mac"
+   ],
+   "catch": "It runs on Mac only, and you must decide whether to allow each new connection it flags.",
+   "tasks": [
+    "passwords"
+   ],
+   "url": "https://github.com/objective-see/LuLu",
+   "site": "https://objective-see.org/products/lulu.html",
+   "stars": 13881,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-04"
+  },
+  {
+   "name": "Lychee",
+   "line": "Upload photos to your own gallery site, sort them into albums, and share them with a link.",
+   "replaces": [
+    "Google Photos"
+   ],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "Extra features are in a paid Supporter Edition, and you must set up your own server or web space.",
+   "tasks": [
+    "photo-design",
+    "websites-stores"
+   ],
+   "url": "https://github.com/LycheeOrg/Lychee",
+   "site": "https://lycheeorg.dev",
+   "stars": 4350,
+   "licence": "MIT",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Marley Health",
+   "line": "Manage patients, appointments, clinical procedures, and lab work for a clinic inside ERPNext.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "It needs a working ERPNext server first, and adding it takes command-line steps.",
+   "tasks": [
+    "crm",
+    "scheduling"
+   ],
+   "url": "https://github.com/earthians/marley",
+   "site": "https://marley.frappe.cloud",
+   "stars": 568,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Matomo",
+   "line": "Count visitors to your website, see which pages they read, and keep the data yourself.",
+   "replaces": [
+    "Google Analytics"
+   ],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "The free version runs on your own server or inside a WordPress site. The hosted cloud is paid after 21 days.",
+   "tasks": [
+    "analytics",
+    "websites-stores"
+   ],
+   "url": "https://github.com/matomo-org/matomo",
+   "site": "https://matomo.org/",
+   "stars": 22100,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Mattermost",
+   "line": "Chat with your team in channels, send files and make calls on a server you control.",
+   "replaces": [
+    "Slack",
+    "Microsoft Teams"
+   ],
+   "start": "server",
+   "platforms": [
+    "web",
+    "windows",
+    "mac",
+    "linux",
+    "ios",
+    "android"
+   ],
+   "catch": "The free Entry edition runs on your own server and keeps history up to 10,000 messages.",
+   "tasks": [
+    "team"
+   ],
+   "url": "https://github.com/mattermost/mattermost",
+   "site": "https://mattermost.com",
+   "stars": 39869,
+   "licence": "Read the license",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Meetily",
+   "line": "Record meetings on your computer, get a written transcript and summary, with no bot joining the call.",
+   "replaces": [
+    "Granola",
+    "Otter",
+    "Fireflies"
+   ],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "The free edition lacks speaker names and PDF export; those come with the paid Pro version.",
+   "tasks": [
+    "meetings",
+    "ai"
+   ],
+   "url": "https://github.com/Zackriya-Solutions/meetily",
+   "site": "https://meetily.ai",
+   "stars": 33536,
+   "licence": "MIT",
+   "pushed": "2026-12-08"
+  },
+  {
+   "name": "Microweber",
+   "line": "Build a website, blog or online shop by dragging and dropping elements, with live text editing.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "It needs your own web server with PHP and a database; the README also lists command line steps.",
+   "tasks": [
+    "websites-stores"
+   ],
+   "url": "https://github.com/microweber/microweber",
+   "site": "",
+   "stars": 3448,
+   "licence": "MIT",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Mini QR",
+   "line": "Make QR codes with your own colors and logo, export them as images, and scan codes with a camera.",
+   "replaces": [],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "A logo or a lot of data makes a code harder to scan, so test each one before printing.",
+   "tasks": [
+    "photo-design",
+    "websites-stores"
+   ],
+   "url": "https://github.com/lyqht/mini-qr",
+   "site": "https://mini-qr-code-generator.vercel.app",
+   "stars": 2474,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-07"
+  },
+  {
+   "name": "MintHCM",
+   "line": "Manage recruitment, onboarding, leave, time tracking and employee records for your staff in one HR system.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web",
+    "ios",
+    "android"
+   ],
+   "catch": "There are no license fees, but you pay for and run your own web server, and support is community only.",
+   "tasks": [
+    "team"
+   ],
+   "url": "https://github.com/minthcm/minthcm",
+   "site": "https://minthcm.org/",
+   "stars": 441,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-13"
+  },
+  {
+   "name": "MiroTalk P2P",
+   "line": "Start a video call in a browser by picking a room name, with screen sharing, chat and a whiteboard.",
+   "replaces": [],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "It is free for open-source use, while rebranding or private source code needs a paid commercial licence.",
+   "tasks": [
+    "meetings"
+   ],
+   "url": "https://github.com/miroslavpejic85/mirotalk",
+   "site": "https://p2p.mirotalk.com",
+   "stars": 4889,
+   "licence": "Read the license",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Moodle",
+   "line": "Run online courses with lessons, quizzes, assignments and certificates for students or trainees.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "You run it on your own web server, or pay MoodleCloud or a partner to host it.",
+   "tasks": [
+    "team"
+   ],
+   "url": "https://github.com/moodle/moodle",
+   "site": "",
+   "stars": 7722,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-15"
+  },
+  {
+   "name": "n8n",
+   "line": "Connect your apps so that a form, an email or a payment starts the next step by itself.",
+   "replaces": [
+    "Zapier"
+   ],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "Free on your own server for your own company; n8n's hosted version is a paid subscription after a trial.",
+   "tasks": [
+    "automation"
+   ],
+   "url": "https://github.com/n8n-io/n8n",
+   "site": "https://n8n.io",
+   "stars": 214370,
+   "licence": "Own license terms",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "NAPS2",
+   "line": "Scan paper documents from your scanner, reorder the pages, and save them as PDF files.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "It needs a scanner connected to your computer or network, and searchable text comes from the separate Tesseract OCR.",
+   "tasks": [
+    "office",
+    "files-backup"
+   ],
+   "url": "https://github.com/cyanfish/naps2",
+   "site": "https://www.naps2.com",
+   "stars": 4934,
+   "licence": "Read the license",
+   "pushed": "2026-12-06"
+  },
+  {
+   "name": "NexoPOS",
+   "line": "Ring up sales, track stock, manage customers and print receipts for a shop, cafe or restaurant.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "The core is free on your own server. The ready-made Windows version is a paid $25 product, and printing modules cost extra.",
+   "tasks": [
+    "inventory-pos"
+   ],
+   "url": "https://github.com/Blair2004/NexoPOS",
+   "site": "https://my.nexopos.com",
+   "stars": 1318,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-10"
+  },
+  {
+   "name": "Nextcloud",
+   "line": "Store, sync and share files, calendars and contacts on a server you control.",
+   "replaces": [
+    "Dropbox",
+    "Google Drive",
+    "Microsoft Teams"
+   ],
+   "start": "server",
+   "platforms": [
+    "web",
+    "windows",
+    "mac",
+    "linux",
+    "android",
+    "ios"
+   ],
+   "catch": "You run the server yourself or rent hosting, and enterprise support and plans are paid.",
+   "tasks": [
+    "files-backup",
+    "office"
+   ],
+   "url": "https://github.com/nextcloud/server",
+   "site": "https://nextcloud.com",
+   "stars": 37871,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Nextcloud Calendar",
+   "line": "Keep a shared online calendar with invitations, reminders, and a booking link for appointments.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "It only works inside an existing Nextcloud server that you or a provider must run.",
+   "tasks": [
+    "scheduling"
+   ],
+   "url": "https://github.com/nextcloud/calendar",
+   "site": "https://apps.nextcloud.com/apps/calendar",
+   "stars": 1207,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "NocoDB",
+   "line": "Turn customer, job or stock lists into a shared online database that looks like a spreadsheet.",
+   "replaces": [
+    "Airtable"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "The license allows use inside your own company, and larger teams on the hosted version pay.",
+   "tasks": [
+    "office",
+    "inventory-pos"
+   ],
+   "url": "https://github.com/nocodb/nocodb",
+   "site": "https://nocodb.com",
+   "stars": 65748,
+   "licence": "Own license terms",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Notesnook",
+   "line": "Write encrypted notes that sync between your computer and phone, and read them in a browser.",
+   "replaces": [
+    "Evernote",
+    "Notion"
+   ],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux",
+    "ios",
+    "android",
+    "web"
+   ],
+   "catch": "Notes are unlimited on the free plan, but paid plans are needed for more storage and features.",
+   "tasks": [
+    "office"
+   ],
+   "url": "https://github.com/streetwriters/notesnook",
+   "site": "https://notesnook.com/",
+   "stars": 15077,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "OBS Studio",
+   "line": "Record your screen and webcam or live stream video, switching between scenes made of several sources.",
+   "replaces": [
+    "Loom"
+   ],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "It records and streams video but does not edit it, and building scenes takes some learning.",
+   "tasks": [
+    "video-audio",
+    "meetings"
+   ],
+   "url": "https://github.com/obsproject/obs-studio",
+   "site": "https://obsproject.com",
+   "stars": 81061,
+   "licence": "GPL-2.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Odoo",
+   "line": "Run CRM, invoicing, accounting, inventory, point of sale, and projects as one set of apps.",
+   "replaces": [
+    "Salesforce",
+    "HubSpot"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "Online, one app is free for any number of users. A second app moves you to a paid plan, priced per person.",
+   "tasks": [
+    "invoicing",
+    "inventory-pos"
+   ],
+   "url": "https://github.com/odoo/odoo",
+   "site": "https://www.odoo.com",
+   "stars": 56532,
+   "licence": "Read the license",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Ollama",
+   "line": "Run open AI models on your own computer, so documents and questions stay with you.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "Large models are slow on a computer without a strong graphics card.",
+   "tasks": [
+    "ai"
+   ],
+   "url": "https://github.com/ollama/ollama",
+   "site": "https://ollama.com",
+   "stars": 190401,
+   "licence": "MIT",
+   "pushed": "2026-12-17"
+  },
+  {
+   "name": "OmniTools",
+   "line": "Merge and split PDFs, resize images, trim video and convert files in your browser, privately.",
+   "replaces": [],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "It is built to be self-hosted; the web version is a demo, and some tools suit coders.",
+   "tasks": [
+    "office",
+    "photo-design"
+   ],
+   "url": "https://github.com/iib0011/omni-tools",
+   "site": "https://omnitools.app",
+   "stars": 10914,
+   "licence": "MIT",
+   "pushed": "2026-12-07"
+  },
+  {
+   "name": "Onetime Secret",
+   "line": "Send a password through a link that works once and is destroyed after it is opened.",
+   "replaces": [],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "Custom branding, single sign-on and advanced controls are on paid plans.",
+   "tasks": [
+    "passwords"
+   ],
+   "url": "https://github.com/onetimesecret/onetimesecret",
+   "site": "https://onetimesecret.com",
+   "stars": 3013,
+   "licence": "MIT",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "ONLYOFFICE Desktop Editors",
+   "line": "Write documents, build spreadsheets, make presentations and fill PDF forms offline on your own computer.",
+   "replaces": [
+    "Microsoft Office",
+    "Google Workspace"
+   ],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "AI help is an optional beta module you install separately; it is not included by default.",
+   "tasks": [
+    "office"
+   ],
+   "url": "https://github.com/ONLYOFFICE/DesktopEditors",
+   "site": "https://www.onlyoffice.com",
+   "stars": 5947,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-11-13"
+  },
+  {
+   "name": "ONLYOFFICE Docs",
+   "line": "Edit Word, Excel and PowerPoint files together in a browser, with several people in the same file.",
+   "replaces": [
+    "Microsoft Office",
+    "Google Workspace"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "The free cloud plan has 3 admins, 12 shared rooms and 2 GB of storage.",
+   "tasks": [
+    "office",
+    "team"
+   ],
+   "url": "https://github.com/ONLYOFFICE/DocumentServer",
+   "site": "https://www.onlyoffice.com/see-it-in-action",
+   "stars": 7220,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-11-13"
+  },
+  {
+   "name": "Open Source Point of Sale",
+   "line": "Ring up sales, track stock, print receipts and invoices, and keep customer and supplier records.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "You must install it yourself on a PHP web server with a database; the authors support only some setups.",
+   "tasks": [
+    "inventory-pos",
+    "invoicing"
+   ],
+   "url": "https://github.com/opensourcepos/opensourcepos",
+   "site": "https://www.opensourcepos.org",
+   "stars": 4558,
+   "licence": "Read the license",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Open WebUI",
+   "line": "Give your staff a private chat page for AI models that run on your own machine.",
+   "replaces": [
+    "ChatGPT"
+   ],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "There is a desktop app for one person. A page for your staff needs Docker, and above 50 users the program's name has to stay.",
+   "tasks": [
+    "ai"
+   ],
+   "url": "https://github.com/open-webui/open-webui",
+   "site": "https://openwebui.com",
+   "stars": 161270,
+   "licence": "Own license terms",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "OpenCart",
+   "line": "Run your own online store and manage products, customers, orders, tax rules and coupon codes.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "You host it yourself on a PHP server; hosted OpenCart Cloud and dedicated support are paid options.",
+   "tasks": [
+    "websites-stores"
+   ],
+   "url": "https://github.com/opencart/opencart",
+   "site": "https://www.opencart.com",
+   "stars": 8250,
+   "licence": "Read the license",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "OpenCut",
+   "line": "Cut, trim and finish videos in the browser, with a free editor that adds no watermark.",
+   "replaces": [
+    "CapCut"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "The authors are rewriting the whole editor, so the version you use today is the older one.",
+   "tasks": [
+    "video-audio"
+   ],
+   "url": "https://github.com/OpenCut-app/OpenCut",
+   "site": "https://opencut.app",
+   "stars": 100576,
+   "licence": "MIT",
+   "pushed": "2026-09-24"
+  },
+  {
+   "name": "OpenEMR",
+   "line": "Keep patient records, appointments, and medical billing for a practice in one program.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux",
+    "web"
+   ],
+   "catch": "Some related services carry additional costs, and you are responsible for securing patient data yourself.",
+   "tasks": [
+    "scheduling",
+    "invoicing"
+   ],
+   "url": "https://github.com/openemr/openemr",
+   "site": "https://open-emr.org/",
+   "stars": 5702,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "OpenProject",
+   "line": "Plan projects with Gantt charts, task boards, time tracking and meeting notes for your team.",
+   "replaces": [
+    "Jira",
+    "MS Project",
+    "monday.com",
+    "Asana",
+    "Trello"
+   ],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "The free Community edition runs on your own server, and extra features need the paid Enterprise edition.",
+   "tasks": [
+    "projects",
+    "team"
+   ],
+   "url": "https://github.com/opf/openproject",
+   "site": "https://www.openproject.org",
+   "stars": 18373,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "OpenReel Video",
+   "line": "Edit videos with multiple tracks, transitions and color grading right in a desktop browser, with no watermark.",
+   "replaces": [
+    "CapCut"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web",
+    "windows",
+    "mac",
+    "linux",
+    "android"
+   ],
+   "catch": "It needs a desktop computer with at least 8GB of memory, and 4K editing wants 16GB.",
+   "tasks": [
+    "video-audio"
+   ],
+   "url": "https://github.com/Augani/openreel-video",
+   "site": "https://openreel-3pq.pages.dev/",
+   "stars": 6802,
+   "licence": "MIT",
+   "pushed": "2026-12-12"
+  },
+  {
+   "name": "OpenScreen",
+   "line": "Record your screen and turn it into a finished demo video with automatic zooms and captions.",
+   "replaces": [
+    "Screen Studio"
+   ],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "The project is still under active development, so expect rough edges and occasional breaking changes.",
+   "tasks": [
+    "video-audio"
+   ],
+   "url": "https://github.com/getopenscreen/openscreen",
+   "site": "https://getopenscreen.com/",
+   "stars": 9584,
+   "licence": "MIT",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "OpenShot Video Editor",
+   "line": "Edit videos with unlimited tracks, titles, transitions and effects, then export them in common formats.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "Hardware encoding and decoding, which speeds up exports, is still marked as experimental.",
+   "tasks": [
+    "video-audio"
+   ],
+   "url": "https://github.com/OpenShot/openshot-qt",
+   "site": "https://www.openshot.org",
+   "stars": 6947,
+   "licence": "Read the license",
+   "pushed": "2026-12-12"
+  },
+  {
+   "name": "OpenSign",
+   "line": "Send documents for signing, invite several signers, and get a completion certificate for each one.",
+   "replaces": [
+    "DocuSign",
+    "PandaDoc",
+    "SignNow",
+    "Adobe Sign",
+    "HelloSign",
+    "Zoho Sign"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "The easy route is the hosted free plan; putting it on your own server means running Docker commands.",
+   "tasks": [
+    "contracts-pdf"
+   ],
+   "url": "https://github.com/OpenSignLabs/OpenSign",
+   "site": "https://www.opensignlabs.com",
+   "stars": 7445,
+   "licence": "Read the license",
+   "pushed": "2026-12-14"
+  },
+  {
+   "name": "OpenWhispr",
+   "line": "Dictate into any app by voice and get meeting transcripts and notes, offline if you like.",
+   "replaces": [
+    "WisprFlow",
+    "Granola"
+   ],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux",
+    "ios"
+   ],
+   "catch": "Free when it runs on your computer; hosted cloud features have weekly limits and paid plans for more.",
+   "tasks": [
+    "ai",
+    "meetings"
+   ],
+   "url": "https://github.com/OpenWhispr/openwhispr",
+   "site": "https://openwhispr.com",
+   "stars": 13567,
+   "licence": "MIT",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "OpnForm",
+   "line": "Make forms and surveys with drag and drop, embed them on your site, and get email notifications.",
+   "replaces": [
+    "Typeform"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "Removing the OpnForm branding is only on paid plans, and enterprise features are proprietary.",
+   "tasks": [
+    "websites-stores"
+   ],
+   "url": "https://github.com/OpnForm/OpnForm",
+   "site": "https://opnform.com",
+   "stars": 4069,
+   "licence": "Read the license",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "OrangeHRM",
+   "line": "Keep employee records and run HR tasks for your staff in one web system.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web",
+    "linux",
+    "windows"
+   ],
+   "catch": "You install it yourself on a Linux or Windows web server; no hosted version is offered in the project page.",
+   "tasks": [
+    "team"
+   ],
+   "url": "https://github.com/orangehrm/orangehrm",
+   "site": "",
+   "stars": 1168,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-15"
+  },
+  {
+   "name": "osTicket",
+   "line": "Collect customer requests from email, phone and web forms as tickets assigned to your staff.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "You host it yourself on PHP and MySQL; the cloud-hosted version is a separate 30 day trial.",
+   "tasks": [
+    "chat-support"
+   ],
+   "url": "https://github.com/osTicket/osTicket",
+   "site": "https://osticket.com",
+   "stars": 4029,
+   "licence": "GPL-2.0",
+   "pushed": "2026-12-02"
+  },
+  {
+   "name": "ownCloud",
+   "line": "Store, sync and share files, calendars and contacts from your own server.",
+   "replaces": [
+    "Dropbox",
+    "Google Drive"
+   ],
+   "start": "server",
+   "platforms": [
+    "web",
+    "ios",
+    "android"
+   ],
+   "catch": "You run the server yourself, or use the separate hosted ownCloud.online service.",
+   "tasks": [
+    "files-backup"
+   ],
+   "url": "https://github.com/owncloud/core",
+   "site": "https://owncloud.com",
+   "stars": 8856,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Padloc",
+   "line": "Keep passwords, cards and notes in an encrypted vault and share them with family or coworkers.",
+   "replaces": [
+    "1Password",
+    "LastPass"
+   ],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux",
+    "android",
+    "ios",
+    "web"
+   ],
+   "catch": "Paid plans start with a 30-day trial, and your vault is stored in the Padloc cloud.",
+   "tasks": [
+    "passwords",
+    "team"
+   ],
+   "url": "https://github.com/padloc/padloc",
+   "site": "https://padloc.app",
+   "stars": 2947,
+   "licence": "Read the license",
+   "pushed": "2026-12-15"
+  },
+  {
+   "name": "Paperless-ngx",
+   "line": "Scan paper records into a searchable online archive of invoices, receipts and contracts.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "It has to run on your own server, and files are stored unencrypted, so keep that server private.",
+   "tasks": [
+    "files-backup",
+    "office"
+   ],
+   "url": "https://github.com/paperless-ngx/paperless-ngx",
+   "site": "",
+   "stars": 49378,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-17"
+  },
+  {
+   "name": "Papermerge",
+   "line": "Store scanned documents in folders, read their text with OCR, and search across all of them.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "It is the self-hosted community edition; you run the Docker setup yourself, and the cloud service is separate.",
+   "tasks": [
+    "files-backup",
+    "office"
+   ],
+   "url": "https://github.com/papermerge/papermerge-core",
+   "site": "",
+   "stars": 560,
+   "licence": "Apache-2.0",
+   "pushed": "2026-11-24"
+  },
+  {
+   "name": "Papra",
+   "line": "Store receipts, warranties and contracts in one searchable archive, and share files with a link.",
+   "replaces": [
+    "Dropbox",
+    "Google Drive"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "The free hosted plan holds 512 MB and three people. More space starts at $7.50 a month, billed yearly.",
+   "tasks": [
+    "files-backup"
+   ],
+   "url": "https://github.com/papra-hq/papra",
+   "site": "https://papra.app",
+   "stars": 5851,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Passbolt",
+   "line": "Share logins with your team in an encrypted password manager that keeps a record of access.",
+   "replaces": [
+    "1Password",
+    "LastPass"
+   ],
+   "start": "server",
+   "platforms": [
+    "web",
+    "ios",
+    "android"
+   ],
+   "catch": "The Community Edition runs on your own server, and a paid version also exists.",
+   "tasks": [
+    "passwords",
+    "team"
+   ],
+   "url": "https://github.com/passbolt/passbolt_api",
+   "site": "https://passbolt.com",
+   "stars": 6275,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-10"
+  },
+  {
+   "name": "Patchy Image Editor",
+   "line": "Edit layered images and open Photoshop files with text and masks intact, on your computer or in a browser.",
+   "replaces": [
+    "Photoshop"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web",
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "It is made with game and pixel art in mind, and the browser version has tighter memory limits.",
+   "tasks": [
+    "photo-design"
+   ],
+   "url": "https://github.com/SethRobinson/Patchy",
+   "site": "",
+   "stars": 1302,
+   "licence": "MIT",
+   "pushed": "2026-12-15"
+  },
+  {
+   "name": "PDF Arranger",
+   "line": "Merge or split PDF files, then rotate, crop and rearrange pages by dragging them.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "linux"
+   ],
+   "catch": "Only Windows gets a ready installer; other systems need a package or a terminal-based install from source.",
+   "tasks": [
+    "office"
+   ],
+   "url": "https://github.com/pdfarranger/pdfarranger",
+   "site": "",
+   "stars": 6150,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-03"
+  },
+  {
+   "name": "PDFsam Basic",
+   "line": "Split, merge, extract, rotate and mix PDF files on your own computer, with no watermarks.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "The free Basic app covers only a few jobs; the 25-tool Visual app is free for 14 days, then paid.",
+   "tasks": [
+    "contracts-pdf",
+    "office"
+   ],
+   "url": "https://github.com/torakiki/pdfsam",
+   "site": "https://pdfsam.org",
+   "stars": 4711,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-11-19"
+  },
+  {
+   "name": "PeaZip",
+   "line": "Open, create and encrypt ZIP, RAR, 7z and many other archive files.",
+   "replaces": [
+    "WinZip",
+    "WinRAR"
+   ],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "It cannot create RAR archives on its own because of RAR licensing limits, though it opens them.",
+   "tasks": [
+    "files-backup",
+    "office"
+   ],
+   "url": "https://github.com/peazip/PeaZip",
+   "site": "https://peazip.github.io",
+   "stars": 8287,
+   "licence": "LGPL-3.0",
+   "pushed": "2026-12-15"
+  },
+  {
+   "name": "Penpot",
+   "line": "Draw web pages, flyers and app screens together with a designer, in the browser.",
+   "replaces": [
+    "Canva",
+    "Illustrator",
+    "Figma"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "It is built for design teams, so expect to spend time learning it before the first flyer.",
+   "tasks": [
+    "photo-design"
+   ],
+   "url": "https://github.com/penpot/penpot",
+   "site": "https://penpot.app",
+   "stars": 63550,
+   "licence": "MPL-2.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "PhotoDemon",
+   "line": "Edit photos with layers, brushes and filters from a small Windows program that needs no installation.",
+   "replaces": [
+    "Photoshop"
+   ],
+   "start": "download",
+   "platforms": [
+    "windows"
+   ],
+   "catch": "It runs on Windows only, and Mac or Linux users would need extra compatibility software that is not supported.",
+   "tasks": [
+    "photo-design"
+   ],
+   "url": "https://github.com/tannerhelland/PhotoDemon",
+   "site": "https://photodemon.org",
+   "stars": 2458,
+   "licence": "Read the license",
+   "pushed": "2026-11-24"
+  },
+  {
+   "name": "PhotoPrism",
+   "line": "Browse, search and organize photos and videos, with automatic labels and face recognition, from your own server.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "You must set up Docker on your own computer or server, and the project asks for paid memberships.",
+   "tasks": [
+    "files-backup",
+    "photo-design"
+   ],
+   "url": "https://github.com/photoprism/photoprism",
+   "site": "https://www.photoprism.app",
+   "stars": 40550,
+   "licence": "Read the license",
+   "pushed": "2026-12-17"
+  },
+  {
+   "name": "Piwigo",
+   "line": "Publish a photo gallery website where you manage albums, share pictures and control who can see them.",
+   "replaces": [
+    "Google Photos"
+   ],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "You need web hosting with PHP and a database, or you pay for the hosted Piwigo Cloud.",
+   "tasks": [
+    "photo-design",
+    "websites-stores"
+   ],
+   "url": "https://github.com/Piwigo/Piwigo",
+   "site": "https://piwigo.org",
+   "stars": 3895,
+   "licence": "GPL-2.0",
+   "pushed": "2026-12-15"
+  },
+  {
+   "name": "Plane",
+   "line": "Plan tasks, cycles and project pages for a team in one shared workspace.",
+   "replaces": [
+    "Jira",
+    "Linear",
+    "monday.com",
+    "ClickUp",
+    "Trello",
+    "Asana"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web",
+    "windows",
+    "mac",
+    "ios",
+    "android"
+   ],
+   "catch": "Business features are paid with a 14-day trial, and running it yourself needs Docker or Kubernetes.",
+   "tasks": [
+    "projects"
+   ],
+   "url": "https://github.com/makeplane/plane",
+   "site": "https://plane.so",
+   "stars": 64323,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Plausible Analytics",
+   "line": "Show website visitors, top pages and sources on one simple page, with no cookie banner needed.",
+   "replaces": [
+    "Google Analytics"
+   ],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "The hosted cloud version is a paid subscription; the free Community Edition has to be run on your own server.",
+   "tasks": [
+    "analytics"
+   ],
+   "url": "https://github.com/plausible/analytics",
+   "site": "https://plausible.io",
+   "stars": 30116,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "PowerToys",
+   "line": "Rename files in bulk, resize pictures, copy text out of images and arrange windows on Windows.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "windows"
+   ],
+   "catch": "It runs on Windows only, and the utilities are small desktop helpers rather than business software.",
+   "tasks": [
+    "office"
+   ],
+   "url": "https://github.com/microsoft/PowerToys",
+   "site": "",
+   "stars": 142424,
+   "licence": "MIT",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Presenton",
+   "line": "Generate a slide deck from a prompt or document, edit it, and export PowerPoint or PDF.",
+   "replaces": [
+    "Gamma",
+    "Canva",
+    "Beautiful AI",
+    "Decktopus"
+   ],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux",
+    "web"
+   ],
+   "catch": "It is still a beta, and it needs your own AI key or a ChatGPT account to write the slides.",
+   "tasks": [
+    "office",
+    "ai"
+   ],
+   "url": "https://github.com/presenton/presenton",
+   "site": "https://presenton.ai",
+   "stars": 12338,
+   "licence": "Apache-2.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "PrestaShop",
+   "line": "Run your own online store with a product catalog, major payment services, and customer orders.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "You need your own web server and database, plus a database tool, before the store opens.",
+   "tasks": [
+    "websites-stores"
+   ],
+   "url": "https://github.com/PrestaShop/PrestaShop",
+   "site": "https://www.prestashop-project.org/",
+   "stars": 9283,
+   "licence": "Read the license",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "pretix",
+   "line": "Run an online ticket shop for events, workshops, and shows, with check-in and sales reports.",
+   "replaces": [
+    "Eventbrite"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "The hosted shop takes 2.5% of each paid ticket. Free tickets cost nothing up to 500 a year.",
+   "tasks": [
+    "websites-stores",
+    "scheduling"
+   ],
+   "url": "https://github.com/pretix/pretix",
+   "site": "https://pretix.eu",
+   "stars": 2599,
+   "licence": "Read the license",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Publii",
+   "line": "Write and edit a fast website on your own computer, then upload it to your hosting.",
+   "replaces": [
+    "Wix",
+    "Squarespace",
+    "Webflow"
+   ],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "You still need your own web hosting to publish the finished site; there is no online editor.",
+   "tasks": [
+    "websites-stores"
+   ],
+   "url": "https://github.com/GetPublii/Publii",
+   "site": "https://getpublii.com",
+   "stars": 7436,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-15"
+  },
+  {
+   "name": "Puter",
+   "line": "Open docs, sheets, slides, PDFs and files from a desktop that runs entirely in your browser.",
+   "replaces": [
+    "Dropbox",
+    "Google Drive"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "The free plan limits AI and cloud storage, and paid plans start at ten dollars a month.",
+   "tasks": [
+    "office",
+    "files-backup"
+   ],
+   "url": "https://github.com/HeyPuter/puter",
+   "site": "https://puter.com",
+   "stars": 44390,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "QloApps",
+   "line": "Run a small hotel's room bookings, guest reservations, and a booking website from one program.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "You need web hosting with PHP and a MySQL database, plus SSH or FTP access to install it.",
+   "tasks": [
+    "scheduling",
+    "websites-stores"
+   ],
+   "url": "https://github.com/Qloapps/QloApps",
+   "site": "https://qloapps.com",
+   "stars": 14647,
+   "licence": "OSL-3.0",
+   "pushed": "2026-12-15"
+  },
+  {
+   "name": "Rallly",
+   "line": "Propose a few meeting times, share a link, and let everyone vote on what suits them.",
+   "replaces": [
+    "Calendly"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "On the free plan, polls are deleted automatically once they become inactive.",
+   "tasks": [
+    "scheduling",
+    "meetings"
+   ],
+   "url": "https://github.com/lukevella/rallly",
+   "site": "https://rallly.co",
+   "stars": 5409,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "RapidRAW",
+   "line": "Edit raw camera photos with masks, color tools and retouching, and sort a photo library.",
+   "replaces": [
+    "Lightroom"
+   ],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux",
+    "android"
+   ],
+   "catch": "Generative AI edits need a ComfyUI setup you run yourself, or a paid Cloud subscription.",
+   "tasks": [
+    "photo-design"
+   ],
+   "url": "https://github.com/CyberTimon/RapidRAW",
+   "site": "https://getrapidraw.com",
+   "stars": 11548,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "RawTherapee",
+   "line": "Develop raw photos from your camera into finished JPEG, TIFF or PNG pictures with detailed controls.",
+   "replaces": [
+    "Lightroom"
+   ],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "It takes time to learn and has no photo library, printing or uploading features.",
+   "tasks": [
+    "photo-design"
+   ],
+   "url": "https://github.com/RawTherapee/RawTherapee",
+   "site": "https://rawtherapee.com",
+   "stars": 4338,
+   "licence": "GPL-3.0",
+   "pushed": "2026-11-29"
+  },
+  {
+   "name": "Relaticle",
+   "line": "Keep companies, people, deals, tasks, and notes in a CRM with an AI assistant built in.",
+   "replaces": [
+    "Salesforce",
+    "HubSpot"
+   ],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "Self-hosting means running six Docker containers, including a database, which takes technical setup.",
+   "tasks": [
+    "crm",
+    "ai"
+   ],
+   "url": "https://github.com/relaticle/relaticle",
+   "site": "https://relaticle.com",
+   "stars": 1977,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "RustDesk",
+   "line": "Connect to another computer and control it remotely to give support or reach your office machine.",
+   "replaces": [
+    "TeamViewer",
+    "AnyDesk",
+    "Splashtop"
+   ],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux",
+    "android"
+   ],
+   "catch": "Full privacy needs you to run your own relay server, and the project also sells paid Pro licences.",
+   "tasks": [
+    "team",
+    "meetings"
+   ],
+   "url": "https://github.com/rustdesk/rustdesk",
+   "site": "https://rustdesk.com",
+   "stars": 135817,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Rybbit",
+   "line": "See website visitors, page views, bounce rate and a live map, without cookies or a consent banner.",
+   "replaces": [
+    "Google Analytics"
+   ],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "Web Vitals reports come only on paid tiers, and self-hosting means running it on your own VPS.",
+   "tasks": [
+    "analytics"
+   ],
+   "url": "https://github.com/rybbit-io/rybbit",
+   "site": "https://rybbit.com",
+   "stars": 13490,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-04"
+  },
+  {
+   "name": "Screenity",
+   "line": "Record your screen, camera and microphone from the Chrome browser, mark up the video, and save it.",
+   "replaces": [
+    "Loom"
+   ],
+   "start": "plugin",
+   "platforms": [
+    "web"
+   ],
+   "catch": "The free extension records and exports, but link sharing and the full editor need a paid account.",
+   "tasks": [
+    "video-audio"
+   ],
+   "url": "https://github.com/alyssaxuu/screenity",
+   "site": "https://screenity.io",
+   "stars": 19064,
+   "licence": "GPL-3.0",
+   "pushed": "2026-11-25"
+  },
+  {
+   "name": "Scribus",
+   "line": "Lay out print documents such as flyers and newsletters, with full control of text frames and fonts.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "It lays out pages and does not edit photos or write long texts, so prepare those first.",
+   "tasks": [
+    "photo-design",
+    "office"
+   ],
+   "url": "https://github.com/scribusproject/scribus",
+   "site": "",
+   "stars": 665,
+   "licence": "Read the license",
+   "pushed": "2026-12-14"
+  },
+  {
+   "name": "Seafile",
+   "line": "Store, sync and share team files in libraries, with password-protected links and optional encryption.",
+   "replaces": [
+    "Dropbox",
+    "Google Drive"
+   ],
+   "start": "server",
+   "platforms": [
+    "web",
+    "windows",
+    "mac",
+    "linux",
+    "ios",
+    "android"
+   ],
+   "catch": "The free open source edition runs on your own server, while the hosted SeafilePlus Cloud is a paid service.",
+   "tasks": [
+    "files-backup",
+    "team"
+   ],
+   "url": "https://github.com/haiwen/seafile",
+   "site": "https://seafile.com/",
+   "stars": 15546,
+   "licence": "Read the license",
+   "pushed": "2026-12-15"
+  },
+  {
+   "name": "ShareX",
+   "line": "Capture screenshots or record the screen, mark them up, and share the file with one link.",
+   "replaces": [
+    "Loom"
+   ],
+   "start": "download",
+   "platforms": [
+    "windows"
+   ],
+   "catch": "It runs on Windows only, so Mac and Linux users cannot use it.",
+   "tasks": [
+    "photo-design",
+    "files-backup"
+   ],
+   "url": "https://github.com/ShareX/ShareX",
+   "site": "https://getsharex.com",
+   "stars": 42332,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-12"
+  },
+  {
+   "name": "Shelf",
+   "line": "Track equipment with QR tags, book it out to staff, and see who has what.",
+   "replaces": [],
+   "start": "browser",
+   "platforms": [
+    "web",
+    "ios",
+    "android"
+   ],
+   "catch": "The free plan is for one person; a team needs a paid plan after a 7-day trial, or its own server.",
+   "tasks": [
+    "inventory-pos",
+    "team"
+   ],
+   "url": "https://github.com/Shelf-nu/shelf.nu",
+   "site": "https://www.shelf.nu",
+   "stars": 3069,
+   "licence": "Read the license",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Shotcut",
+   "line": "Edit videos on a timeline with many file formats, drag and drop import, and 4K support.",
+   "replaces": [
+    "CapCut"
+   ],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "It is a full editor with many panels, so expect to spend time learning the controls.",
+   "tasks": [
+    "video-audio"
+   ],
+   "url": "https://github.com/mltframework/shotcut",
+   "site": "https://www.shotcut.org",
+   "stars": 15960,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Signature PDF",
+   "line": "Sign a PDF alone or with others through a shared link, and reorder or merge pages.",
+   "replaces": [],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "Signing with several people needs the PDFs stored on the server, and that option must be turned on.",
+   "tasks": [
+    "contracts-pdf"
+   ],
+   "url": "https://github.com/24eme/signaturepdf",
+   "site": "https://pdf.24eme.fr",
+   "stars": 841,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-10-22"
+  },
+  {
+   "name": "Silex",
+   "line": "Design a website by dragging and dropping, then export plain pages to host anywhere.",
+   "replaces": [
+    "Webflow",
+    "Wix"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web",
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "The online version needs a free GitLab account for storage, and the desktop app is still a test version.",
+   "tasks": [
+    "websites-stores"
+   ],
+   "url": "https://github.com/silexlabs/Silex",
+   "site": "https://www.silex.me",
+   "stars": 3060,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-15"
+  },
+  {
+   "name": "SiYuan",
+   "line": "Keep linked notes, documents and flashcards on your own computer, and export them to PDF or Word.",
+   "replaces": [
+    "Notion",
+    "Evernote"
+   ],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux",
+    "android",
+    "ios"
+   ],
+   "catch": "Notes on one device are free. Syncing them between devices is a paid extra.",
+   "tasks": [
+    "office"
+   ],
+   "url": "https://github.com/siyuan-note/siyuan",
+   "site": "https://b3log.org/siyuan",
+   "stars": 47723,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "SolidInvoice",
+   "line": "Send quotes and invoices, take online payments, and set up recurring billing with automatic reminders.",
+   "replaces": [],
+   "start": "browser",
+   "platforms": [
+    "web",
+    "mac",
+    "linux"
+   ],
+   "catch": "The free plan covers 3 clients and 5 invoices a month; invoice templates come only with the top paid plan.",
+   "tasks": [
+    "invoicing"
+   ],
+   "url": "https://github.com/SolidInvoice/SolidInvoice",
+   "site": "https://solidinvoice.co",
+   "stars": 1004,
+   "licence": "MIT",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "solidtime",
+   "line": "Track hours by project and client, set billable rates, and turn billable time into invoices.",
+   "replaces": [
+    "Toggl",
+    "Harvest"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web",
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "The free hosted plan is for one user; a team pays or runs its own copy on a server.",
+   "tasks": [
+    "projects",
+    "invoicing"
+   ],
+   "url": "https://github.com/solidtime-io/solidtime",
+   "site": "https://www.solidtime.io",
+   "stars": 9184,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Standard Notes",
+   "line": "Write encrypted notes and keep files, synced across all your devices from a browser or app.",
+   "replaces": [
+    "Evernote"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web",
+    "windows",
+    "mac",
+    "linux",
+    "ios",
+    "android"
+   ],
+   "catch": "Sync runs on the authors' service by default; running your own sync server is possible but technical.",
+   "tasks": [
+    "office",
+    "passwords"
+   ],
+   "url": "https://github.com/standardnotes/app",
+   "site": "https://standardnotes.com",
+   "stars": 6766,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-05"
+  },
+  {
+   "name": "Stirling PDF",
+   "line": "Merge, split, compress, sign, redact and convert PDF files on your own computer.",
+   "replaces": [],
+   "start": "browser",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux",
+    "web"
+   ],
+   "catch": "The free plan is for one person in the browser, or up to five on your own server. Automation and AI use a monthly allowance.",
+   "tasks": [
+    "contracts-pdf",
+    "office"
+   ],
+   "url": "https://github.com/Stirling-Tools/Stirling-PDF",
+   "site": "https://stirling.com",
+   "stars": 99026,
+   "licence": "Read the license",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Stratum",
+   "line": "Generate two-step login codes on your Android phone, with encrypted backups that restore on a new phone.",
+   "replaces": [],
+   "start": "phone",
+   "platforms": [
+    "android"
+   ],
+   "catch": "It is for Android only. The Google Play version has a few closed parts; the open one comes from F-Droid or as a file.",
+   "tasks": [
+    "passwords"
+   ],
+   "url": "https://github.com/stratumauth/app",
+   "site": "https://stratumauth.com",
+   "stars": 4688,
+   "licence": "GPL-3.0",
+   "pushed": "2026-11-01"
+  },
+  {
+   "name": "SuiteCRM",
+   "line": "Track customers, sales opportunities, and quotes in a CRM you host yourself.",
+   "replaces": [
+    "Salesforce"
+   ],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "Hosting and maintaining it takes in-house know-how, or you buy managed hosting from the authors.",
+   "tasks": [
+    "crm"
+   ],
+   "url": "https://github.com/SuiteCRM/SuiteCRM",
+   "site": "https://www.suitecrm.com",
+   "stars": 5920,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-15"
+  },
+  {
+   "name": "SumatraPDF",
+   "line": "Open PDF, EPUB and other documents quickly in a light free reader with no ads.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "It only reads documents; editing and signing PDFs are not part of it.",
+   "tasks": [
+    "office"
+   ],
+   "url": "https://github.com/sumatrapdfreader/sumatrapdf",
+   "site": "https://www.sumatrapdfreader.org",
+   "stars": 18253,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-14"
+  },
+  {
+   "name": "Super Productivity",
+   "line": "Plan your day, track time on each task, and export timesheets, with no account needed.",
+   "replaces": [
+    "Trello",
+    "Asana",
+    "monday.com",
+    "Toggl",
+    "Harvest"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web",
+    "windows",
+    "mac",
+    "linux",
+    "ios",
+    "android"
+   ],
+   "catch": "It is made for one person, not for managing a team, and syncing devices needs Dropbox, WebDAV or Super Sync.",
+   "tasks": [
+    "projects"
+   ],
+   "url": "https://github.com/super-productivity/super-productivity",
+   "site": "https://super-productivity.com",
+   "stars": 24703,
+   "licence": "MIT",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Syncthing",
+   "line": "Keep folders identical across two or more computers automatically, with no cloud account in between.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "Your files live only on your own computers, so there is no hosted copy or central backup.",
+   "tasks": [
+    "files-backup"
+   ],
+   "url": "https://github.com/syncthing/syncthing",
+   "site": "https://syncthing.net/",
+   "stars": 91764,
+   "licence": "MPL-2.0",
+   "pushed": "2026-12-15"
+  },
+  {
+   "name": "TastyIgniter",
+   "line": "Take online food orders and table reservations on your own site, with no platform commission.",
+   "replaces": [
+    "Uber Eats",
+    "Just Eat"
+   ],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "You must set it up on your own server; the authors say this takes about 10 minutes.",
+   "tasks": [
+    "inventory-pos",
+    "scheduling"
+   ],
+   "url": "https://github.com/tastyigniter/TastyIgniter",
+   "site": "https://tastyigniter.com",
+   "stars": 3929,
+   "licence": "MIT",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Teable",
+   "line": "Track customers, orders and jobs in a spreadsheet-style database, with forms, kanban boards and AI help.",
+   "replaces": [
+    "Airtable"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web",
+    "ios",
+    "android"
+   ],
+   "catch": "The free plan is for one person and 1,000 rows; AI features and team controls are paid.",
+   "tasks": [
+    "office",
+    "inventory-pos"
+   ],
+   "url": "https://github.com/teableio/teable",
+   "site": "https://teable.ai",
+   "stars": 22104,
+   "licence": "Read the license",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Teampass",
+   "line": "Share passwords with staff by folder and role, with a record of who opened what and when.",
+   "replaces": [
+    "1Password",
+    "LastPass"
+   ],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "You run it on your own PHP and MySQL server, and the browser autofill extension is a paid add-on.",
+   "tasks": [
+    "passwords",
+    "team"
+   ],
+   "url": "https://github.com/nilsteampassnet/TeamPass",
+   "site": "https://teampass.net",
+   "stars": 1916,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-15"
+  },
+  {
+   "name": "Thunderbird",
+   "line": "Read email from all your accounts, with calendar and contacts, in one program on your computer.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "It is a mail program, so you still need a mailbox from your provider.",
+   "tasks": [
+    "office"
+   ],
+   "url": "https://github.com/thunderbird/thunderbird-desktop",
+   "site": "https://www.thunderbird.net",
+   "stars": 287,
+   "licence": "Read the license",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Thunderbird for Android",
+   "line": "Read and send email from several accounts in one Android app, with a unified inbox.",
+   "replaces": [],
+   "start": "phone",
+   "platforms": [
+    "android"
+   ],
+   "catch": "It runs on Android only; the desktop Thunderbird is a separate product.",
+   "tasks": [
+    "office"
+   ],
+   "url": "https://github.com/thunderbird/thunderbird-android",
+   "site": "https://thunderbird.net/mobile",
+   "stars": 14407,
+   "licence": "Apache-2.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Traccar",
+   "line": "Follow vehicles and equipment live on a map, with trip reports and alerts for leaving an area.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web",
+    "windows",
+    "linux",
+    "ios",
+    "android"
+   ],
+   "catch": "You must buy compatible GPS trackers and run the server yourself, or pay for managed hosting.",
+   "tasks": [
+    "team"
+   ],
+   "url": "https://github.com/traccar/traccar",
+   "site": "https://www.traccar.org",
+   "stars": 8351,
+   "licence": "Apache-2.0",
+   "pushed": "2026-12-15"
+  },
+  {
+   "name": "Trilium Notes",
+   "line": "Organize notes in a tree with attachments, tables and Kanban boards, kept on your own computer.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux",
+    "android"
+   ],
+   "catch": "Syncing between devices needs a sync server that you host yourself or rent from a third party.",
+   "tasks": [
+    "office"
+   ],
+   "url": "https://github.com/TriliumNext/Trilium",
+   "site": "https://triliumnotes.org",
+   "stars": 39518,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Twenty",
+   "line": "Keep customers, companies, and deals in a CRM with custom fields, views, and workflows.",
+   "replaces": [
+    "Salesforce",
+    "HubSpot"
+   ],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "You host it yourself with Docker Compose, or pay for the cloud after a free trial.",
+   "tasks": [
+    "crm"
+   ],
+   "url": "https://github.com/twentyhq/twenty",
+   "site": "https://twenty.com",
+   "stars": 62325,
+   "licence": "Read the license",
+   "pushed": "2026-12-17"
+  },
+  {
+   "name": "uBlock Origin",
+   "line": "Block ads, trackers, pop-ups and known malware sites while you browse in Firefox.",
+   "replaces": [],
+   "start": "plugin",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux",
+    "android"
+   ],
+   "catch": "The full version left the Chrome store in August 2026. Chrome has only the weaker uBlock Origin Lite.",
+   "tasks": [
+    "passwords"
+   ],
+   "url": "https://github.com/gorhill/uBlock",
+   "site": "https://ublockorigin.com",
+   "stars": 70301,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-15"
+  },
+  {
+   "name": "Umami",
+   "line": "Count website visitors, page views and button clicks without cookies, in a simple dashboard.",
+   "replaces": [
+    "Google Analytics"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "The free hosted plan covers one website, 100,000 events a month and six months of history.",
+   "tasks": [
+    "analytics"
+   ],
+   "url": "https://github.com/umami-software/umami",
+   "site": "https://umami.is",
+   "stars": 40853,
+   "licence": "MIT",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Upscayl",
+   "line": "Enlarge blurry or small pictures with AI so they print and display sharper.",
+   "replaces": [
+    "Magnific AI"
+   ],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "It needs a computer with a Vulkan compatible graphics card, and many built-in graphics chips do not work.",
+   "tasks": [
+    "photo-design",
+    "ai"
+   ],
+   "url": "https://github.com/upscayl/upscayl",
+   "site": "https://upscayl.org",
+   "stars": 54434,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-14"
+  },
+  {
+   "name": "Uptime Kuma",
+   "line": "Watch your website around the clock and get a message when it stops answering.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "It has to run on a machine that is always on, and not the one that hosts your site.",
+   "tasks": [
+    "websites-stores"
+   ],
+   "url": "https://github.com/louislam/uptime-kuma",
+   "site": "https://uptime.kuma.pet",
+   "stars": 95643,
+   "licence": "MIT",
+   "pushed": "2026-12-17"
+  },
+  {
+   "name": "URY",
+   "line": "Run a restaurant with table and takeaway orders, kitchen display screens, and daily profit reports.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "It runs on top of ERPNext, which you must host. The latest version is a beta, and updates may break compatibility.",
+   "tasks": [
+    "inventory-pos"
+   ],
+   "url": "https://github.com/ury-erp/ury",
+   "site": "https://ury.app",
+   "stars": 442,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "UVdesk",
+   "line": "Turn customer emails into support tickets that your agents handle, with saved replies and a help portal.",
+   "replaces": [
+    "Zendesk"
+   ],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "You host it yourself on a server with PHP mail extensions; the authors also offer a hosted version.",
+   "tasks": [
+    "chat-support"
+   ],
+   "url": "https://github.com/uvdesk/community-skeleton",
+   "site": "https://www.uvdesk.com",
+   "stars": 19749,
+   "licence": "OSL-3.0",
+   "pushed": "2026-10-07"
+  },
+  {
+   "name": "VeraCrypt",
+   "line": "Encrypt a whole disk, a USB drive or a file container behind one password.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "It ships under its own license terms that you must accept, rather than a standard open license.",
+   "tasks": [
+    "files-backup"
+   ],
+   "url": "https://github.com/veracrypt/VeraCrypt",
+   "site": "https://veracrypt.jp",
+   "stars": 12359,
+   "licence": "Read the license",
+   "pushed": "2026-12-14"
+  },
+  {
+   "name": "VERT",
+   "line": "Convert images, audio, documents and video between formats in your browser without uploading files anywhere.",
+   "replaces": [],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "Some video conversions run on the project's server instead of your device, which weakens the privacy promise.",
+   "tasks": [
+    "office",
+    "video-audio"
+   ],
+   "url": "https://github.com/VERT-sh/VERT",
+   "site": "https://vert.sh",
+   "stars": 16441,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-11-27"
+  },
+  {
+   "name": "Vibe",
+   "line": "Turn audio and video recordings into text on your own computer, with subtitles, translation and printing.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux"
+   ],
+   "catch": "Summaries need an outside AI service such as the Claude API, or a local Ollama setup.",
+   "tasks": [
+    "video-audio",
+    "ai"
+   ],
+   "url": "https://github.com/thewh1teagle/vibe",
+   "site": "https://thewh1teagle.github.io/vibe/",
+   "stars": 8458,
+   "licence": "MIT",
+   "pushed": "2026-12-01"
+  },
+  {
+   "name": "Vikunja",
+   "line": "Keep to-do lists and team tasks in list, Kanban, Gantt or table views.",
+   "replaces": [
+    "Trello",
+    "Asana",
+    "Jira",
+    "monday.com"
+   ],
+   "start": "server",
+   "platforms": [
+    "web",
+    "linux",
+    "android"
+   ],
+   "catch": "You host it on your own server or pay for the hosted Vikunja Cloud.",
+   "tasks": [
+    "projects"
+   ],
+   "url": "https://github.com/go-vikunja/vikunja",
+   "site": "https://vikunja.io",
+   "stars": 6375,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "VLC media player",
+   "line": "Play almost any video or audio file, disc or stream, and convert files to other formats.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux",
+    "android",
+    "ios"
+   ],
+   "catch": "The authors say not every platform gets the same care, because they have limited resources.",
+   "tasks": [
+    "video-audio"
+   ],
+   "url": "https://github.com/videolan/vlc",
+   "site": "https://www.videolan.org/vlc",
+   "stars": 20854,
+   "licence": "GPL-2.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Vvveb",
+   "line": "Build a website, blog or online store with drag and drop page editing and one page checkout.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "You must host it yourself on a PHP server with a database before you can build anything.",
+   "tasks": [
+    "websites-stores"
+   ],
+   "url": "https://github.com/givanz/Vvveb",
+   "site": "https://www.vvveb.com",
+   "stars": 1336,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-10-29"
+  },
+  {
+   "name": "WeKan",
+   "line": "Move task cards across boards and columns to see what is done and what is next.",
+   "replaces": [
+    "Trello",
+    "Asana",
+    "Jira",
+    "monday.com"
+   ],
+   "start": "server",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux",
+    "web"
+   ],
+   "catch": "Support is sold separately, and a board shared with a team needs your own server.",
+   "tasks": [
+    "projects"
+   ],
+   "url": "https://github.com/wekan/wekan",
+   "site": "https://wekan.fi",
+   "stars": 21190,
+   "licence": "MIT",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "WooCommerce",
+   "line": "Add an online store to a WordPress site: list products, take payments, and manage orders.",
+   "replaces": [
+    "Shopify"
+   ],
+   "start": "plugin",
+   "platforms": [
+    "web"
+   ],
+   "catch": "It runs only inside a WordPress site that you host and maintain yourself.",
+   "tasks": [
+    "websites-stores",
+    "inventory-pos"
+   ],
+   "url": "https://github.com/woocommerce/woocommerce",
+   "site": "https://woocommerce.com",
+   "stars": 10641,
+   "licence": "GPL-2.0",
+   "pushed": "2026-12-17"
+  },
+  {
+   "name": "WordPress",
+   "line": "Build a business website with pages, a blog and plugins, edited in your browser without code.",
+   "replaces": [
+    "Squarespace"
+   ],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "You must rent web hosting with PHP and MySQL, then upload and set it up yourself.",
+   "tasks": [
+    "websites-stores"
+   ],
+   "url": "https://github.com/WordPress/WordPress",
+   "site": "https://wordpress.org",
+   "stars": 21583,
+   "licence": "Read the license",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Zammad",
+   "line": "Collect customer email, chat, phone and social media messages as tickets your team answers together.",
+   "replaces": [
+    "Zendesk",
+    "Intercom"
+   ],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "It installs on Linux servers or Docker only, with no Windows or Mac version.",
+   "tasks": [
+    "chat-support"
+   ],
+   "url": "https://github.com/zammad/zammad",
+   "site": "https://zammad.org",
+   "stars": 6212,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-16"
+  },
+  {
+   "name": "Zulip",
+   "line": "Chat with your team in topic-based threads, so each conversation stays easy to follow later.",
+   "replaces": [
+    "Slack",
+    "Microsoft Teams"
+   ],
+   "start": "browser",
+   "platforms": [
+    "web",
+    "windows",
+    "mac",
+    "linux",
+    "ios",
+    "android"
+   ],
+   "catch": "The free hosted plan searches only the last 10,000 messages and stores 5 GB of files for the whole team.",
+   "tasks": [
+    "team"
+   ],
+   "url": "https://github.com/zulip/zulip",
+   "site": "https://zulip.com",
+   "stars": 26458,
+   "licence": "Apache-2.0",
+   "pushed": "2026-12-16"
+  }
+ ]
+}

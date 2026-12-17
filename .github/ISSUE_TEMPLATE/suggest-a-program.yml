@@ -1,0 +1,44 @@
+name: Suggest a program
+description: A free program a small business can use instead of a paid one
+title: "Add: "
+labels: ["new program"]
+body:
+  - type: input
+    id: code
+    attributes:
+      label: Link to the code
+      placeholder: https://github.com/owner/program
+    validations:
+      required: true
+  - type: input
+    id: replaces
+    attributes:
+      label: Which paid product can it replace?
+      placeholder: QuickBooks
+    validations:
+      required: true
+  - type: dropdown
+    id: start
+    attributes:
+      label: How does a person start using it?
+      options:
+        - Opens in the browser
+        - Download and run
+        - Phone app
+        - Plugin
+        - Needs a server
+    validations:
+      required: true
+  - type: textarea
+    id: catch
+    attributes:
+      label: What is the catch?
+      description: What the free plan stops at, what costs money, what is missing. A link to the project's own page helps.
+    validations:
+      required: true
+  - type: checkboxes
+    id: mine
+    attributes:
+      label: Your part in it
+      options:
+        - label: I wrote this program or work on it
