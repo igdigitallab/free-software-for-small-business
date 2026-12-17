@@ -2,9 +2,9 @@
 
 # Free software for small business
 
-240 free programs a small business can use instead of paid ones. 146 of them start without a server: in the browser, as a download, as a plugin or on a phone. Every entry says what it can replace, how you start, and what the catch is.
+244 free programs a small business can use instead of paid ones. 147 of them start without a server: in the browser, as a download, as a plugin or on a phone. Every entry says what it can replace, how you start, and what the catch is.
 
-Checked December 16, 2026.
+Checked December 17, 2026.
 
 **[Search the list on igdigi.com](https://igdigi.com/free-software?utm_source=github&utm_medium=readme)**: pick the product you pay for, the job or your kind of business.
 
@@ -19,6 +19,10 @@ Checked December 16, 2026.
 
 ## New here
 
+- December 17, 2026: [WBO](#wbo), draw together on a shared online whiteboard by sending a link to your team or clients.
+- December 17, 2026: [2FAuth](#2fauth), keep your team's two-factor login codes in one web page and get a code from any computer.
+- December 17, 2026: [Saltcorn](#saltcorn), build your own customer lists, job trackers, and approval forms as simple web apps without writing code.
+- December 17, 2026: [Transmute](#transmute), convert pictures, documents, video and audio files to other formats, or shrink them, on your own server.
 - December 16, 2026: [MiroTalk SFU](#mirotalk-sfu), start a video call in your browser, share your screen, and chat with clients.
 - December 16, 2026: [Voicebox](#voicebox), turn text into spoken audio in a cloned voice, or dictate into any app by speaking.
 - December 16, 2026: [MindsHub](#mindshub), give an AI assistant a task like research, reports or documents, and get finished work back.
@@ -30,10 +34,6 @@ Checked December 16, 2026.
 - December 16, 2026: [OpenToonz](#opentoonz), draw 2D cartoons, color them, and put them together into finished animated scenes.
 - December 16, 2026: [eSearch](#esearch), capture any part of your screen, pull the text out of it, and translate it.
 - December 16, 2026: [CNCjs](#cncjs), run a CNC milling machine from your computer, jog it, and watch the toolpath.
-- December 16, 2026: [FileCodeBox](#filecodebox), share files or text with a pickup code, so customers fetch them without an account.
-- December 16, 2026: [BTCPay Server](#btcpay-server), accept Bitcoin payments from customers with a payment link, checkout page, or point-of-sale screen.
-- December 16, 2026: [HedgeDoc](#hedgedoc), write notes and meeting pages together with your staff, all editing the same page at once.
-- December 16, 2026: [NoteDiscovery](#notediscovery), write notes, build a staff wiki, and keep every file on your own server.
 
 ## What do you pay for now?
 
@@ -212,7 +212,7 @@ Checked December 16, 2026.
 - <a id="libreoffice"></a>**[LibreOffice](https://www.libreoffice.org/)** instead of Microsoft Office, Google Workspace · ★ 4.8k · GPL-3.0 · [code](https://github.com/LibreOffice/core)<br>Write letters, build spreadsheets and make presentations with a free office suite on your computer. *Download and run: Windows, Mac, Linux.* **The catch:** It reads most document formats, not all, so check complex Word or Excel files before switching.
 - <a id="cryptpad"></a>**[CryptPad](https://cryptpad.org)** instead of Microsoft Office, Google Workspace · ★ 8.1k · AGPL-3.0 · [code](https://github.com/cryptpad/cryptpad)<br>Write documents, sheets and boards together in a browser, with everything encrypted on your device. *Opens in your browser.* **The catch:** You must trust whoever runs the server, since the encryption code is loaded from that server.
 - <a id="onlyoffice-docs"></a>**[ONLYOFFICE Docs](https://www.onlyoffice.com/see-it-in-action)** instead of Microsoft Office, Google Workspace · ★ 7.2k · AGPL-3.0 · [code](https://github.com/ONLYOFFICE/DocumentServer)<br>Edit Word, Excel and PowerPoint files together in a browser, with several people in the same file. *Opens in your browser.* **The catch:** The free cloud plan has 3 admins, 12 shared rooms and 2 GB of storage.
-- <a id="onlyoffice-desktop-editors"></a>**[ONLYOFFICE Desktop Editors](https://www.onlyoffice.com)** instead of Microsoft Office, Google Workspace · ★ 5.9k · AGPL-3.0 · [code](https://github.com/ONLYOFFICE/DesktopEditors)<br>Write documents, build spreadsheets, make presentations and fill PDF forms offline on your own computer. *Download and run: Windows, Mac, Linux.* **The catch:** AI help is an optional beta module you install separately; it is not included by default.
+- <a id="onlyoffice-desktop-editors"></a>**[ONLYOFFICE Desktop Editors](https://www.onlyoffice.com)** instead of Microsoft Office, Google Workspace · ★ 6.0k · AGPL-3.0 · [code](https://github.com/ONLYOFFICE/DesktopEditors)<br>Write documents, build spreadsheets, make presentations and fill PDF forms offline on your own computer. *Download and run: Windows, Mac, Linux.* **The catch:** AI help is an optional beta module you install separately; it is not included by default.
 - <a id="excalidraw"></a>**[Excalidraw](https://excalidraw.com)** · ★ 138k · MIT · [code](https://github.com/excalidraw/excalidraw)<br>Sketch diagrams and wireframes on a shared whiteboard with a hand-drawn look, right in the browser. *Opens in your browser.* **The catch:** Saving unlimited scenes to the cloud and team admin controls come only with the paid Excalidraw+ workspace.
 - <a id="nocodb"></a>**[NocoDB](https://nocodb.com)** instead of Airtable · ★ 66k · Own license terms · [code](https://github.com/nocodb/nocodb)<br>Turn customer, job or stock lists into a shared online database that looks like a spreadsheet. *Opens in your browser.* **The catch:** The license allows use inside your own company, and larger teams on the hosted version pay.
 - <a id="draw-io-desktop"></a>**[draw.io Desktop](https://www.drawio.com)** · ★ 64k · GPL-3.0 · [code](https://github.com/jgraph/drawio-desktop)<br>Draw flowcharts, floor plans and process diagrams on your own computer and keep the files locally. *Download and run: Windows, Mac, Linux.* **The catch:** The main Windows installer needs administrator rights; the .msi and .zip versions on the same page do not.
@@ -377,7 +377,8 @@ Checked December 16, 2026.
 - <a id="simplex-chat"></a>**[SimpleX Chat](https://simplex.chat)** · ★ 20k · AGPL-3.0 · [code](https://github.com/simplex-chat/simplex-chat)<br>Chat with staff and customers in groups and one-to-one, with no phone number needed. *Download and run: Windows, Mac, Linux, Android.* **The catch:** Customers must install the app too, and you connect with each person by sharing a link or QR code.
 - <a id="thunderbird-for-android"></a>**[Thunderbird for Android](https://thunderbird.net/mobile)** · ★ 14k · Apache-2.0 · [code](https://github.com/thunderbird/thunderbird-android)<br>Read and send email from several accounts in one Android app, with a unified inbox. *Phone app: Android.* **The catch:** It runs on Android only; the desktop Thunderbird is a separate product.
 - <a id="mirotalk-p2p"></a>**[MiroTalk P2P](https://p2p.mirotalk.com)** · ★ 4.9k · Read the license · [code](https://github.com/miroslavpejic85/mirotalk)<br>Start a video call in a browser by picking a room name, with screen sharing, chat and a whiteboard. *Opens in your browser.* **The catch:** It is free for open-source use, while rebranding or private source code needs a paid commercial licence.
-- <a id="thunderbird"></a>**[Thunderbird](https://www.thunderbird.net)** · ★ 287 · Read the license · [code](https://github.com/thunderbird/thunderbird-desktop)<br>Read email from all your accounts, with calendar and contacts, in one program on your computer. *Download and run: Windows, Mac, Linux.* **The catch:** It is a mail program, so you still need a mailbox from your provider.
+- <a id="wbo"></a>**[WBO](https://wbo.ophir.dev)** · ★ 2.7k · AGPL-3.0 · [code](https://github.com/lovasoa/whitebophir)<br>Draw together on a shared online whiteboard by sending a link to your team or clients. *Opens in your browser.* **The catch:** Boards without a secret link are open to anyone who knows the name. Private boards rely on keeping the link to yourself.
+- <a id="thunderbird"></a>**[Thunderbird](https://www.thunderbird.net)** · ★ 289 · Read the license · [code](https://github.com/thunderbird/thunderbird-desktop)<br>Read email from all your accounts, with calendar and contacts, in one program on your computer. *Download and run: Windows, Mac, Linux.* **The catch:** It is a mail program, so you still need a mailbox from your provider.
 - <a id="mattermost"></a>**[Mattermost](https://mattermost.com)** instead of Slack, Microsoft Teams · ★ 40k · Read the license · [code](https://github.com/mattermost/mattermost)<br>Chat with your team in channels, send files and make calls on a server you control. *Needs a server.* **The catch:** The free Entry edition runs on your own server and keeps history up to 10,000 messages.
 - <a id="loomio"></a>**[Loomio](https://loomio.com)** · ★ 2.6k · AGPL-3.0 · [code](https://github.com/loomio/loomio)<br>Discuss a proposal with your board, collect votes with reasons, and keep a record of the outcome. *Needs a server.* **The catch:** The free version means running your own server. Hosted plans start at $199 a year after the free trial ends.
 
@@ -436,6 +437,7 @@ Checked December 16, 2026.
 - <a id="aliasvault"></a>**[AliasVault](https://www.aliasvault.com)** · ★ 3.7k · AGPL-3.0 · [code](https://github.com/aliasvault/aliasvault)<br>Store passwords and passkeys and create a separate email address for each website you sign up to. *Opens in your browser.* **The catch:** Paid Premium and Family plans are planned for the hosted version, and self-hosting needs Docker.
 - <a id="onetime-secret"></a>**[Onetime Secret](https://onetimesecret.com)** · ★ 3.0k · MIT · [code](https://github.com/onetimesecret/onetimesecret)<br>Send a password through a link that works once and is destroyed after it is opened. *Opens in your browser.* **The catch:** Custom branding, single sign-on and advanced controls are on paid plans.
 - <a id="passbolt"></a>**[Passbolt](https://passbolt.com)** instead of 1Password, LastPass · ★ 6.3k · AGPL-3.0 · [code](https://github.com/passbolt/passbolt_api)<br>Share logins with your team in an encrypted password manager that keeps a record of access. *Needs a server.* **The catch:** The Community Edition runs on your own server, and a paid version also exists.
+- <a id="2fauth"></a>**[2FAuth](https://docs.2fauth.app/)** · ★ 4.5k · AGPL-3.0 · [code](https://github.com/Bubka/2FAuth)<br>Keep your team's two-factor login codes in one web page and get a code from any computer. *Needs a server.* **The catch:** Someone has to install it on a web server first. The public demo resets every hour, so it can't hold real codes.
 - <a id="teampass"></a>**[Teampass](https://teampass.net)** instead of 1Password, LastPass · ★ 1.9k · GPL-3.0 · [code](https://github.com/nilsteampassnet/TeamPass)<br>Share passwords with staff by folder and role, with a record of who opened what and when. *Needs a server.* **The catch:** You run it on your own PHP and MySQL server, and the browser autofill extension is a paid add-on.
 
 <a id="handy-tools"></a>
@@ -452,6 +454,8 @@ Checked December 16, 2026.
 - <a id="bleachbit"></a>**[BleachBit](https://www.bleachbit.org)** · ★ 7.8k · GPL-3.0 · [code](https://github.com/bleachbit/bleachbit)<br>Delete temporary files, browser caches and traces to free disk space, after previewing every file. *Download and run: Windows, Linux.* **The catch:** It runs only on Windows and Linux, and deleted files are gone for good once you confirm.
 - <a id="esearch"></a>**[eSearch](https://esearch-app.netlify.app/)** · ★ 7.6k · GPL-3.0 · [code](https://github.com/xushengfeng/eSearch)<br>Capture any part of your screen, pull the text out of it, and translate it. *Download and run: Windows, Mac, Linux.* **The catch:** On Mac, the download may say the file is damaged, and the fix differs by system version. Windows 7 and 8 are not supported.
 - <a id="7-zip"></a>**[7-Zip](https://www.7-zip.org)** · ★ 4.8k · Read the license · [code](https://github.com/ip7z/7zip)<br>Open and create ZIP, 7z and many other archive files on Windows, at work or at home. *Download and run: Windows.* **The catch:** The program with windows and buttons is for Windows only. Mac and Linux get a command-line version.
+- <a id="saltcorn"></a>**[Saltcorn](https://saltcorn.com/)** instead of MS Access · ★ 2.1k · MIT · [code](https://github.com/saltcorn/saltcorn)<br>Build your own customer lists, job trackers, and approval forms as simple web apps without writing code. *Needs a server.* **The catch:** Someone must set up your own server first, about $12 a month for a 2GB one on DigitalOcean.
+- <a id="transmute"></a>**[Transmute](https://transmute.sh)** instead of CloudConvert · ★ 1.5k · MIT · [code](https://github.com/transmute-app/transmute)<br>Convert pictures, documents, video and audio files to other formats, or shrink them, on your own server. *Needs a server.* **The catch:** Someone has to set it up with Docker on a server first, and it is meant for trusted networks.
 
 ## On other lists, and no longer maintained
 
