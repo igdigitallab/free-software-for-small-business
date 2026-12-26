@@ -1,7 +1,7 @@
 {
  "source": "https://igdigi.com/free-software",
  "license": "CC BY 4.0, IG Digital Lab",
- "checked": "2026-12-25",
+ "checked": "2026-12-26",
  "plans_and_prices_read": "2026-12-16",
  "sections": [
   {
@@ -78,7 +78,7 @@
    ],
    "url": "https://github.com/Bubka/2FAuth",
    "site": "https://docs.2fauth.app/",
-   "stars": 4478,
+   "stars": 4479,
    "licence": "AGPL-3.0",
    "pushed": "2026-12-22",
    "added": "2026-12-17"
@@ -98,9 +98,9 @@
    ],
    "url": "https://github.com/RARgames/4gaBoards",
    "site": "https://4gaboards.com",
-   "stars": 748,
+   "stars": 749,
    "licence": "MIT",
-   "pushed": "2026-12-23"
+   "pushed": "2026-12-25"
   },
   {
    "name": "7-Zip",
@@ -117,7 +117,7 @@
    ],
    "url": "https://github.com/ip7z/7zip",
    "site": "https://www.7-zip.org",
-   "stars": 4890,
+   "stars": 4901,
    "licence": "Read the license",
    "pushed": "2026-11-07"
   },
@@ -138,9 +138,9 @@
    ],
    "url": "https://github.com/activepieces/activepieces",
    "site": "https://www.activepieces.com",
-   "stars": 26299,
+   "stars": 26314,
    "licence": "Read the license",
-   "pushed": "2026-12-25"
+   "pushed": "2026-12-26"
   },
   {
    "name": "Admidio",
@@ -159,7 +159,7 @@
    "site": "https://www.admidio.org",
    "stars": 492,
    "licence": "GPL-2.0",
-   "pushed": "2026-12-25"
+   "pushed": "2026-12-26"
   },
   {
    "name": "Aegis Authenticator",
@@ -175,7 +175,7 @@
    ],
    "url": "https://github.com/beemdevelopment/Aegis",
    "site": "https://getaegis.app",
-   "stars": 13925,
+   "stars": 13935,
    "licence": "GPL-3.0",
    "pushed": "2026-11-27"
   },
@@ -197,7 +197,7 @@
    ],
    "url": "https://github.com/akaunting/akaunting",
    "site": "https://akaunting.com",
-   "stars": 10410,
+   "stars": 10412,
    "licence": "Own license terms",
    "pushed": "2026-12-18"
   },
@@ -217,7 +217,7 @@
    ],
    "url": "https://github.com/aliasvault/aliasvault",
    "site": "https://www.aliasvault.com",
-   "stars": 3705,
+   "stars": 3707,
    "licence": "AGPL-3.0",
    "pushed": "2026-12-25"
   },
@@ -237,7 +237,7 @@
    "site": "https://otterwiki.com",
    "stars": 1605,
    "licence": "MIT",
-   "pushed": "2026-12-23",
+   "pushed": "2026-12-26",
    "added": "2026-12-25"
   },
   {
@@ -259,9 +259,9 @@
    ],
    "url": "https://github.com/fastrepl/anarlog",
    "site": "https://anarlog.so",
-   "stars": 14386,
+   "stars": 14578,
    "licence": "MIT",
-   "pushed": "2026-12-25"
+   "pushed": "2026-12-26"
   },
   {
    "name": "Anchor",
@@ -275,7 +275,7 @@
    ],
    "url": "https://github.com/ZhFahim/anchor",
    "site": "",
-   "stars": 2016,
+   "stars": 2023,
    "licence": "AGPL-3.0",
    "pushed": "2026-12-25",
    "added": "2026-12-16"
@@ -299,7 +299,7 @@
    ],
    "url": "https://github.com/Mintplex-Labs/anything-llm",
    "site": "https://anythingllm.com",
-   "stars": 69596,
+   "stars": 69619,
    "licence": "MIT",
    "pushed": "2026-12-23"
   },
@@ -317,7 +317,7 @@
    ],
    "url": "https://github.com/apache/answer",
    "site": "https://answer.apache.org",
-   "stars": 15731,
+   "stars": 15732,
    "licence": "Apache-2.0",
    "pushed": "2026-12-22"
   },
@@ -343,7 +343,7 @@
    ],
    "url": "https://github.com/AppFlowy-IO/AppFlowy",
    "site": "https://appflowy.com",
-   "stars": 80890,
+   "stars": 80926,
    "licence": "AGPL-3.0",
    "pushed": "2026-12-22"
   },
@@ -363,7 +363,7 @@
    ],
    "url": "https://github.com/Grashjs/cmms",
    "site": "https://atlas-cmms.com",
-   "stars": 906,
+   "stars": 909,
    "licence": "AGPL-3.0",
    "pushed": "2026-12-24"
   },
@@ -383,7 +383,7 @@
    ],
    "url": "https://github.com/audacity/audacity",
    "site": "https://www.audacityteam.org/manual/getting-started/",
-   "stars": 19455,
+   "stars": 19467,
    "licence": "Read the license",
    "pushed": "2026-12-25"
   },
@@ -405,9 +405,9 @@
    ],
    "url": "https://github.com/zhouxiaoka/autoclip",
    "site": "https://autoclip.tv/",
-   "stars": 25030,
+   "stars": 25127,
    "licence": "MIT",
-   "pushed": "2026-12-25",
+   "pushed": "2026-12-26",
    "added": "2026-12-16"
   },
   {
@@ -426,7 +426,7 @@
    ],
    "url": "https://github.com/garethgeorge/backrest",
    "site": "",
-   "stars": 8272,
+   "stars": 8282,
    "licence": "GPL-3.0",
    "pushed": "2026-12-21"
   },
@@ -447,7 +447,7 @@
    ],
    "url": "https://github.com/bagisto/bagisto",
    "site": "https://bagisto.com",
-   "stars": 28637,
+   "stars": 28656,
    "licence": "MIT",
    "pushed": "2026-12-24"
   },
@@ -489,7 +489,7 @@
    ],
    "url": "https://github.com/baserow/baserow",
    "site": "https://baserow.io",
-   "stars": 6601,
+   "stars": 6603,
    "licence": "Read the license",
    "pushed": "2026-12-24"
   },
@@ -512,7 +512,7 @@
    ],
    "url": "https://github.com/alam00000/bentopdf",
    "site": "https://bentopdf.com/",
-   "stars": 16829,
+   "stars": 16841,
    "licence": "AGPL-3.0",
    "pushed": "2026-12-23"
   },
@@ -535,9 +535,9 @@
    ],
    "url": "https://github.com/bigcapitalhq/bigcapital",
    "site": "https://bigcapital.app",
-   "stars": 4353,
+   "stars": 4354,
    "licence": "AGPL-3.0",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-26"
   },
   {
    "name": "Bitcart",
@@ -551,7 +551,7 @@
    ],
    "url": "https://github.com/bitcart/bitcart",
    "site": "https://bitcart.ai",
-   "stars": 1029,
+   "stars": 1030,
    "licence": "MIT",
    "pushed": "2026-12-14",
    "added": "2026-12-16"
@@ -578,7 +578,7 @@
    ],
    "url": "https://github.com/bitwarden/clients",
    "site": "https://bitwarden.com",
-   "stars": 14528,
+   "stars": 14536,
    "licence": "Read the license",
    "pushed": "2026-12-25"
   },
@@ -597,9 +597,9 @@
    ],
    "url": "https://github.com/bleachbit/bleachbit",
    "site": "https://www.bleachbit.org",
-   "stars": 7880,
+   "stars": 7896,
    "licence": "GPL-3.0",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-25"
   },
   {
    "name": "Blinko",
@@ -613,7 +613,7 @@
    ],
    "url": "https://github.com/blinkospace/blinko",
    "site": "https://blinko.space",
-   "stars": 11322,
+   "stars": 11319,
    "licence": "GPL-3.0",
    "pushed": "2026-12-08",
    "added": "2026-12-16"
@@ -634,7 +634,7 @@
    "site": "https://www.bludit.com",
    "stars": 1484,
    "licence": "MIT",
-   "pushed": "2026-12-24",
+   "pushed": "2026-12-25",
    "added": "2026-12-25"
   },
   {
@@ -650,9 +650,9 @@
    ],
    "url": "https://github.com/btcpayserver/btcpayserver",
    "site": "https://btcpayserver.org/",
-   "stars": 7989,
+   "stars": 7991,
    "licence": "MIT",
-   "pushed": "2026-12-23",
+   "pushed": "2026-12-25",
    "added": "2026-12-16"
   },
   {
@@ -693,7 +693,7 @@
    ],
    "url": "https://github.com/chidiwilliams/buzz",
    "site": "https://chidiwilliams.github.io/buzz",
-   "stars": 23652,
+   "stars": 23672,
    "licence": "MIT",
    "pushed": "2026-12-23"
   },
@@ -713,7 +713,7 @@
    ],
    "url": "https://github.com/mir-ashiq/canvix",
    "site": "https://canvix.app",
-   "stars": 1073,
+   "stars": 1077,
    "licence": "MIT",
    "pushed": "2026-12-24"
   },
@@ -734,9 +734,9 @@
    ],
    "url": "https://github.com/dgtlmoon/changedetection.io",
    "site": "https://changedetection.io",
-   "stars": 36639,
+   "stars": 36661,
    "licence": "Apache-2.0",
-   "pushed": "2026-12-25"
+   "pushed": "2026-12-26"
   },
   {
    "name": "Chatwoot",
@@ -755,7 +755,7 @@
    ],
    "url": "https://github.com/chatwoot/chatwoot",
    "site": "https://www.chatwoot.com/help-center",
-   "stars": 41918,
+   "stars": 41950,
    "licence": "Read the license",
    "pushed": "2026-12-25"
   },
@@ -792,9 +792,9 @@
    ],
    "url": "https://github.com/ChurchCRM/CRM",
    "site": "https://churchcrm.io/",
-   "stars": 1029,
+   "stars": 1030,
    "licence": "MIT",
-   "pushed": "2026-12-25"
+   "pushed": "2026-12-26"
   },
   {
    "name": "CiviCRM",
@@ -812,7 +812,7 @@
    "site": "",
    "stars": 801,
    "licence": "AGPL-3.0",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-25"
   },
   {
    "name": "Cloudreve",
@@ -828,7 +828,7 @@
    ],
    "url": "https://github.com/cloudreve/cloudreve",
    "site": "https://cloudreve.org",
-   "stars": 29107,
+   "stars": 29109,
    "licence": "GPL-3.0",
    "pushed": "2026-12-10",
    "added": "2026-12-24"
@@ -873,9 +873,9 @@
    ],
    "url": "https://github.com/jub0t/Concat",
    "site": "https://concatapp.com",
-   "stars": 29657,
+   "stars": 29797,
    "licence": "AGPL-3.0",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-26"
   },
   {
    "name": "Concrete CMS",
@@ -909,7 +909,7 @@
    ],
    "url": "https://github.com/C4illin/ConvertX",
    "site": "",
-   "stars": 19925,
+   "stars": 19932,
    "licence": "AGPL-3.0",
    "pushed": "2026-12-23",
    "added": "2026-12-23"
@@ -931,7 +931,7 @@
    ],
    "url": "https://github.com/cryptomator/cryptomator",
    "site": "https://cryptomator.org",
-   "stars": 16767,
+   "stars": 16774,
    "licence": "GPL-3.0",
    "pushed": "2026-12-23"
   },
@@ -953,7 +953,7 @@
    ],
    "url": "https://github.com/cryptpad/cryptpad",
    "site": "https://cryptpad.org",
-   "stars": 8155,
+   "stars": 8156,
    "licence": "AGPL-3.0",
    "pushed": "2026-12-23"
   },
@@ -978,6 +978,25 @@
    "pushed": "2026-12-24"
   },
   {
+   "name": "Damselfly",
+   "line": "Search a large photo collection by tags, folder names, faces and objects.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "Somebody has to set it up on a server before anyone can use it.",
+   "tasks": [
+    "photo-design"
+   ],
+   "url": "https://github.com/Webreaper/Damselfly",
+   "site": "",
+   "stars": 1803,
+   "licence": "GPL-3.0",
+   "pushed": "2026-09-29",
+   "added": "2026-12-26"
+  },
+  {
    "name": "darktable",
    "line": "Organize and develop raw camera photos, adjust light and color, and export finished pictures to a folder.",
    "replaces": [
@@ -995,7 +1014,7 @@
    ],
    "url": "https://github.com/darktable-org/darktable",
    "site": "https://www.darktable.org",
-   "stars": 13826,
+   "stars": 13839,
    "licence": "GPL-3.0",
    "pushed": "2026-12-24"
   },
@@ -1021,7 +1040,7 @@
    ],
    "url": "https://github.com/tonyantony300/dashbeam",
    "site": "https://dashbeam.net",
-   "stars": 10579,
+   "stars": 10583,
    "licence": "AGPL-3.0",
    "pushed": "2026-12-18",
    "added": "2026-12-25"
@@ -1044,9 +1063,9 @@
    ],
    "url": "https://github.com/discourse/discourse",
    "site": "https://www.discourse.org",
-   "stars": 48222,
+   "stars": 48229,
    "licence": "GPL-2.0",
-   "pushed": "2026-12-25"
+   "pushed": "2026-12-26"
   },
   {
    "name": "Docmost",
@@ -1066,7 +1085,7 @@
    ],
    "url": "https://github.com/docmost/docmost",
    "site": "https://docmost.com",
-   "stars": 22739,
+   "stars": 22746,
    "licence": "AGPL-3.0",
    "pushed": "2026-12-23"
   },
@@ -1086,7 +1105,7 @@
    ],
    "url": "https://github.com/eikek/docspell",
    "site": "https://docspell.org",
-   "stars": 2362,
+   "stars": 2363,
    "licence": "AGPL-3.0",
    "pushed": "2026-12-24"
   },
@@ -1107,7 +1126,7 @@
    ],
    "url": "https://github.com/documenso/documenso",
    "site": "https://documenso.com",
-   "stars": 16186,
+   "stars": 16192,
    "licence": "AGPL-3.0",
    "pushed": "2026-12-24"
   },
@@ -1130,7 +1149,7 @@
    ],
    "url": "https://github.com/docusealco/docuseal",
    "site": "https://www.docuseal.com",
-   "stars": 19407,
+   "stars": 19412,
    "licence": "AGPL-3.0",
    "pushed": "2026-12-21"
   },
@@ -1151,9 +1170,9 @@
    ],
    "url": "https://github.com/Dolibarr/dolibarr",
    "site": "https://www.dolibarr.org",
-   "stars": 8011,
+   "stars": 8015,
    "licence": "GPL-3.0",
-   "pushed": "2026-12-25"
+   "pushed": "2026-12-26"
   },
   {
    "name": "Doory",
@@ -1171,7 +1190,7 @@
    ],
    "url": "https://github.com/shaongitbd/doory",
    "site": "https://doory.art",
-   "stars": 3282,
+   "stars": 3284,
    "licence": "Read the license",
    "pushed": "2026-12-24"
   },
@@ -1193,7 +1212,7 @@
    ],
    "url": "https://github.com/jgraph/drawio",
    "site": "https://www.drawio.com",
-   "stars": 10034,
+   "stars": 10040,
    "licence": "Apache-2.0",
    "pushed": "2026-12-23"
   },
@@ -1214,7 +1233,7 @@
    ],
    "url": "https://github.com/jgraph/drawio-desktop",
    "site": "https://www.drawio.com",
-   "stars": 64605,
+   "stars": 64625,
    "licence": "GPL-3.0",
    "pushed": "2026-12-23"
   },
@@ -1234,9 +1253,9 @@
    ],
    "url": "https://github.com/duplicati/duplicati",
    "site": "",
-   "stars": 15370,
+   "stars": 15371,
    "licence": "Read the license",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-26"
   },
   {
    "name": "Easy!Appointments",
@@ -1254,7 +1273,7 @@
    ],
    "url": "https://github.com/alextselegidis/easyappointments",
    "site": "https://easyappointments.org",
-   "stars": 4566,
+   "stars": 4569,
    "licence": "GPL-3.0",
    "pushed": "2026-12-21"
   },
@@ -1279,7 +1298,7 @@
    "site": "https://eigenfocus.com",
    "stars": 946,
    "licence": "Read the license",
-   "pushed": "2026-12-24",
+   "pushed": "2026-12-25",
    "added": "2026-12-24"
   },
   {
@@ -1307,7 +1326,7 @@
    ],
    "url": "https://github.com/ente/ente",
    "site": "https://ente.com",
-   "stars": 31330,
+   "stars": 31363,
    "licence": "AGPL-3.0",
    "pushed": "2026-12-25"
   },
@@ -1326,9 +1345,9 @@
    ],
    "url": "https://github.com/frappe/erpnext",
    "site": "https://frappe.io/erpnext",
-   "stars": 42471,
+   "stars": 42505,
    "licence": "GPL-3.0",
-   "pushed": "2026-12-25"
+   "pushed": "2026-12-26"
   },
   {
    "name": "eSearch",
@@ -1347,9 +1366,9 @@
    ],
    "url": "https://github.com/xushengfeng/eSearch",
    "site": "https://esearch-app.netlify.app/",
-   "stars": 7655,
+   "stars": 7656,
    "licence": "GPL-3.0",
-   "pushed": "2026-12-23",
+   "pushed": "2026-12-25",
    "added": "2026-12-16"
   },
   {
@@ -1369,9 +1388,9 @@
    ],
    "url": "https://github.com/espocrm/espocrm",
    "site": "https://www.espocrm.com",
-   "stars": 3752,
+   "stars": 3755,
    "licence": "AGPL-3.0",
-   "pushed": "2026-12-25"
+   "pushed": "2026-12-26"
   },
   {
    "name": "Etherpad",
@@ -1390,7 +1409,7 @@
    "site": "https://etherpad.org",
    "stars": 18677,
    "licence": "Apache-2.0",
-   "pushed": "2026-12-25"
+   "pushed": "2026-12-26"
   },
   {
    "name": "Excalidraw",
@@ -1407,9 +1426,9 @@
    ],
    "url": "https://github.com/excalidraw/excalidraw",
    "site": "https://excalidraw.com",
-   "stars": 138046,
+   "stars": 138098,
    "licence": "MIT",
-   "pushed": "2026-12-23"
+   "pushed": "2026-12-25"
   },
   {
    "name": "farmOS",
@@ -1425,7 +1444,7 @@
    ],
    "url": "https://github.com/farmOS/farmOS",
    "site": "https://farmOS.org",
-   "stars": 1408,
+   "stars": 1410,
    "licence": "GPL-2.0",
    "pushed": "2026-12-19"
   },
@@ -1460,9 +1479,9 @@
    ],
    "url": "https://github.com/vastsa/FileCodeBox",
    "site": "https://fcb-docs.aiuo.net/",
-   "stars": 8894,
+   "stars": 8893,
    "licence": "LGPL-3.0",
-   "pushed": "2026-12-24",
+   "pushed": "2026-12-25",
    "added": "2026-12-16"
   },
   {
@@ -1482,7 +1501,7 @@
    ],
    "url": "https://github.com/flameshot-org/flameshot",
    "site": "https://flameshot.org",
-   "stars": 32007,
+   "stars": 32023,
    "licence": "GPL-3.0",
    "pushed": "2026-12-23"
   },
@@ -1500,7 +1519,7 @@
    ],
    "url": "https://github.com/dullage/flatnotes",
    "site": "",
-   "stars": 3309,
+   "stars": 3310,
    "licence": "MIT",
    "pushed": "2026-08-29",
    "added": "2026-12-23"
@@ -1522,7 +1541,7 @@
    ],
    "url": "https://github.com/formbricks/formbricks",
    "site": "https://formbricks.com",
-   "stars": 13443,
+   "stars": 13445,
    "licence": "Read the license",
    "pushed": "2026-12-25"
   },
@@ -1543,7 +1562,7 @@
    ],
    "url": "https://github.com/frappe/crm",
    "site": "https://frappe.io/crm",
-   "stars": 4181,
+   "stars": 4185,
    "licence": "AGPL-3.0",
    "pushed": "2026-12-25"
   },
@@ -1564,7 +1583,7 @@
    ],
    "url": "https://github.com/frappe/helpdesk",
    "site": "https://frappe.io/helpdesk",
-   "stars": 3563,
+   "stars": 3564,
    "licence": "AGPL-3.0",
    "pushed": "2026-12-23"
   },
@@ -1584,7 +1603,7 @@
    ],
    "url": "https://github.com/frappe/hrms",
    "site": "https://frappe.io/hr",
-   "stars": 9334,
+   "stars": 9335,
    "licence": "GPL-3.0",
    "pushed": "2026-12-24"
   },
@@ -1605,7 +1624,7 @@
    ],
    "url": "https://github.com/frappe/lms",
    "site": "https://frappe.io/learning",
-   "stars": 3520,
+   "stars": 3544,
    "licence": "AGPL-3.0",
    "pushed": "2026-12-24"
   },
@@ -1627,9 +1646,9 @@
    ],
    "url": "https://github.com/freescout-help-desk/freescout",
    "site": "https://freescout.net",
-   "stars": 4745,
+   "stars": 4744,
    "licence": "AGPL-3.0",
-   "pushed": "2026-12-25"
+   "pushed": "2026-12-26"
   },
   {
    "name": "GanttProject",
@@ -1649,7 +1668,7 @@
    ],
    "url": "https://github.com/bardsoftware/ganttproject",
    "site": "https://ganttproject.biz",
-   "stars": 1138,
+   "stars": 1139,
    "licence": "GPL-3.0",
    "pushed": "2026-12-24"
   },
@@ -1670,9 +1689,9 @@
    ],
    "url": "https://github.com/TryGhost/Ghost",
    "site": "https://ghost.org",
-   "stars": 56098,
+   "stars": 56102,
    "licence": "MIT",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-26"
   },
   {
    "name": "GIMP",
@@ -1692,7 +1711,7 @@
    ],
    "url": "https://github.com/GNOME/gimp",
    "site": "https://www.gimp.org",
-   "stars": 6687,
+   "stars": 6689,
    "licence": "Read the license",
    "pushed": "2026-12-25"
   },
@@ -1712,9 +1731,9 @@
    ],
    "url": "https://github.com/Gnucash/gnucash",
    "site": "https://www.gnucash.org",
-   "stars": 4466,
+   "stars": 4468,
    "licence": "Read the license",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-25"
   },
   {
    "name": "GoatCounter",
@@ -1732,7 +1751,7 @@
    ],
    "url": "https://github.com/arp242/goatcounter",
    "site": "https://www.goatcounter.com",
-   "stars": 6284,
+   "stars": 6288,
    "licence": "Read the license",
    "pushed": "2026-09-27"
   },
@@ -1776,7 +1795,7 @@
    ],
    "url": "https://github.com/HandBrake/HandBrake",
    "site": "https://handbrake.fr",
-   "stars": 25547,
+   "stars": 25567,
    "licence": "Read the license",
    "pushed": "2026-12-24"
   },
@@ -1796,7 +1815,7 @@
    ],
    "url": "https://github.com/cjpais/Handy",
    "site": "https://handy.computer",
-   "stars": 43827,
+   "stars": 43923,
    "licence": "MIT",
    "pushed": "2026-12-21"
   },
@@ -1813,7 +1832,7 @@
    ],
    "url": "https://github.com/hedgedoc/hedgedoc",
    "site": "https://hedgedoc.org",
-   "stars": 7633,
+   "stars": 7634,
    "licence": "AGPL-3.0",
    "pushed": "2026-12-23",
    "added": "2026-12-16"
@@ -1836,9 +1855,9 @@
    ],
    "url": "https://github.com/anomalyco/hex",
    "site": "https://anoma.ly/hex",
-   "stars": 11836,
+   "stars": 11922,
    "licence": "MIT",
-   "pushed": "2026-12-25"
+   "pushed": "2026-12-26"
   },
   {
    "name": "HeyForm",
@@ -1857,9 +1876,9 @@
    ],
    "url": "https://github.com/heyform/heyform",
    "site": "https://heyform.net",
-   "stars": 9126,
+   "stars": 9129,
    "licence": "AGPL-3.0",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-25"
   },
   {
    "name": "Hi.Events",
@@ -1879,7 +1898,7 @@
    ],
    "url": "https://github.com/HiEventsDev/Hi.Events",
    "site": "https://hi.events",
-   "stars": 4244,
+   "stars": 4245,
    "licence": "Read the license",
    "pushed": "2026-12-22"
   },
@@ -1941,9 +1960,9 @@
    ],
    "url": "https://github.com/immich-app/immich",
    "site": "https://immich.app",
-   "stars": 123984,
+   "stars": 124194,
    "licence": "AGPL-3.0",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-25"
   },
   {
    "name": "Inkscape",
@@ -1964,9 +1983,9 @@
    ],
    "url": "https://gitlab.com/inkscape/inkscape",
    "site": "https://www.inkscape.org/",
-   "stars": 4040,
+   "stars": 4039,
    "licence": "GPL-3.0",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-25"
   },
   {
    "name": "InvenTree",
@@ -1984,9 +2003,9 @@
    ],
    "url": "https://github.com/inventree/InvenTree",
    "site": "https://docs.inventree.org",
-   "stars": 8256,
+   "stars": 8262,
    "licence": "MIT",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-25"
   },
   {
    "name": "Invoice Ninja",
@@ -2011,9 +2030,9 @@
    ],
    "url": "https://github.com/invoiceninja/invoiceninja",
    "site": "https://invoiceninja.com",
-   "stars": 10789,
+   "stars": 10795,
    "licence": "Own license terms",
-   "pushed": "2026-12-22"
+   "pushed": "2026-12-25"
   },
   {
    "name": "InvoicePlane",
@@ -2029,9 +2048,9 @@
    ],
    "url": "https://github.com/InvoicePlane/InvoicePlane",
    "site": "https://www.invoiceplane.com",
-   "stars": 3334,
+   "stars": 3337,
    "licence": "Read the license",
-   "pushed": "2026-12-22"
+   "pushed": "2026-12-25"
   },
   {
    "name": "InvoiceShelf",
@@ -2047,7 +2066,7 @@
    ],
    "url": "https://github.com/InvoiceShelf/InvoiceShelf",
    "site": "https://invoiceshelf.com",
-   "stars": 2150,
+   "stars": 2152,
    "licence": "AGPL-3.0",
    "pushed": "2026-12-20"
   },
@@ -2068,9 +2087,9 @@
    ],
    "url": "https://github.com/invoke-ai/InvokeAI",
    "site": "https://invoke.ai",
-   "stars": 29480,
+   "stars": 29488,
    "licence": "Apache-2.0",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-25"
   },
   {
    "name": "Jan",
@@ -2090,7 +2109,7 @@
    ],
    "url": "https://github.com/janhq/jan",
    "site": "https://jan.ai/",
-   "stars": 46872,
+   "stars": 46902,
    "licence": "Read the license",
    "pushed": "2026-11-22"
   },
@@ -2113,7 +2132,7 @@
    ],
    "url": "https://github.com/jitsi/jitsi-meet",
    "site": "https://jitsi.org/meet",
-   "stars": 30502,
+   "stars": 30509,
    "licence": "Apache-2.0",
    "pushed": "2026-12-24"
   },
@@ -2157,9 +2176,9 @@
    ],
    "url": "https://github.com/laurent22/joplin",
    "site": "https://joplinapp.org",
-   "stars": 57808,
+   "stars": 57822,
    "licence": "Read the license",
-   "pushed": "2026-12-25"
+   "pushed": "2026-12-26"
   },
   {
    "name": "Jotty",
@@ -2178,7 +2197,7 @@
    "site": "https://jotty.page",
    "stars": 2073,
    "licence": "AGPL-3.0",
-   "pushed": "2026-12-24",
+   "pushed": "2026-12-25",
    "added": "2026-12-24"
   },
   {
@@ -2200,7 +2219,7 @@
    ],
    "url": "https://github.com/kanbn/kan",
    "site": "https://kan.bn",
-   "stars": 6165,
+   "stars": 6169,
    "licence": "AGPL-3.0",
    "pushed": "2026-12-23"
   },
@@ -2218,7 +2237,7 @@
    ],
    "url": "https://github.com/kanboard/kanboard",
    "site": "https://kanboard.org",
-   "stars": 10027,
+   "stars": 10029,
    "licence": "MIT",
    "pushed": "2026-12-24"
   },
@@ -2242,9 +2261,9 @@
    ],
    "url": "https://github.com/usekaneo/kaneo",
    "site": "https://kaneo.app/",
-   "stars": 10180,
+   "stars": 10186,
    "licence": "MIT",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-26"
   },
   {
    "name": "Kdenlive",
@@ -2264,9 +2283,9 @@
    ],
    "url": "https://github.com/KDE/kdenlive",
    "site": "",
-   "stars": 6394,
+   "stars": 6407,
    "licence": "GPL-3.0",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-25"
   },
   {
    "name": "KeePassXC",
@@ -2287,9 +2306,9 @@
    ],
    "url": "https://github.com/keepassxreboot/keepassxc",
    "site": "https://keepassxc.org/",
-   "stars": 30849,
+   "stars": 30871,
    "licence": "Read the license",
-   "pushed": "2026-12-23"
+   "pushed": "2026-12-25"
   },
   {
    "name": "Khoj",
@@ -2312,7 +2331,7 @@
    ],
    "url": "https://github.com/khoj-ai/khoj",
    "site": "https://khoj.dev",
-   "stars": 38538,
+   "stars": 38546,
    "licence": "AGPL-3.0",
    "pushed": "2026-12-19"
   },
@@ -2334,9 +2353,9 @@
    ],
    "url": "https://github.com/kimai/kimai",
    "site": "https://www.kimai.org",
-   "stars": 5230,
+   "stars": 5232,
    "licence": "AGPL-3.0",
-   "pushed": "2026-12-23"
+   "pushed": "2026-12-26"
   },
   {
    "name": "Kopia",
@@ -2354,7 +2373,7 @@
    ],
    "url": "https://github.com/kopia/kopia",
    "site": "https://kopia.io",
-   "stars": 15177,
+   "stars": 15183,
    "licence": "Apache-2.0",
    "pushed": "2026-12-23"
   },
@@ -2372,7 +2391,7 @@
    ],
    "url": "https://github.com/krayin/laravel-crm",
    "site": "https://krayincrm.com",
-   "stars": 24424,
+   "stars": 24432,
    "licence": "MIT",
    "pushed": "2026-12-20"
   },
@@ -2392,9 +2411,9 @@
    ],
    "url": "https://github.com/KDE/krita",
    "site": "",
-   "stars": 11052,
+   "stars": 11061,
    "licence": "GPL-3.0",
-   "pushed": "2026-12-23"
+   "pushed": "2026-12-25"
   },
   {
    "name": "Kutt",
@@ -2411,7 +2430,7 @@
    ],
    "url": "https://github.com/thedevs-network/kutt",
    "site": "https://kutt.to",
-   "stars": 11254,
+   "stars": 11256,
    "licence": "MIT",
    "pushed": "2026-12-20"
   },
@@ -2433,7 +2452,7 @@
    ],
    "url": "https://github.com/suitenumerique/docs",
    "site": "https://demo.docs.la-suite.eu/docs/6d1b6f7f-db33-4673-9277-4bf47b9881ec/",
-   "stars": 17053,
+   "stars": 17057,
    "licence": "MIT",
    "pushed": "2026-12-23"
   },
@@ -2454,9 +2473,9 @@
    ],
    "url": "https://github.com/languagetool-org/languagetool",
    "site": "https://languagetool.org",
-   "stars": 15405,
+   "stars": 15409,
    "licence": "LGPL-2.1",
-   "pushed": "2026-12-25"
+   "pushed": "2026-12-26"
   },
   {
    "name": "Leantime",
@@ -2480,9 +2499,9 @@
    ],
    "url": "https://github.com/Leantime/leantime",
    "site": "https://leantime.io",
-   "stars": 12259,
+   "stars": 12262,
    "licence": "AGPL-3.0",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-26"
   },
   {
    "name": "LedgerSMB",
@@ -2501,7 +2520,7 @@
    "site": "https://ledgersmb.org",
    "stars": 586,
    "licence": "Read the license",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-26"
   },
   {
    "name": "LibreBooking",
@@ -2519,7 +2538,7 @@
    "site": "https://librebooking.readthedocs.io/",
    "stars": 873,
    "licence": "GPL-3.0",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-25"
   },
   {
    "name": "Libredesk",
@@ -2538,9 +2557,9 @@
    ],
    "url": "https://github.com/abhinavxd/libredesk",
    "site": "https://libredesk.io",
-   "stars": 5738,
+   "stars": 5749,
    "licence": "AGPL-3.0",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-26"
   },
   {
    "name": "LibreOffice",
@@ -2561,9 +2580,9 @@
    ],
    "url": "https://github.com/LibreOffice/core",
    "site": "https://www.libreoffice.org/",
-   "stars": 4843,
+   "stars": 4844,
    "licence": "GPL-3.0",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-25"
   },
   {
    "name": "LibreSign",
@@ -2583,7 +2602,7 @@
    "site": "https://libresign.coop",
    "stars": 852,
    "licence": "AGPL-3.0",
-   "pushed": "2026-12-25"
+   "pushed": "2026-12-26"
   },
   {
    "name": "LibreTranslate",
@@ -2600,7 +2619,7 @@
    ],
    "url": "https://github.com/LibreTranslate/LibreTranslate",
    "site": "https://libretranslate.com",
-   "stars": 18199,
+   "stars": 18208,
    "licence": "AGPL-3.0",
    "pushed": "2026-12-22"
   },
@@ -2622,7 +2641,7 @@
    ],
    "url": "https://github.com/LimeSurvey/LimeSurvey",
    "site": "https://www.limesurvey.org",
-   "stars": 3830,
+   "stars": 3831,
    "licence": "Read the license",
    "pushed": "2026-12-25"
   },
@@ -2642,7 +2661,7 @@
    ],
    "url": "https://github.com/LinkStackOrg/LinkStack",
    "site": "https://linkstack.org",
-   "stars": 4002,
+   "stars": 4003,
    "licence": "AGPL-3.0",
    "pushed": "2026-12-18"
   },
@@ -2667,7 +2686,7 @@
    "site": "https://livehelperchat.com",
    "stars": 2263,
    "licence": "Apache-2.0",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-26"
   },
   {
    "name": "LocalSend",
@@ -2688,9 +2707,9 @@
    ],
    "url": "https://github.com/localsend/localsend",
    "site": "https://localsend.org",
-   "stars": 106201,
+   "stars": 106412,
    "licence": "Apache-2.0",
-   "pushed": "2026-12-14"
+   "pushed": "2026-12-25"
   },
   {
    "name": "Logseq",
@@ -2713,9 +2732,9 @@
    ],
    "url": "https://github.com/logseq/logseq",
    "site": "https://logseq.com",
-   "stars": 46060,
+   "stars": 46072,
    "licence": "AGPL-3.0",
-   "pushed": "2026-12-25"
+   "pushed": "2026-12-26"
   },
   {
    "name": "Loomio",
@@ -2732,7 +2751,7 @@
    "site": "https://loomio.com",
    "stars": 2638,
    "licence": "AGPL-3.0",
-   "pushed": "2026-12-24",
+   "pushed": "2026-12-26",
    "added": "2026-12-16"
   },
   {
@@ -2753,7 +2772,7 @@
    ],
    "url": "https://github.com/mifi/lossless-cut",
    "site": "https://losslesscut.app/",
-   "stars": 47552,
+   "stars": 47605,
    "licence": "GPL-2.0",
    "pushed": "2026-12-16"
   },
@@ -2773,7 +2792,7 @@
    ],
    "url": "https://github.com/hargata/lubelog",
    "site": "https://lubelogger.com",
-   "stars": 3035,
+   "stars": 3039,
    "licence": "MIT",
    "pushed": "2026-11-19"
   },
@@ -2791,7 +2810,7 @@
    ],
    "url": "https://github.com/objective-see/LuLu",
    "site": "https://objective-see.org/products/lulu.html",
-   "stars": 13947,
+   "stars": 13954,
    "licence": "GPL-3.0",
    "pushed": "2026-12-03"
   },
@@ -2817,6 +2836,25 @@
    "pushed": "2026-12-24"
   },
   {
+   "name": "Many Notes",
+   "line": "Write and organize notes, share them with teammates, and export to PDF.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "Someone has to set it up on a server with Docker before use.",
+   "tasks": [
+    "notes"
+   ],
+   "url": "https://github.com/brufdev/many-notes",
+   "site": "",
+   "stars": 1106,
+   "licence": "MIT",
+   "pushed": "2026-12-19",
+   "added": "2026-12-26"
+  },
+  {
    "name": "Marley Health",
    "line": "Manage patients, appointments, clinical procedures, and lab work for a clinic inside ERPNext.",
    "replaces": [],
@@ -2831,7 +2869,7 @@
    ],
    "url": "https://github.com/earthians/marley",
    "site": "https://marley.frappe.cloud",
-   "stars": 569,
+   "stars": 570,
    "licence": "GPL-3.0",
    "pushed": "2026-12-24"
   },
@@ -2851,7 +2889,7 @@
    ],
    "url": "https://github.com/matomo-org/matomo",
    "site": "https://matomo.org/",
-   "stars": 22123,
+   "stars": 22127,
    "licence": "GPL-3.0",
    "pushed": "2026-12-23"
   },
@@ -2877,9 +2915,9 @@
    ],
    "url": "https://github.com/mattermost/mattermost",
    "site": "https://mattermost.com",
-   "stars": 39944,
+   "stars": 39953,
    "licence": "Read the license",
-   "pushed": "2026-12-25"
+   "pushed": "2026-12-26"
   },
   {
    "name": "Meetily",
@@ -2902,9 +2940,9 @@
    ],
    "url": "https://github.com/Zackriya-Solutions/meetily",
    "site": "https://meetily.ai",
-   "stars": 33714,
+   "stars": 33737,
    "licence": "MIT",
-   "pushed": "2026-12-17"
+   "pushed": "2026-12-25"
   },
   {
    "name": "Microweber",
@@ -2922,7 +2960,7 @@
    "site": "",
    "stars": 3449,
    "licence": "MIT",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-25"
   },
   {
    "name": "MindsHub",
@@ -2937,7 +2975,7 @@
    ],
    "url": "https://github.com/mindsdb/mindshub",
    "site": "https://mindshub.ai",
-   "stars": 39921,
+   "stars": 39922,
    "licence": "MIT",
    "pushed": "2026-12-18",
    "added": "2026-12-16"
@@ -2995,9 +3033,9 @@
    ],
    "url": "https://github.com/miroslavpejic85/mirotalk",
    "site": "https://p2p.mirotalk.com",
-   "stars": 5009,
+   "stars": 5012,
    "licence": "Read the license",
-   "pushed": "2026-12-25"
+   "pushed": "2026-12-26"
   },
   {
    "name": "MiroTalk SFU",
@@ -3017,7 +3055,7 @@
    "site": "https://sfu.mirotalk.com",
    "stars": 3191,
    "licence": "Read the license",
-   "pushed": "2026-12-25",
+   "pushed": "2026-12-26",
    "added": "2026-12-16"
   },
   {
@@ -3034,7 +3072,7 @@
    ],
    "url": "https://github.com/moodle/moodle",
    "site": "",
-   "stars": 7739,
+   "stars": 7742,
    "licence": "GPL-3.0",
    "pushed": "2026-12-15"
   },
@@ -3054,9 +3092,9 @@
    ],
    "url": "https://github.com/n8n-io/n8n",
    "site": "https://n8n.io",
-   "stars": 215495,
+   "stars": 215602,
    "licence": "Own license terms",
-   "pushed": "2026-12-25"
+   "pushed": "2026-12-26"
   },
   {
    "name": "NAPS2",
@@ -3075,7 +3113,7 @@
    ],
    "url": "https://github.com/cyanfish/naps2",
    "site": "https://www.naps2.com",
-   "stars": 4967,
+   "stars": 4973,
    "licence": "Read the license",
    "pushed": "2026-12-05"
   },
@@ -3121,9 +3159,9 @@
    ],
    "url": "https://github.com/nextcloud/server",
    "site": "https://nextcloud.com",
-   "stars": 38030,
+   "stars": 38034,
    "licence": "AGPL-3.0",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-26"
   },
   {
    "name": "Nextcloud Calendar",
@@ -3141,7 +3179,7 @@
    "site": "https://apps.nextcloud.com/apps/calendar",
    "stars": 1210,
    "licence": "AGPL-3.0",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-25"
   },
   {
    "name": "NocoDB",
@@ -3160,9 +3198,9 @@
    ],
    "url": "https://github.com/nocodb/nocodb",
    "site": "https://nocodb.com",
-   "stars": 65825,
+   "stars": 65837,
    "licence": "Own license terms",
-   "pushed": "2026-12-23"
+   "pushed": "2026-12-26"
   },
   {
    "name": "NoteDiscovery",
@@ -3182,7 +3220,7 @@
    "site": "https://www.notediscovery.com",
    "stars": 2918,
    "licence": "MIT",
-   "pushed": "2026-12-24",
+   "pushed": "2026-12-25",
    "added": "2026-12-16"
   },
   {
@@ -3207,9 +3245,9 @@
    ],
    "url": "https://github.com/streetwriters/notesnook",
    "site": "https://notesnook.com/",
-   "stars": 15115,
+   "stars": 15121,
    "licence": "GPL-3.0",
-   "pushed": "2026-12-25"
+   "pushed": "2026-12-26"
   },
   {
    "name": "OBS Studio",
@@ -3229,7 +3267,7 @@
    ],
    "url": "https://github.com/obsproject/obs-studio",
    "site": "https://obsproject.com",
-   "stars": 81667,
+   "stars": 81730,
    "licence": "GPL-2.0",
    "pushed": "2026-12-24"
   },
@@ -3251,9 +3289,9 @@
    ],
    "url": "https://github.com/odoo/odoo",
    "site": "https://www.odoo.com",
-   "stars": 56678,
+   "stars": 56685,
    "licence": "Read the license",
-   "pushed": "2026-12-25"
+   "pushed": "2026-12-26"
   },
   {
    "name": "Ollama",
@@ -3271,9 +3309,9 @@
    ],
    "url": "https://github.com/ollama/ollama",
    "site": "https://ollama.com",
-   "stars": 191353,
+   "stars": 191461,
    "licence": "MIT",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-25"
   },
   {
    "name": "OmniTools",
@@ -3290,7 +3328,7 @@
    ],
    "url": "https://github.com/iib0011/omni-tools",
    "site": "https://omnitools.app",
-   "stars": 10986,
+   "stars": 10996,
    "licence": "MIT",
    "pushed": "2026-12-07"
   },
@@ -3308,9 +3346,9 @@
    ],
    "url": "https://github.com/onetimesecret/onetimesecret",
    "site": "https://onetimesecret.com",
-   "stars": 3017,
+   "stars": 3016,
    "licence": "MIT",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-26"
   },
   {
    "name": "ONLYOFFICE Desktop Editors",
@@ -3331,7 +3369,7 @@
    ],
    "url": "https://github.com/ONLYOFFICE/DesktopEditors",
    "site": "https://www.onlyoffice.com",
-   "stars": 6042,
+   "stars": 6049,
    "licence": "AGPL-3.0",
    "pushed": "2026-11-13"
   },
@@ -3352,7 +3390,7 @@
    ],
    "url": "https://github.com/ONLYOFFICE/DocumentServer",
    "site": "https://www.onlyoffice.com/see-it-in-action",
-   "stars": 7232,
+   "stars": 7233,
    "licence": "AGPL-3.0",
    "pushed": "2026-11-13"
   },
@@ -3410,7 +3448,7 @@
    ],
    "url": "https://github.com/open-webui/open-webui",
    "site": "https://openwebui.com",
-   "stars": 162036,
+   "stars": 162127,
    "licence": "Own license terms",
    "pushed": "2026-12-24"
   },
@@ -3428,7 +3466,7 @@
    ],
    "url": "https://github.com/opencart/opencart",
    "site": "https://www.opencart.com",
-   "stars": 8254,
+   "stars": 8255,
    "licence": "Read the license",
    "pushed": "2026-12-24"
   },
@@ -3448,7 +3486,7 @@
    ],
    "url": "https://github.com/krillinai/OpenCreator",
    "site": "https://www.open-creator.ai",
-   "stars": 15185,
+   "stars": 15191,
    "licence": "Apache-2.0",
    "pushed": "2026-12-25",
    "added": "2026-12-16"
@@ -3469,7 +3507,7 @@
    ],
    "url": "https://github.com/OpenCut-app/OpenCut",
    "site": "https://opencut.app",
-   "stars": 101054,
+   "stars": 101113,
    "licence": "MIT",
    "pushed": "2026-09-24"
   },
@@ -3491,9 +3529,9 @@
    ],
    "url": "https://github.com/openemr/openemr",
    "site": "https://open-emr.org/",
-   "stars": 5723,
+   "stars": 5726,
    "licence": "GPL-3.0",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-25"
   },
   {
    "name": "OpenProject",
@@ -3515,9 +3553,9 @@
    ],
    "url": "https://github.com/opf/openproject",
    "site": "https://www.openproject.org",
-   "stars": 18573,
+   "stars": 18595,
    "licence": "GPL-3.0",
-   "pushed": "2026-12-25"
+   "pushed": "2026-12-26"
   },
   {
    "name": "OpenReel Video",
@@ -3539,9 +3577,9 @@
    ],
    "url": "https://github.com/Augani/openreel-video",
    "site": "https://openreel-3pq.pages.dev/",
-   "stars": 6866,
+   "stars": 6869,
    "licence": "MIT",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-26"
   },
   {
    "name": "OpenScreen",
@@ -3561,7 +3599,7 @@
    ],
    "url": "https://github.com/getopenscreen/openscreen",
    "site": "https://getopenscreen.com/",
-   "stars": 9980,
+   "stars": 10014,
    "licence": "MIT",
    "pushed": "2026-12-25"
   },
@@ -3581,9 +3619,9 @@
    ],
    "url": "https://github.com/OpenShot/openshot-qt",
    "site": "https://www.openshot.org",
-   "stars": 6978,
+   "stars": 6984,
    "licence": "Read the license",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-25"
   },
   {
    "name": "OpenSign",
@@ -3606,7 +3644,7 @@
    ],
    "url": "https://github.com/OpenSignLabs/OpenSign",
    "site": "https://www.opensignlabs.com",
-   "stars": 7471,
+   "stars": 7474,
    "licence": "Read the license",
    "pushed": "2026-12-21"
   },
@@ -3626,7 +3664,7 @@
    ],
    "url": "https://github.com/opentoonz/opentoonz",
    "site": "https://opentoonz.github.io/",
-   "stars": 8613,
+   "stars": 8623,
    "licence": "Read the license",
    "pushed": "2026-12-25",
    "added": "2026-12-16"
@@ -3652,7 +3690,7 @@
    ],
    "url": "https://github.com/OpenWhispr/openwhispr",
    "site": "https://openwhispr.com",
-   "stars": 14135,
+   "stars": 14192,
    "licence": "MIT",
    "pushed": "2026-12-25"
   },
@@ -3672,9 +3710,9 @@
    ],
    "url": "https://github.com/OpnForm/OpnForm",
    "site": "https://opnform.com",
-   "stars": 4084,
+   "stars": 4085,
    "licence": "Read the license",
-   "pushed": "2026-12-23"
+   "pushed": "2026-12-26"
   },
   {
    "name": "OrangeHRM",
@@ -3692,7 +3730,7 @@
    ],
    "url": "https://github.com/orangehrm/orangehrm",
    "site": "",
-   "stars": 1171,
+   "stars": 1172,
    "licence": "GPL-3.0",
    "pushed": "2026-12-14"
   },
@@ -3710,9 +3748,28 @@
    ],
    "url": "https://github.com/osTicket/osTicket",
    "site": "https://osticket.com",
-   "stars": 4036,
+   "stars": 4037,
    "licence": "GPL-2.0",
    "pushed": "2026-12-02"
+  },
+  {
+   "name": "OTS",
+   "line": "Send a password or small file through a link that works once.",
+   "replaces": [],
+   "start": "browser",
+   "platforms": [
+    "web"
+   ],
+   "catch": "Attached files max out at 4 MiB, and the secret is deleted after one reading.",
+   "tasks": [
+    "passwords"
+   ],
+   "url": "https://github.com/Luzifer/ots",
+   "site": "https://ots.fyi",
+   "stars": 823,
+   "licence": "Apache-2.0",
+   "pushed": "2026-12-26",
+   "added": "2026-12-26"
   },
   {
    "name": "ownCloud",
@@ -3759,7 +3816,7 @@
    ],
    "url": "https://github.com/padloc/padloc",
    "site": "https://padloc.app",
-   "stars": 2948,
+   "stars": 2947,
    "licence": "Read the license",
    "pushed": "2026-12-25"
   },
@@ -3778,9 +3835,9 @@
    ],
    "url": "https://github.com/paperless-ngx/paperless-ngx",
    "site": "",
-   "stars": 49683,
+   "stars": 49740,
    "licence": "GPL-3.0",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-25"
   },
   {
    "name": "Papermerge",
@@ -3818,9 +3875,9 @@
    ],
    "url": "https://github.com/papra-hq/papra",
    "site": "https://papra.app",
-   "stars": 5869,
+   "stars": 5870,
    "licence": "AGPL-3.0",
-   "pushed": "2026-12-18"
+   "pushed": "2026-12-25"
   },
   {
    "name": "Passbolt",
@@ -3841,7 +3898,7 @@
    ],
    "url": "https://github.com/passbolt/passbolt_api",
    "site": "https://passbolt.com",
-   "stars": 6291,
+   "stars": 6292,
    "licence": "AGPL-3.0",
    "pushed": "2026-12-10"
   },
@@ -3859,9 +3916,9 @@
    ],
    "url": "https://github.com/pglombardo/PasswordPusher",
    "site": "https://docs.pwpush.com",
-   "stars": 3289,
+   "stars": 3290,
    "licence": "Apache-2.0",
-   "pushed": "2026-12-24",
+   "pushed": "2026-12-25",
    "added": "2026-12-23"
   },
   {
@@ -3883,7 +3940,7 @@
    ],
    "url": "https://github.com/SethRobinson/Patchy",
    "site": "",
-   "stars": 1367,
+   "stars": 1378,
    "licence": "MIT",
    "pushed": "2026-12-23"
   },
@@ -3947,7 +4004,7 @@
    ],
    "url": "https://github.com/peazip/PeaZip",
    "site": "https://peazip.github.io",
-   "stars": 8335,
+   "stars": 8345,
    "licence": "LGPL-3.0",
    "pushed": "2026-12-23"
   },
@@ -3969,9 +4026,9 @@
    ],
    "url": "https://github.com/penpot/penpot",
    "site": "https://penpot.app",
-   "stars": 63754,
+   "stars": 63781,
    "licence": "MPL-2.0",
-   "pushed": "2026-12-25"
+   "pushed": "2026-12-26"
   },
   {
    "name": "PhotoDemon",
@@ -3989,7 +4046,7 @@
    ],
    "url": "https://github.com/tannerhelland/PhotoDemon",
    "site": "https://photodemon.org",
-   "stars": 2465,
+   "stars": 2466,
    "licence": "Read the license",
    "pushed": "2026-11-24"
   },
@@ -4008,9 +4065,9 @@
    ],
    "url": "https://github.com/photoprism/photoprism",
    "site": "https://www.photoprism.app",
-   "stars": 40567,
+   "stars": 40573,
    "licence": "Read the license",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-25"
   },
   {
    "name": "Piwigo",
@@ -4031,7 +4088,7 @@
    "site": "https://piwigo.org",
    "stars": 3901,
    "licence": "GPL-2.0",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-26"
   },
   {
    "name": "Plane",
@@ -4058,9 +4115,9 @@
    ],
    "url": "https://github.com/makeplane/plane",
    "site": "https://plane.so",
-   "stars": 64676,
+   "stars": 64699,
    "licence": "AGPL-3.0",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-25"
   },
   {
    "name": "Plausible Analytics",
@@ -4078,7 +4135,7 @@
    ],
    "url": "https://github.com/plausible/analytics",
    "site": "https://plausible.io",
-   "stars": 30222,
+   "stars": 30230,
    "licence": "AGPL-3.0",
    "pushed": "2026-12-24"
   },
@@ -4096,7 +4153,7 @@
    ],
    "url": "https://github.com/microsoft/PowerToys",
    "site": "",
-   "stars": 142942,
+   "stars": 143026,
    "licence": "MIT",
    "pushed": "2026-12-25"
   },
@@ -4123,7 +4180,7 @@
    ],
    "url": "https://github.com/presenton/presenton",
    "site": "https://presenton.ai",
-   "stars": 12438,
+   "stars": 12446,
    "licence": "Apache-2.0",
    "pushed": "2026-12-22"
   },
@@ -4141,9 +4198,9 @@
    ],
    "url": "https://github.com/PrestaShop/PrestaShop",
    "site": "https://www.prestashop-project.org/",
-   "stars": 9296,
+   "stars": 9304,
    "licence": "Read the license",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-25"
   },
   {
    "name": "pretix",
@@ -4186,7 +4243,7 @@
    ],
    "url": "https://github.com/GetPublii/Publii",
    "site": "https://getpublii.com",
-   "stars": 7445,
+   "stars": 7446,
    "licence": "GPL-3.0",
    "pushed": "2026-12-22"
   },
@@ -4208,9 +4265,9 @@
    ],
    "url": "https://github.com/HeyPuter/puter",
    "site": "https://puter.com",
-   "stars": 44402,
+   "stars": 44405,
    "licence": "AGPL-3.0",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-25"
   },
   {
    "name": "QloApps",
@@ -4227,7 +4284,7 @@
    ],
    "url": "https://github.com/Qloapps/QloApps",
    "site": "https://qloapps.com",
-   "stars": 14702,
+   "stars": 14709,
    "licence": "OSL-3.0",
    "pushed": "2026-12-15"
   },
@@ -4248,9 +4305,9 @@
    ],
    "url": "https://github.com/lukevella/rallly",
    "site": "https://rallly.co",
-   "stars": 5414,
+   "stars": 5416,
    "licence": "AGPL-3.0",
-   "pushed": "2026-12-25"
+   "pushed": "2026-12-26"
   },
   {
    "name": "RapidRAW",
@@ -4271,9 +4328,9 @@
    ],
    "url": "https://github.com/CyberTimon/RapidRAW",
    "site": "https://getrapidraw.com",
-   "stars": 11691,
+   "stars": 11710,
    "licence": "AGPL-3.0",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-25"
   },
   {
    "name": "RawTherapee",
@@ -4293,7 +4350,7 @@
    ],
    "url": "https://github.com/RawTherapee/RawTherapee",
    "site": "https://rawtherapee.com",
-   "stars": 4355,
+   "stars": 4359,
    "licence": "GPL-3.0",
    "pushed": "2026-11-29"
   },
@@ -4315,9 +4372,9 @@
    ],
    "url": "https://github.com/relaticle/relaticle",
    "site": "https://relaticle.com",
-   "stars": 1986,
+   "stars": 1988,
    "licence": "AGPL-3.0",
-   "pushed": "2026-12-25"
+   "pushed": "2026-12-26"
   },
   {
    "name": "RustDesk",
@@ -4340,9 +4397,9 @@
    ],
    "url": "https://github.com/rustdesk/rustdesk",
    "site": "https://rustdesk.com",
-   "stars": 137514,
+   "stars": 137675,
    "licence": "AGPL-3.0",
-   "pushed": "2026-12-25"
+   "pushed": "2026-12-26"
   },
   {
    "name": "Rybbit",
@@ -4360,7 +4417,7 @@
    ],
    "url": "https://github.com/rybbit-io/rybbit",
    "site": "https://rybbit.com",
-   "stars": 13525,
+   "stars": 13527,
    "licence": "AGPL-3.0",
    "pushed": "2026-12-19"
   },
@@ -4400,7 +4457,7 @@
    ],
    "url": "https://github.com/alyssaxuu/screenity",
    "site": "https://screenity.io",
-   "stars": 19124,
+   "stars": 19125,
    "licence": "GPL-3.0",
    "pushed": "2026-12-24"
   },
@@ -4423,7 +4480,7 @@
    "site": "",
    "stars": 673,
    "licence": "Read the license",
-   "pushed": "2026-12-23"
+   "pushed": "2026-12-25"
   },
   {
    "name": "Seafile",
@@ -4447,7 +4504,7 @@
    ],
    "url": "https://github.com/haiwen/seafile",
    "site": "https://seafile.com/",
-   "stars": 15563,
+   "stars": 15566,
    "licence": "Read the license",
    "pushed": "2026-12-14"
   },
@@ -4468,7 +4525,7 @@
    ],
    "url": "https://github.com/ShareX/ShareX",
    "site": "https://getsharex.com",
-   "stars": 42661,
+   "stars": 42691,
    "licence": "GPL-3.0",
    "pushed": "2026-12-25"
   },
@@ -4489,7 +4546,7 @@
    ],
    "url": "https://github.com/Shelf-nu/shelf.nu",
    "site": "https://www.shelf.nu",
-   "stars": 3076,
+   "stars": 3078,
    "licence": "Read the license",
    "pushed": "2026-12-24"
   },
@@ -4511,9 +4568,9 @@
    ],
    "url": "https://github.com/mltframework/shotcut",
    "site": "https://www.shotcut.org",
-   "stars": 16051,
+   "stars": 16057,
    "licence": "GPL-3.0",
-   "pushed": "2026-12-21"
+   "pushed": "2026-12-26"
   },
   {
    "name": "Signature PDF",
@@ -4574,9 +4631,9 @@
    ],
    "url": "https://github.com/simplex-chat/simplex-chat",
    "site": "https://simplex.chat",
-   "stars": 19954,
+   "stars": 19960,
    "licence": "AGPL-3.0",
-   "pushed": "2026-12-24",
+   "pushed": "2026-12-25",
    "added": "2026-12-16"
   },
   {
@@ -4600,9 +4657,28 @@
    ],
    "url": "https://github.com/siyuan-note/siyuan",
    "site": "https://b3log.org/siyuan",
-   "stars": 47831,
+   "stars": 47844,
    "licence": "AGPL-3.0",
-   "pushed": "2026-12-25"
+   "pushed": "2026-12-26"
+  },
+  {
+   "name": "Slink",
+   "line": "Upload pictures and share them by private link, with optional passwords and expiry.",
+   "replaces": [],
+   "start": "server",
+   "platforms": [
+    "web"
+   ],
+   "catch": "Someone has to set it up on a server with Docker before you can use it.",
+   "tasks": [
+    "files-backup"
+   ],
+   "url": "https://github.com/andrii-kryvoviaz/slink",
+   "site": "https://docs.slinkapp.io",
+   "stars": 1644,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-25",
+   "added": "2026-12-26"
   },
   {
    "name": "SnapOtter",
@@ -4624,9 +4700,9 @@
    ],
    "url": "https://github.com/snapotter-hq/SnapOtter",
    "site": "https://snapotter.com",
-   "stars": 3122,
+   "stars": 3124,
    "licence": "AGPL-3.0",
-   "pushed": "2026-12-25",
+   "pushed": "2026-12-26",
    "added": "2026-12-24"
   },
   {
@@ -4645,9 +4721,9 @@
    ],
    "url": "https://github.com/SolidInvoice/SolidInvoice",
    "site": "https://solidinvoice.co",
-   "stars": 1006,
+   "stars": 1007,
    "licence": "MIT",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-26"
   },
   {
    "name": "solidtime",
@@ -4670,7 +4746,7 @@
    ],
    "url": "https://github.com/solidtime-io/solidtime",
    "site": "https://www.solidtime.io",
-   "stars": 9197,
+   "stars": 9198,
    "licence": "AGPL-3.0",
    "pushed": "2026-12-23"
   },
@@ -4696,7 +4772,7 @@
    ],
    "url": "https://github.com/standardnotes/app",
    "site": "https://standardnotes.com",
-   "stars": 6779,
+   "stars": 6782,
    "licence": "AGPL-3.0",
    "pushed": "2026-12-04"
   },
@@ -4718,7 +4794,7 @@
    ],
    "url": "https://github.com/Stirling-Tools/Stirling-PDF",
    "site": "https://stirling.com",
-   "stars": 99802,
+   "stars": 99896,
    "licence": "Read the license",
    "pushed": "2026-12-25"
   },
@@ -4736,7 +4812,7 @@
    ],
    "url": "https://github.com/stratumauth/app",
    "site": "https://stratumauth.com",
-   "stars": 4700,
+   "stars": 4705,
    "licence": "GPL-3.0",
    "pushed": "2026-11-01"
   },
@@ -4756,7 +4832,7 @@
    ],
    "url": "https://github.com/SuiteCRM/SuiteCRM",
    "site": "https://www.suitecrm.com",
-   "stars": 5933,
+   "stars": 5934,
    "licence": "AGPL-3.0",
    "pushed": "2026-12-15"
   },
@@ -4777,7 +4853,7 @@
    ],
    "url": "https://github.com/sumatrapdfreader/sumatrapdf",
    "site": "https://www.sumatrapdfreader.org",
-   "stars": 18353,
+   "stars": 18359,
    "licence": "GPL-3.0",
    "pushed": "2026-12-25"
   },
@@ -4806,9 +4882,9 @@
    ],
    "url": "https://github.com/super-productivity/super-productivity",
    "site": "https://super-productivity.com",
-   "stars": 24928,
+   "stars": 24953,
    "licence": "MIT",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-26"
   },
   {
    "name": "SurfSense",
@@ -4827,7 +4903,7 @@
    ],
    "url": "https://github.com/MODSetter/SurfSense",
    "site": "https://www.surfsense.com",
-   "stars": 17574,
+   "stars": 17579,
    "licence": "Apache-2.0",
    "pushed": "2026-12-23",
    "added": "2026-12-16"
@@ -4848,9 +4924,33 @@
    ],
    "url": "https://github.com/syncthing/syncthing",
    "site": "https://syncthing.net/",
-   "stars": 92117,
+   "stars": 92156,
    "licence": "MPL-2.0",
    "pushed": "2026-12-23"
+  },
+  {
+   "name": "TagSpaces",
+   "line": "Tag, search and preview the files on your computer, and write notes.",
+   "replaces": [],
+   "start": "download",
+   "platforms": [
+    "windows",
+    "mac",
+    "linux",
+    "android",
+    "ios"
+   ],
+   "catch": "Connecting cloud storage such as AWS S3 or Wasabi appears under Pro, $45 a user yearly.",
+   "tasks": [
+    "files-backup",
+    "notes"
+   ],
+   "url": "https://github.com/tagspaces/tagspaces",
+   "site": "https://www.tagspaces.org",
+   "stars": 5444,
+   "licence": "AGPL-3.0",
+   "pushed": "2026-12-25",
+   "added": "2026-12-26"
   },
   {
    "name": "TastyIgniter",
@@ -4870,7 +4970,7 @@
    ],
    "url": "https://github.com/tastyigniter/TastyIgniter",
    "site": "https://tastyigniter.com",
-   "stars": 3966,
+   "stars": 3976,
    "licence": "MIT",
    "pushed": "2026-12-23"
   },
@@ -4893,7 +4993,7 @@
    ],
    "url": "https://github.com/teableio/teable",
    "site": "https://teable.ai",
-   "stars": 22131,
+   "stars": 22132,
    "licence": "Read the license",
    "pushed": "2026-12-25"
   },
@@ -4914,9 +5014,9 @@
    ],
    "url": "https://github.com/nilsteampassnet/TeamPass",
    "site": "https://teampass.net",
-   "stars": 1920,
+   "stars": 1921,
    "licence": "GPL-3.0",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-25"
   },
   {
    "name": "Thunderbird",
@@ -4935,9 +5035,9 @@
    ],
    "url": "https://github.com/thunderbird/thunderbird-desktop",
    "site": "https://www.thunderbird.net",
-   "stars": 299,
+   "stars": 302,
    "licence": "Read the license",
-   "pushed": "2026-12-25"
+   "pushed": "2026-12-26"
   },
   {
    "name": "Thunderbird for Android",
@@ -4954,7 +5054,7 @@
    ],
    "url": "https://github.com/thunderbird/thunderbird-android",
    "site": "https://thunderbird.net/mobile",
-   "stars": 14457,
+   "stars": 14464,
    "licence": "Apache-2.0",
    "pushed": "2026-12-22"
   },
@@ -4976,9 +5076,9 @@
    ],
    "url": "https://github.com/traccar/traccar",
    "site": "https://www.traccar.org",
-   "stars": 8415,
+   "stars": 8431,
    "licence": "Apache-2.0",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-25"
   },
   {
    "name": "Tracks",
@@ -5016,7 +5116,7 @@
    "site": "https://transmute.sh",
    "stars": 1537,
    "licence": "MIT",
-   "pushed": "2026-12-24",
+   "pushed": "2026-12-25",
    "added": "2026-12-17"
   },
   {
@@ -5036,9 +5136,9 @@
    ],
    "url": "https://github.com/TriliumNext/Trilium",
    "site": "https://triliumnotes.org",
-   "stars": 39663,
+   "stars": 39676,
    "licence": "AGPL-3.0",
-   "pushed": "2026-12-25"
+   "pushed": "2026-12-26"
   },
   {
    "name": "Twenty",
@@ -5057,9 +5157,9 @@
    ],
    "url": "https://github.com/twentyhq/twenty",
    "site": "https://twenty.com",
-   "stars": 62699,
+   "stars": 62743,
    "licence": "Read the license",
-   "pushed": "2026-12-25"
+   "pushed": "2026-12-26"
   },
   {
    "name": "uBlock Origin",
@@ -5079,9 +5179,9 @@
    ],
    "url": "https://github.com/gorhill/uBlock",
    "site": "https://ublockorigin.com",
-   "stars": 70518,
+   "stars": 70560,
    "licence": "GPL-3.0",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-25"
   },
   {
    "name": "Umami",
@@ -5099,7 +5199,7 @@
    ],
    "url": "https://github.com/umami-software/umami",
    "site": "https://umami.is",
-   "stars": 41031,
+   "stars": 41049,
    "licence": "MIT",
    "pushed": "2026-12-23"
   },
@@ -5122,7 +5222,7 @@
    ],
    "url": "https://github.com/upscayl/upscayl",
    "site": "https://upscayl.org",
-   "stars": 54878,
+   "stars": 54954,
    "licence": "AGPL-3.0",
    "pushed": "2026-12-24"
   },
@@ -5141,9 +5241,9 @@
    ],
    "url": "https://github.com/louislam/uptime-kuma",
    "site": "https://uptime.kuma.pet",
-   "stars": 95908,
+   "stars": 95938,
    "licence": "MIT",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-25"
   },
   {
    "name": "URY",
@@ -5161,7 +5261,7 @@
    "site": "https://ury.app",
    "stars": 449,
    "licence": "AGPL-3.0",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-25"
   },
   {
    "name": "UVdesk",
@@ -5179,7 +5279,7 @@
    ],
    "url": "https://github.com/uvdesk/community-skeleton",
    "site": "https://www.uvdesk.com",
-   "stars": 19787,
+   "stars": 19795,
    "licence": "OSL-3.0",
    "pushed": "2026-10-07"
   },
@@ -5200,7 +5300,7 @@
    ],
    "url": "https://github.com/veracrypt/VeraCrypt",
    "site": "https://veracrypt.jp",
-   "stars": 12466,
+   "stars": 12474,
    "licence": "Read the license",
    "pushed": "2026-12-13"
   },
@@ -5219,7 +5319,7 @@
    ],
    "url": "https://github.com/VERT-sh/VERT",
    "site": "https://vert.sh",
-   "stars": 16463,
+   "stars": 16470,
    "licence": "AGPL-3.0",
    "pushed": "2026-11-27"
   },
@@ -5240,7 +5340,7 @@
    ],
    "url": "https://github.com/thewh1teagle/vibe",
    "site": "https://thewh1teagle.github.io/vibe/",
-   "stars": 8543,
+   "stars": 8551,
    "licence": "MIT",
    "pushed": "2026-12-01"
   },
@@ -5265,9 +5365,9 @@
    ],
    "url": "https://github.com/go-vikunja/vikunja",
    "site": "https://vikunja.io",
-   "stars": 6474,
+   "stars": 6484,
    "licence": "AGPL-3.0",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-25"
   },
   {
    "name": "VLC media player",
@@ -5287,7 +5387,7 @@
    ],
    "url": "https://github.com/videolan/vlc",
    "site": "https://www.videolan.org/vlc",
-   "stars": 20944,
+   "stars": 20956,
    "licence": "GPL-2.0",
    "pushed": "2026-12-25"
   },
@@ -5311,7 +5411,7 @@
    ],
    "url": "https://github.com/jamiepine/voicebox",
    "site": "https://voicebox.sh",
-   "stars": 63689,
+   "stars": 63768,
    "licence": "MIT",
    "pushed": "2026-12-15",
    "added": "2026-12-16"
@@ -5349,7 +5449,7 @@
    "site": "https://warracker.com",
    "stars": 1596,
    "licence": "AGPL-3.0",
-   "pushed": "2026-12-24",
+   "pushed": "2026-12-25",
    "added": "2026-12-16"
   },
   {
@@ -5393,9 +5493,9 @@
    ],
    "url": "https://github.com/wekan/wekan",
    "site": "https://wekan.fi",
-   "stars": 21201,
+   "stars": 21204,
    "licence": "MIT",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-26"
   },
   {
    "name": "WooCommerce",
@@ -5414,9 +5514,9 @@
    ],
    "url": "https://github.com/woocommerce/woocommerce",
    "site": "https://woocommerce.com",
-   "stars": 10643,
+   "stars": 10646,
    "licence": "GPL-2.0",
-   "pushed": "2026-12-25"
+   "pushed": "2026-12-26"
   },
   {
    "name": "WordPress",
@@ -5434,9 +5534,9 @@
    ],
    "url": "https://github.com/WordPress/WordPress",
    "site": "https://wordpress.org",
-   "stars": 21604,
+   "stars": 21603,
    "licence": "Read the license",
-   "pushed": "2026-12-24"
+   "pushed": "2026-12-25"
   },
   {
    "name": "Yopass",
@@ -5454,7 +5554,7 @@
    "site": "https://yopass.se",
    "stars": 3285,
    "licence": "Apache-2.0",
-   "pushed": "2026-12-24",
+   "pushed": "2026-12-25",
    "added": "2026-12-23"
   },
   {
@@ -5474,7 +5574,7 @@
    ],
    "url": "https://github.com/zammad/zammad",
    "site": "https://zammad.org",
-   "stars": 6229,
+   "stars": 6233,
    "licence": "AGPL-3.0",
    "pushed": "2026-12-23"
   },
@@ -5521,7 +5621,7 @@
    ],
    "url": "https://github.com/zulip/zulip",
    "site": "https://zulip.com",
-   "stars": 26554,
+   "stars": 26559,
    "licence": "Apache-2.0",
    "pushed": "2026-12-25"
   }
